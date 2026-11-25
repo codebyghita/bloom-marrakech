@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-tertiary-fixed-variant": "#514441", "surface-container-low": "#fdf1ed", "outline": "#877274", "secondary-container": "#ffd79b", "inverse-surface": "#352f2d", "inverse-primary": "#ffb2bd", "primary-fixed": "#ffd9dd", "canvas-ivory": "#FAF7F2", "secondary": "#775928", "surface-bright": "#fff8f6", "error-container": "#ffdad6", "secondary-fixed": "#ffdeae", "on-error": "#ffffff", "on-secondary": "#ffffff", "on-primary-container": "#ffe4e7", "on-background": "#201a18", "on-primary-fixed-variant": "#7d293c", "surface": "#fff8f6", "surface-container": "#f7ebe8", "on-primary": "#ffffff", "surface-tint": "#9b4053", "dusty-rose": "#A94B5E", "powder-pink": "#EBD7D3", "tertiary-fixed-dim": "#d6c2be", "on-tertiary-fixed": "#241917", "inverse-on-surface": "#faeeeb", "surface-container-high": "#f2e6e2", "on-tertiary": "#ffffff", "antique-gold": "#B08D57", "primary-fixed-dim": "#ffb2bd", "background": "#fff8f6", "tertiary-container": "#756663", "on-surface": "#201a18", "on-primary-fixed": "#400014", "charcoal-deep": "#2B2523", "surface-variant": "#ece0dd", "on-secondary-fixed-variant": "#5d4213", "error": "#ba1a1a", "on-secondary-fixed": "#281800", "on-surface-variant": "#544244", "surface-container-lowest": "#ffffff", "tertiary": "#5c4e4b", "tertiary-fixed": "#f2deda", "surface-container-highest": "#ece0dd", "on-error-container": "#93000a", "on-secondary-container": "#7a5c2b", "on-tertiary-container": "#fae6e2", "primary": "#8b3347", "secondary-fixed-dim": "#e8c086", "primary-container": "#a94b5e", "surface-dim": "#e3d8d4", "outline-variant": "#dac0c3" }, borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, spacing: { "space-sm": "0.75rem", "gutter": "1.5rem", "gutter-desktop": "2.5rem", "margin": "1.5rem", "margin-tablet": "3rem", "margin-desktop": "5rem", "space-md": "1.25rem", "space-lg": "2.5rem", "space-xs": "0.375rem", "space-xl": "4.5rem" }, fontFamily: { "headline-lg-mobile": ["Playfair Display"], "label-caps": ["Montserrat"], "display": ["Playfair Display"], "headline-lg": ["Playfair Display"], "body-sm": ["Montserrat"], "headline-md": ["Playfair Display"], "body-md": ["Montserrat"], "display-mobile": ["Playfair Display"], "title": ["Playfair Display"], "body-lg": ["Montserrat"], "headline-sm": ["Playfair Display"], "label-md": ["Montserrat"] }, fontSize: { "headline-lg-mobile": ["2rem", { "lineHeight": "2.5rem", "letterSpacing": "0em", "fontWeight": "400" }], "label-caps": ["0.6875rem", { "lineHeight": "1rem", "letterSpacing": "0.18em", "fontWeight": "600" }], "display": ["3.5rem", { "lineHeight": "4.25rem", "letterSpacing": "-0.01em", "fontWeight": "400" }], "headline-lg": ["2.75rem", { "lineHeight": "3.25rem", "letterSpacing": "-0.01em", "fontWeight": "400" }], "body-sm": ["0.8125rem", { "lineHeight": "1.375rem", "letterSpacing": "0.02em", "fontWeight": "400" }], "headline-md": ["2rem", { "lineHeight": "2.5rem", "letterSpacing": "0em", "fontWeight": "500" }], "body-md": ["0.9375rem", { "lineHeight": "1.625rem", "letterSpacing": "0.01em", "fontWeight": "400" }], "display-mobile": ["2.5rem", { "lineHeight": "3rem", "letterSpacing": "0em", "fontWeight": "400" }], "title": ["1.25rem", { "lineHeight": "1.75rem", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-lg": ["1.125rem", { "lineHeight": "1.875rem", "letterSpacing": "0.01em", "fontWeight": "300" }], "headline-sm": ["1.5rem", { "lineHeight": "2rem", "letterSpacing": "0em", "fontWeight": "500" }], "label-md": ["0.875rem", { "lineHeight": "1.25rem", "letterSpacing": "0.03em", "fontWeight": "500" }] } } } }</script></head><body class="bg-canvas-ivory text-charcoal-deep font-body-md text-body-md antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-canvas-ivory/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-sm shrink-0"><img alt="BLOOM Marrakech Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBsdvXmyRNUc6VsVMeSY6wOqT5iZADjXy2pSkwrg_orGRynZTCo-kgC1pU_dk0z67vHI2atJE2FlzQs-9wvIEAH88pimC0LHV_gmG8p8ACi6OVEfAarrdjdlAnidw7RP-a8E0_eRqBMsyFP9H_ZsUiKztcMMDmouhQD4W4SGVyGq2B_NzKB6RqZVSfR_vkiXYlDQBqnwDPoixPxZqnmA2vD8AkxGGZhCXZm-IXETg"/><div class="flex flex-col justify-center border-l border-antique-gold/25 pl-space-xs"><span class="font-title text-title tracking-wider text-charcoal-deep leading-none font-bold">BLOOM</span><span class="font-label-caps text-label-caps text-antique-gold tracking-[0.2em] uppercase mt-0.5">From Flowers to Moments · Marrakech</span></div></div><nav class="hidden xl:flex items-center gap-space-sm" data-active-classes="bg-dusty-rose text-canvas-ivory font-medium rounded-lg"><a class="px-2.5 py-1 text-on-surface-variant hover:text-charcoal-deep font-label-caps text-label-caps tracking-widest uppercase transition-colors" data-path="home" href="#">Home</a><a class="px-2.5 py-1 text-on-surface-variant hover:text-charcoal-deep font-label-caps text-label-caps tracking-widest uppercase transition-colors" data-path="riads" href="#">Riads</a><a aria-current="page" class="px-2.5 py-1 tracking-widest uppercase transition-colors bg-dusty-rose text-canvas-ivory font-medium rounded-lg" data-path="hotels" href="#">Hotels</a><a class="px-2.5 py-1 text-on-surface-variant hover:text-charcoal-deep font-label-caps text-label-caps tracking-widest uppercase transition-colors" data-path="restaurants" href="#">Restaurants</a><a class="px-2.5 py-1 text-on-surface-variant hover:text-charcoal-deep font-label-caps text-label-caps tracking-widest uppercase transition-colors" data-path="bouquet-delivery" href="#">Bouquet Delivery</a><a class="px-2.5 py-1 text-on-surface-variant hover:text-charcoal-deep font-label-caps text-label-caps tracking-widest uppercase transition-colors" data-path="arabic-home" href="#">عربي</a><a class="px-2.5 py-1 text-on-surface-variant hover:text-charcoal-deep font-label-caps text-label-caps tracking-widest uppercase transition-colors" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-space-sm shrink-0"><div class="hidden md:flex items-center bg-powder-pink/50 rounded-full p-1 gap-1"><a class="px-2 py-0.5 rounded-full font-label-caps text-label-caps bg-dusty-rose text-canvas-ivory transition-colors" data-path="home" href="#">EN</a><a class="px-2 py-0.5 rounded-full font-label-caps text-label-caps text-charcoal-deep hover:text-primary transition-colors" data-path="home" href="#">FR</a><a class="px-2 py-0.5 rounded-full font-label-caps text-label-caps text-charcoal-deep hover:text-primary transition-colors" data-path="arabic-home" href="#">AR</a></div><a class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 bg-canvas-ivory rounded-lg text-antique-gold hover:bg-powder-pink/30 font-label-caps text-label-caps tracking-wider transition-colors" href="https://wa.me/212642880848" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[16px]">chat</span><span class="hidden lg:inline">+212 6 42 88 08 48</span></a><a class="p-1 text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center" data-path="admin" href="#" title="Atelier Administration"><span class="material-symbols-outlined text-[20px]">shield_person</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-canvas-ivory min-h-screen"><div class="flex flex-col w-full">
+<!-- Editorial Intro & Architectural Statement -->
+<section class="w-full relative px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl overflow-hidden">
+<!-- Atmospheric subtle gold gradient aura -->
+<div class="absolute -top-32 -right-24 w-96 h-96 rounded-full bg-secondary-fixed/20 blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/2 -left-20 w-80 h-80 rounded-full bg-powder-pink/30 blur-3xl pointer-events-none"></div>
+<div class="max-w-[1360px] mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-end">
+<div class="lg:col-span-8 flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs text-antique-gold font-label-caps text-label-caps tracking-[0.25em] uppercase">
+<span class="inline-block w-8 h-[1px] bg-antique-gold"></span>
+<span>Palace &amp; Boutique Hotel Services</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-charcoal-deep font-normal tracking-tight">
+            Architectural Floristry for Marrakech’s Premier Hospitality
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl font-light">
+            Catering to high-volume luxury properties, storied palaces, and discerning boutique hotels across the Hivernage, Palmeraie, and Medina. We engineer structural botanical theater designed to withstand Marrakech heat while maintaining impeccable five-star prestige.
+          </p>
+</div>
+<div class="lg:col-span-4 flex flex-col justify-end lg:items-end gap-2 pb-2">
+<div class="inline-flex items-center gap-3 px-4 py-2 rounded-lg bg-surface-container-high/60 backdrop-blur-sm shadow-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">verified</span>
+<span class="font-label-caps text-label-caps text-charcoal-deep tracking-wider uppercase">Vetted by 14 Marrakech Palaces</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant/70 text-right">Daily maintenance protocols included</span>
+</div>
+</div>
+<!-- Prominent Highlight Banner: Weekly Contract & Protocols -->
+<div class="mt-space-lg w-full bg-charcoal-deep text-canvas-ivory rounded-xl p-space-md md:p-space-lg shadow-xl relative overflow-hidden">
+<div class="absolute -right-8 -bottom-8 opacity-5 text-canvas-ivory pointer-events-none">
+<span class="material-symbols-outlined text-[240px]">local_florist</span>
+</div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<div class="lg:col-span-3 flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.2em]">Service Protocol</span>
+<h2 class="font-headline-sm text-headline-sm text-canvas-ivory">Continuous Perfection</h2>
+</div>
+<div class="lg:col-span-6">
+<p class="font-body-md text-body-md text-canvas-ivory/85 leading-relaxed">
+<strong class="text-canvas-ivory font-medium">Weekly Floral Contract &amp; Daily Maintenance:</strong> Seamless floral management for grand lobbies, VIP suites, fine-dining salons, and garden pavilions with mid-week stem recutting, hydration optimization, and petal refreshing.
+            </p>
+</div>
+<div class="lg:col-span-3 flex flex-col sm:flex-row lg:flex-col gap-2 justify-end">
+<div class="flex items-center gap-2 text-powder-pink font-label-caps text-label-caps tracking-wider">
+<span class="material-symbols-outlined text-antique-gold text-[18px]">save_as</span>
+<span>Monday Installs · Thursday Revitalize</span>
+</div>
+<div class="flex items-center gap-2 text-powder-pink font-label-caps text-label-caps tracking-wider">
+<span class="material-symbols-outlined text-antique-gold text-[18px]">nest_clock_farsight_analog</span>
+<span>24/7 Diplomatic Priority Dispatch</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Curated Showcase Modules: Hotel Floral Concepts -->
+<section class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop py-space-lg bg-surface-container-low/40">
+<div class="max-w-[1360px] mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div>
+<span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.2em]">Hospitality Design Disciplines</span>
+<h2 class="font-headline-md text-headline-md text-charcoal-deep font-normal mt-1">Spatial Concepts for Distinct Environments</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+          Each installation is bespoke to the property’s architectural orientation, ambient airflow, and guest footfall geometry.
+        </p>
+</div>
+<!-- Concepts 3-Card Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-desktop">
+<!-- Module 1: Grand Lobby Monumental -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+<div class="relative w-full aspect-[4/5] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="High-fashion architectural floral centerpiece in a grand Moroccan palace hotel lobby with marble floors, carved zellij, soaring plaster arches, three-meter tall Atlas greenery, white giant alliums, cascading pure white phalaenopsis orchids, warm sunlight streaming through antique mashrabiya" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUaWVxLK7tMeBkJPhfLrmJPuDi59W5VheVz8IzIZxVIscoOvWtVPoGuyfSGo3kWaUt9lfCZgGxSffmmeXJqXi4jnTgoLHPUJCWCfBAQdeRJinoBXpgbnBJz0KEOevk4ROONmuqQ_mxTJZZy_dfqI_uZMLXpD5xmffSLuEUZbQbQ-sOK1_gLB28fjpqIXwzKnLqFPjLM-5K1Xczm5-n_Cx4upoocOHKAplAdYbUjQ"/>
+<div class="absolute top-4 left-4 bg-charcoal-deep/80 backdrop-blur-md px-3 py-1 rounded text-canvas-ivory font-label-caps text-label-caps tracking-wider uppercase">
+              Monumental Scale
+            </div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-widest">Atrium &amp; Entry Hall</span>
+<h3 class="font-headline-sm text-headline-sm text-charcoal-deep mt-1">Grand Lobby Monumental</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+                Sculptural 3-meter high central arrangements featuring wild High-Atlas cut greens, towering giant white alliums, cascading imported moth orchids, and antique glazed vessels designed to command palatial rotundas.
+              </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between font-body-sm text-body-sm text-charcoal-deep/80">
+<span class="font-medium text-primary">Bi-weekly focal rotation</span>
+<span class="text-antique-gold font-semibold">From 5,200 MAD/wk</span>
+</div>
+</div>
+</div>
+<!-- Module 2: VIP Suite Welcome -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+<div class="relative w-full aspect-[4/5] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Intimate luxury hotel suite floral design on a hand-carved cedarwood console in a royal suite, soft terracotta and ivory linens, fragrant white garden roses, tuberose stems, delicate jasmine buds, paired with crystal water carafes and fresh Moroccan dates on brass trays" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFMvA1uGF1yzW42PbZDTzTaIN_xUTk-QmSx0Lpjlxys6N434kRFUE67WKACl45U-abP65I-lG_Yfv8Dl-FM_SaBcBox61U5n9gEG2iKtsrP5xwosvaN19jEW2noLrq-3645LkAm5F2tcvTONC7ujPeQNWQFfjtaHtzQk-ba1aXyvbjR6HQh--XEylyAul-K-v-e1cvvCeZy7RkR2aaKmvbjz01B8fa1VOciFRW9w"/>
+<div class="absolute top-4 left-4 bg-charcoal-deep/80 backdrop-blur-md px-3 py-1 rounded text-canvas-ivory font-label-caps text-label-caps tracking-wider uppercase">
+              Sensory Intimacy
+            </div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-widest">Suites &amp; Private Salons</span>
+<h3 class="font-headline-sm text-headline-sm text-charcoal-deep mt-1">VIP Suite Welcome</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+                Delicate bedside posies, deeply fragrant Essaouira tuberose, crisp gardenia heads in low ceramic bowls, and amenity-paired floral vignettes tailored to presidential arrivals and honeymooning dignitaries.
+              </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between font-body-sm text-body-sm text-charcoal-deep/80">
+<span class="font-medium text-primary">Same-day arrival turnarounds</span>
+<span class="text-antique-gold font-semibold">Tiered by room count</span>
+</div>
+</div>
+</div>
+<!-- Module 3: Poolside & Patio Terraces -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+<div class="relative w-full aspect-[4/5] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Sun-drenched luxury resort poolside terrace in Marrakech with turquoise swimming pool reflection, tall hand-hammered antique brass urns, architectural sculptural agave, flowering pink desert cacti, trailing bougainvillea, golden hour Moroccan atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLk9xWZrpcWEQjSM_w1Q07hsKlY96cdst-bv15dc1YrHHZCF4Qh21qYEklevFn2z9262w4ZB0kblZiNYflFiUMp2JCEF92ZD3M9OXMnl-smkzTaBPcv0s2YpcH1hdtQ1AwT0RvrLrma8DHF0s8nke8B-PJQa3OFSCoQNj-HBoqjN3rzuEsCJziD8NKCNcFgihK0X4rno8tNKCzXdcQEZqZp_OPfaItYY1WvzmRLA"/>
+<div class="absolute top-4 left-4 bg-charcoal-deep/80 backdrop-blur-md px-3 py-1 rounded text-canvas-ivory font-label-caps text-label-caps tracking-wider uppercase">
+              Climate Resilient
+            </div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-widest">Outdoor &amp; Pergolas</span>
+<h3 class="font-headline-sm text-headline-sm text-charcoal-deep mt-1">Poolside &amp; Terraces</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+                Sun-resilient desert flora, architectural flowering succulents, drought-tolerant bougainvillea branches, and weather-treated brass urns curated to withstand intense desert UV while retaining vivid visual punch.
+              </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between font-body-sm text-body-sm text-charcoal-deep/80">
+<span class="font-medium text-primary">Hydration-treated botanicals</span>
+<span class="text-antique-gold font-semibold">From 3,800 MAD/wk</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Reservation & Weekly Service Order Form (2-Column Architecture) -->
+<section class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl">
+<div class="max-w-[1360px] mx-auto">
+<div class="mb-space-lg">
+<span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.2em]">Dedicated Hospitality Concierge</span>
+<h2 class="font-headline-lg text-headline-lg text-charcoal-deep font-normal mt-1">Configure Hotel Contract or Event Order</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-2xl">
+          Select property scale, design tier, and dedicated operational zones. For custom master contracts, our head florist visits on-site within 24 hours.
+        </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-start">
+<!-- LEFT COLUMN: Form Inputs -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-xl p-space-md md:p-space-lg shadow-sm flex flex-col gap-space-md">
+<!-- Step 1: Frequency Selection -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider">1. Service Frequency</label>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="frequency-selector">
+<button class="frequency-btn text-left p-4 rounded-lg bg-powder-pink/30 text-charcoal-deep shadow-sm transition-all flex flex-col gap-1 active" data-freq="weekly" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="font-title text-title text-primary font-semibold">Weekly Rotational Contract</span>
+<span class="material-symbols-outlined text-primary text-[20px] check-icon">check_circle</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Billed monthly · Mid-week stem maintenance &amp; water refreshing included</span>
+</button>
+<button class="frequency-btn text-left p-4 rounded-lg bg-surface-container text-charcoal-deep hover:bg-surface-container-high transition-all flex flex-col gap-1" data-freq="onetime" type="button">
+<div class="flex items-center justify-between w-full">
+<span class="font-title text-title text-charcoal-deep font-medium">One-Time Event / VIP Arrival</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] check-icon hidden">check_circle</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Diplomatic summits, destination buyout galas, seasonal openings</span>
+</button>
+</div>
+</div>
+<!-- Step 2: Property Scale -->
+<div class="flex flex-col gap-2 pt-2">
+<label class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider">2. Property Scale</label>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="scale-selector">
+<label class="cursor-pointer">
+<input class="sr-only scale-input" name="property_scale" type="radio" value="riad"/>
+<div class="scale-box p-3.5 rounded-lg bg-surface-container hover:bg-surface-container-high transition-all flex flex-col h-full justify-between">
+<span class="font-label-md text-label-md font-semibold text-charcoal-deep">Boutique Riad</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">1–10 Suites</span>
+<span class="font-label-caps text-label-caps text-antique-gold mt-2">Base scale</span>
+</div>
+</label>
+<label class="cursor-pointer">
+<input checked="" class="sr-only scale-input" name="property_scale" type="radio" value="boutique"/>
+<div class="scale-box p-3.5 rounded-lg bg-powder-pink/30 shadow-sm transition-all flex flex-col h-full justify-between active-box">
+<span class="font-label-md text-label-md font-semibold text-primary">Luxury Boutique</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">11–30 Suites</span>
+<span class="font-label-caps text-label-caps text-primary mt-2">Most Common</span>
+</div>
+</label>
+<label class="cursor-pointer">
+<input class="sr-only scale-input" name="property_scale" type="radio" value="palace"/>
+<div class="scale-box p-3.5 rounded-lg bg-surface-container hover:bg-surface-container-high transition-all flex flex-col h-full justify-between">
+<span class="font-label-md text-label-md font-semibold text-charcoal-deep">Palace Resort</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">30+ Suites &amp; Multi-Lobby</span>
+<span class="font-label-caps text-label-caps text-antique-gold mt-2">Palatial</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Step 3: Range / Tier -->
+<div class="flex flex-col gap-2 pt-2">
+<label class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider">3. Floral Concept Tier</label>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="tier-selector">
+<label class="cursor-pointer">
+<input class="sr-only tier-input" data-name="Classic Hotel" name="floral_tier" type="radio" value="3500"/>
+<div class="tier-box p-4 rounded-lg bg-surface-container hover:bg-surface-container-high transition-all flex flex-col justify-between h-full">
+<div>
+<span class="font-title text-title text-charcoal-deep font-medium block">Classic</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1 block">Atlas foliage, scented white roses &amp; seasonal greens</span>
+</div>
+<div class="mt-3 pt-2">
+<span class="font-headline-sm text-headline-sm font-semibold text-charcoal-deep">3,500</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant"> MAD / wk</span>
+</div>
+</div>
+</label>
+<label class="cursor-pointer">
+<input checked="" class="sr-only tier-input" data-name="Premium Palace" name="floral_tier" type="radio" value="7800"/>
+<div class="tier-box p-4 rounded-lg bg-powder-pink/30 shadow-sm transition-all flex flex-col justify-between h-full active-box">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-title text-title text-primary font-semibold block">Premium</span>
+<span class="bg-dusty-rose text-canvas-ivory text-[10px] font-label-caps px-1.5 py-0.5 rounded tracking-widest uppercase">Popular</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1 block">Dutch orchids, gardenias, giant alliums, lobby center</span>
+</div>
+<div class="mt-3 pt-2">
+<span class="font-headline-sm text-headline-sm font-semibold text-primary">7,800</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant"> MAD / wk</span>
+</div>
+</div>
+</label>
+<label class="cursor-pointer">
+<input class="sr-only tier-input" data-name="Signature Haute Couture" name="floral_tier" type="radio" value="14500"/>
+<div class="tier-box p-4 rounded-lg bg-surface-container hover:bg-surface-container-high transition-all flex flex-col justify-between h-full">
+<div>
+<span class="font-title text-title text-charcoal-deep font-medium block">Haute Couture</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1 block">Monumental lobby arch, suite flowers, pool styling &amp; bespoke vessels</span>
+</div>
+<div class="mt-3 pt-2">
+<span class="font-headline-sm text-headline-sm font-semibold text-charcoal-deep">14,500</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant"> MAD / wk</span>
+</div>
+</div>
+</label>
+</div>
+</div>
+<!-- Step 4: Specific Areas to Dress -->
+<div class="flex flex-col gap-2 pt-2">
+<label class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider">4. Dedicated Hotel Zones</label>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5" id="zones-list">
+<label class="flex items-center gap-3 p-3 rounded-lg bg-surface-container hover:bg-surface-container-high cursor-pointer transition-colors">
+<input checked="" class="w-4 h-4 accent-dusty-rose rounded zone-checkbox" data-label="Grand Lobby Atrium" name="area_lobby" type="checkbox"/>
+<span class="font-body-md text-body-md text-charcoal-deep">Grand Lobby Atrium &amp; Monumental</span>
+</label>
+<label class="flex items-center gap-3 p-3 rounded-lg bg-surface-container hover:bg-surface-container-high cursor-pointer transition-colors">
+<input checked="" class="w-4 h-4 accent-dusty-rose rounded zone-checkbox" data-label="Reception &amp; Concierge Desk" name="area_reception" type="checkbox"/>
+<span class="font-body-md text-body-md text-charcoal-deep">Reception &amp; Concierge Desks</span>
+</label>
+<label class="flex items-center gap-3 p-3 rounded-lg bg-surface-container hover:bg-surface-container-high cursor-pointer transition-colors">
+<input checked="" class="w-4 h-4 accent-dusty-rose rounded zone-checkbox" data-label="Presidential &amp; VIP Suites" name="area_suites" type="checkbox"/>
+<span class="font-body-md text-body-md text-charcoal-deep">Presidential &amp; VIP Suites</span>
+</label>
+<label class="flex items-center gap-3 p-3 rounded-lg bg-surface-container hover:bg-surface-container-high cursor-pointer transition-colors">
+<input class="w-4 h-4 accent-dusty-rose rounded zone-checkbox" data-label="Fine Dining Salon" name="area_dining" type="checkbox"/>
+<span class="font-body-md text-body-md text-charcoal-deep">Fine Dining Salon &amp; Bar Terraces</span>
+</label>
+<label class="flex items-center gap-3 p-3 rounded-lg bg-surface-container hover:bg-surface-container-high cursor-pointer transition-colors sm:col-span-2">
+<input class="w-4 h-4 accent-dusty-rose rounded zone-checkbox" data-label="Spa, Hammam &amp; Vitality Pool" name="area_spa" type="checkbox"/>
+<span class="font-body-md text-body-md text-charcoal-deep">Spa, Hammam Sanctuary &amp; Relaxation Courtyard</span>
+</label>
+</div>
+</div>
+<!-- Step 5: Start Date & Hotel Concierge Contact -->
+<div class="flex flex-col gap-3 pt-2">
+<label class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider">5. Property &amp; Liaison Details</label>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="flex flex-col gap-1">
+<label class="font-body-sm text-body-sm text-on-surface-variant">Hotel / Palace Name</label>
+<input class="px-3.5 py-2.5 bg-surface-container rounded-lg text-charcoal-deep placeholder-charcoal-deep/30 focus:outline-none focus:bg-surface-container-high transition-colors font-body-md text-body-md" placeholder="e.g. Royal Mansour, La Mamounia" type="text"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-body-sm text-body-sm text-on-surface-variant">Target Commencement Date</label>
+<input class="px-3.5 py-2.5 bg-surface-container rounded-lg text-charcoal-deep focus:outline-none focus:bg-surface-container-high transition-colors font-body-md text-body-md" type="date" value="2025-04-01"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-body-sm text-body-sm text-on-surface-variant">Hotel Director / Head Concierge</label>
+<input class="px-3.5 py-2.5 bg-surface-container rounded-lg text-charcoal-deep placeholder-charcoal-deep/30 focus:outline-none focus:bg-surface-container-high transition-colors font-body-md text-body-md" placeholder="Full name and title" type="text"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-body-sm text-body-sm text-on-surface-variant">Direct Phone / WhatsApp</label>
+<input class="px-3.5 py-2.5 bg-surface-container rounded-lg text-charcoal-deep placeholder-charcoal-deep/30 focus:outline-none focus:bg-surface-container-high transition-colors font-body-md text-body-md" placeholder="+212 6..." type="tel"/>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: Sticky Quotation & Live Booking Summary -->
+<div class="lg:col-span-5 sticky top-28">
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-xl flex flex-col">
+<!-- Header (#2B2523 Deep Charcoal) -->
+<div class="bg-charcoal-deep text-canvas-ivory p-space-md flex flex-col gap-2 relative">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.2em]">Weekly Contract Estimate</span>
+<span class="bg-primary/40 px-2 py-0.5 rounded text-[11px] font-label-caps text-powder-pink tracking-widest uppercase">Immediate Provision</span>
+</div>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-lg text-headline-lg font-normal text-canvas-ivory tracking-tight" id="summary-price">7,800</span>
+<span class="font-title text-title text-antique-gold font-normal">MAD</span>
+<span class="font-body-sm text-body-sm text-canvas-ivory/70" id="summary-cadence">/ week (billed monthly)</span>
+</div>
+<span class="font-body-sm text-body-sm text-canvas-ivory/60">Estimated monthly retainer: <strong class="text-canvas-ivory font-medium" id="summary-monthly">31,200 MAD</strong> (excl. VAT)</span>
+</div>
+<!-- Ivory Container Body with Real-time calculation summary -->
+<div class="p-space-md bg-canvas-ivory flex flex-col gap-space-sm">
+<div class="flex flex-col gap-2.5">
+<span class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider font-semibold">Service Blueprint</span>
+<div class="flex justify-between items-center py-2 bg-surface-container-low/70 px-3 rounded">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Tier Selected:</span>
+<span class="font-label-md text-label-md font-medium text-charcoal-deep" id="summary-tier-name">Premium Palace</span>
+</div>
+<div class="flex justify-between items-center py-2 bg-surface-container-low/70 px-3 rounded">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Contract Frequency:</span>
+<span class="font-label-md text-label-md font-medium text-charcoal-deep" id="summary-frequency">Weekly (Rotating stems)</span>
+</div>
+<div class="flex justify-between items-center py-2 bg-surface-container-low/70 px-3 rounded">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Property Scope:</span>
+<span class="font-label-md text-label-md font-medium text-charcoal-deep" id="summary-scale">Luxury Boutique (11-30 Suites)</span>
+</div>
+<div class="flex flex-col gap-1 py-2 bg-surface-container-low/70 px-3 rounded">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Included Spaces:</span>
+<ul class="font-body-sm text-body-sm text-charcoal-deep flex flex-col gap-1 mt-1 pl-3 list-disc marker:text-antique-gold" id="summary-zones">
+<li>Grand Lobby Atrium</li>
+<li>Reception &amp; Concierge Desk</li>
+<li>Presidential &amp; VIP Suites</li>
+</ul>
+</div>
+</div>
+<!-- Included Guarantee Note -->
+<div class="p-3 rounded-lg bg-powder-pink/40 flex items-start gap-2.5 text-charcoal-deep">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">spa</span>
+<p class="font-body-sm text-body-sm leading-snug">
+<strong>Hospitality Standard:</strong> Includes dedicated on-site florist on call 7 days/week and scheduled Tuesday mid-week water changes &amp; bloom revitalization.
+                </p>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col gap-2.5 pt-2">
+<a class="w-full bg-dusty-rose hover:bg-primary text-canvas-ivory font-label-caps text-label-caps uppercase tracking-widest text-center py-3.5 rounded-lg shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2" data-path="contact" href="#">
+<span>Order and pay</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+<a class="w-full bg-surface-container-lowest text-charcoal-deep hover:bg-surface-container font-label-caps text-label-caps uppercase tracking-wider text-center py-3 rounded-lg shadow-sm transition-all flex items-center justify-center gap-2" href="https://wa.me/212642880848" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-antique-gold text-[18px]">chat</span>
+<span>Direct Hospitality WhatsApp (+212 6 42 88 08 48)</span>
+</a>
+</div>
+<div class="flex items-center justify-between text-[11px] font-body-sm text-on-surface-variant/70 pt-1">
+<span>Invoice billing available for registered hotels</span>
+<span>NDA &amp; VIP Confidentiality guaranteed</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive JavaScript for Live Real-Time Quotation Calculator -->
+<script>
+    (function initHotelForm() {
+      let currentTierPrice = 7800;
+      let currentTierName = "Premium Palace";
+      let currentFreq = "weekly";
+      let currentScale = "Luxury Boutique (11-30 Suites)";
+
+      const priceEl = document.getElementById("summary-price");
+      const monthlyEl = document.getElementById("summary-monthly");
+      const cadenceEl = document.getElementById("summary-cadence");
+      const tierNameEl = document.getElementById("summary-tier-name");
+      const freqEl = document.getElementById("summary-frequency");
+      const scaleEl = document.getElementById("summary-scale");
+      const zonesListEl = document.getElementById("summary-zones");
+
+      function updateSummary() {
+        let displayPrice = currentTierPrice;
+        if (currentFreq === "onetime") {
+          priceEl.textContent = displayPrice.toLocaleString();
+          cadenceEl.textContent = "MAD / one-off installation";
+          monthlyEl.parentElement.style.display = "none";
+          freqEl.textContent = "One-Time Event / VIP Arrival";
+        } else {
+          priceEl.textContent = displayPrice.toLocaleString();
+          cadenceEl.textContent = "/ week (billed monthly)";
+          monthlyEl.parentElement.style.display = "inline";
+          monthlyEl.textContent = (displayPrice * 4).toLocaleString() + " MAD";
+          freqEl.textContent = "Weekly (Rotating stems)";
+        }
+
+        tierNameEl.textContent = currentTierName;
+        scaleEl.textContent = currentScale;
+
+        // Update selected zones in summary
+        const checkedZones = document.querySelectorAll(".zone-checkbox:checked");
+        zonesListEl.innerHTML = "";
+        if (checkedZones.length === 0) {
+          const li = document.createElement("li");
+          li.textContent = "No specific zones selected";
+          zonesListEl.appendChild(li);
+        } else {
+          checkedZones.forEach(box => {
+            const li = document.createElement("li");
+            li.textContent = box.dataset.label || "Specified zone";
+            zonesListEl.appendChild(li);
+          });
+        }
+      }
+
+      // Frequency toggle
+      const freqBtns = document.querySelectorAll(".frequency-btn");
+      freqBtns.forEach(btn => {
+        btn.addEventListener("click", () => {
+          freqBtns.forEach(b => {
+            b.classList.remove("bg-powder-pink/30", "shadow-sm");
+            b.classList.add("bg-surface-container");
+            const check = b.querySelector(".check-icon");
+            if (check) check.classList.add("hidden");
+            const title = b.querySelector(".font-title");
+            if (title) title.classList.remove("text-primary", "font-semibold");
+          });
+          btn.classList.add("bg-powder-pink/30", "shadow-sm");
+          btn.classList.remove("bg-surface-container");
+          const myCheck = btn.querySelector(".check-icon");
+          if (myCheck) myCheck.classList.remove("hidden");
+          const myTitle = btn.querySelector(".font-title");
+          if (myTitle) myTitle.classList.add("text-primary", "font-semibold");
+
+          currentFreq = btn.dataset.freq;
+          updateSummary();
+        });
+      });
+
+      // Property Scale radios
+      const scaleRadios = document.querySelectorAll(".scale-input");
+      scaleRadios.forEach(radio => {
+        radio.addEventListener("change", (e) => {
+          document.querySelectorAll(".scale-box").forEach(box => {
+            box.classList.remove("bg-powder-pink/30", "shadow-sm");
+            box.classList.add("bg-surface-container");
+            const label = box.querySelector(".font-label-md");
+            if (label) label.classList.remove("text-primary");
+          });
+          const targetBox = e.target.nextElementSibling;
+          if (targetBox) {
+            targetBox.classList.add("bg-powder-pink/30", "shadow-sm");
+            targetBox.classList.remove("bg-surface-container");
+            const targetLabel = targetBox.querySelector(".font-label-md");
+            if (targetLabel) targetLabel.classList.add("text-primary");
+            currentScale = targetLabel ? targetLabel.textContent : "Standard";
+          }
+          updateSummary();
+        });
+      });
+
+      // Tier radios
+      const tierRadios = document.querySelectorAll(".tier-input");
+      tierRadios.forEach(radio => {
+        radio.addEventListener("change", (e) => {
+          document.querySelectorAll(".tier-box").forEach(box => {
+            box.classList.remove("bg-powder-pink/30", "shadow-sm");
+            box.classList.add("bg-surface-container");
+            const title = box.querySelector(".font-title");
+            if (title) title.classList.remove("text-primary", "font-semibold");
+          });
+          const targetBox = e.target.nextElementSibling;
+          if (targetBox) {
+            targetBox.classList.add("bg-powder-pink/30", "shadow-sm");
+            targetBox.classList.remove("bg-surface-container");
+            const title = targetBox.querySelector(".font-title");
+            if (title) title.classList.add("text-primary", "font-semibold");
+          }
+          currentTierPrice = parseInt(e.target.value, 10);
+          currentTierName = e.target.dataset.name || "Custom Tier";
+          updateSummary();
+        });
+      });
+
+      // Zones Checkboxes
+      const checkboxes = document.querySelectorAll(".zone-checkbox");
+      checkboxes.forEach(cb => {
+        cb.addEventListener("change", updateSummary);
+      });
+
+      // Initial run
+      updateSummary();
+    })();
+  </script>
+</div></main><footer class="w-full bg-charcoal-deep text-canvas-ivory"><div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop items-start"><div class="lg:col-span-5 flex flex-col items-start gap-space-sm"><span class="font-headline-lg text-headline-lg text-canvas-ivory tracking-tight">BLOOM</span><span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.25em]">From Flowers to Moments · Marrakech</span><p class="font-body-md text-body-md text-canvas-ivory/70 max-w-md pt-space-xs">Haute floral architecture, botanical installations, and bespoke botanical arrangements for private riads, luxury palaces, destination weddings, and distinguished venues in Marrakech.</p><div class="pt-space-sm flex flex-col gap-2 font-body-sm text-body-sm text-canvas-ivory/80"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-antique-gold text-[18px]">location_on</span><span>Guéliz &amp; Medina Workshops, Marrakech, Morocco</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined text-antique-gold text-[18px]">call</span><span>+212 6 42 88 08 48</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined text-antique-gold text-[18px]">photo_camera</span><span>@bloom.ma.4u</span></div></div></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><span class="font-label-caps text-label-caps text-antique-gold tracking-[0.2em] uppercase font-semibold">Curated Services</span><nav class="flex flex-col gap-2.5 font-body-sm text-body-sm" data-active-classes="text-powder-pink font-semibold"><a class="text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="riads" href="#">Riad Floral Concierge</a><a aria-current="page" class="transition-colors text-powder-pink font-semibold" data-path="hotels" href="#">Hotel &amp; Palace Residencies</a><a class="text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="restaurants" href="#">Restaurant Installations</a><a class="text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="bouquet-delivery" href="#">Private Bouquet Delivery</a><a class="text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="contact" href="#">Custom Wedding Scenography</a><a class="text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="arabic-home" href="#">النسخة العربية (Arabic Edition)</a></nav></div><div class="lg:col-span-4 flex flex-col gap-space-sm"><span class="font-label-caps text-label-caps text-antique-gold tracking-[0.2em] uppercase font-semibold">Private Atelier Inquiries</span><p class="font-body-sm text-body-sm text-canvas-ivory/70">Subscribe to seasonal botanical monographs or request an initial consultation for destination installations.</p><form class="flex flex-col sm:flex-row gap-2 w-full pt-1"><input class="bg-charcoal-deep/90 text-canvas-ivory placeholder-canvas-ivory/40 text-body-sm px-4 py-2.5 rounded-lg border border-antique-gold/30 focus:outline-none focus:border-antique-gold flex-1" placeholder="Your email address" type="email"/><button class="bg-dusty-rose text-canvas-ivory hover:bg-primary font-label-caps text-label-caps uppercase tracking-widest px-5 py-2.5 rounded-lg transition-colors shrink-0" type="button">Inquire</button></form><span class="font-body-sm text-body-sm text-canvas-ivory/50 text-[11px]">Prompt responses via direct atelier liaison and WhatsApp.</span></div></div><div class="mt-space-lg pt-space-md border-t border-antique-gold/20 flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-canvas-ivory/50"><p>© 2025 BLOOM Marrakech. Crafted in Morocco. All rights reserved.</p><div class="flex items-center gap-space-md"><a class="hover:text-antique-gold transition-colors font-label-caps text-label-caps uppercase tracking-wider" data-path="contact" href="#">Bespoke Concierge</a><a class="hover:text-antique-gold transition-colors font-label-caps text-label-caps uppercase tracking-wider" data-path="admin" href="#">Atelier Access</a></div></div></div></footer></body></html>

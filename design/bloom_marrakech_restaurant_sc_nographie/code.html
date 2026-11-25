@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-tertiary-fixed-variant": "#514441", "surface-container-low": "#fdf1ed", "outline": "#877274", "secondary-container": "#ffd79b", "inverse-surface": "#352f2d", "inverse-primary": "#ffb2bd", "primary-fixed": "#ffd9dd", "canvas-ivory": "#FAF7F2", "secondary": "#775928", "surface-bright": "#fff8f6", "error-container": "#ffdad6", "secondary-fixed": "#ffdeae", "on-error": "#ffffff", "on-secondary": "#ffffff", "on-primary-container": "#ffe4e7", "on-background": "#201a18", "on-primary-fixed-variant": "#7d293c", "surface": "#fff8f6", "surface-container": "#f7ebe8", "on-primary": "#ffffff", "surface-tint": "#9b4053", "dusty-rose": "#A94B5E", "powder-pink": "#EBD7D3", "tertiary-fixed-dim": "#d6c2be", "on-tertiary-fixed": "#241917", "inverse-on-surface": "#faeeeb", "surface-container-high": "#f2e6e2", "on-tertiary": "#ffffff", "antique-gold": "#B08D57", "primary-fixed-dim": "#ffb2bd", "background": "#fff8f6", "tertiary-container": "#756663", "on-surface": "#201a18", "on-primary-fixed": "#400014", "charcoal-deep": "#2B2523", "surface-variant": "#ece0dd", "on-secondary-fixed-variant": "#5d4213", "error": "#ba1a1a", "on-secondary-fixed": "#281800", "on-surface-variant": "#544244", "surface-container-lowest": "#ffffff", "tertiary": "#5c4e4b", "tertiary-fixed": "#f2deda", "surface-container-highest": "#ece0dd", "on-error-container": "#93000a", "on-secondary-container": "#7a5c2b", "on-tertiary-container": "#fae6e2", "primary": "#8b3347", "secondary-fixed-dim": "#e8c086", "primary-container": "#a94b5e", "surface-dim": "#e3d8d4", "outline-variant": "#dac0c3" }, borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, spacing: { "space-sm": "0.75rem", "gutter": "1.5rem", "gutter-desktop": "2.5rem", "margin": "1.5rem", "margin-tablet": "3rem", "margin-desktop": "5rem", "space-md": "1.25rem", "space-lg": "2.5rem", "space-xs": "0.375rem", "space-xl": "4.5rem" }, fontFamily: { "headline-lg-mobile": ["Playfair Display"], "label-caps": ["Montserrat"], "display": ["Playfair Display"], "headline-lg": ["Playfair Display"], "body-sm": ["Montserrat"], "headline-md": ["Playfair Display"], "body-md": ["Montserrat"], "display-mobile": ["Playfair Display"], "title": ["Playfair Display"], "body-lg": ["Montserrat"], "headline-sm": ["Playfair Display"], "label-md": ["Montserrat"] }, fontSize: { "headline-lg-mobile": ["2rem", { "lineHeight": "2.5rem", "letterSpacing": "0em", "fontWeight": "400" }], "label-caps": ["0.6875rem", { "lineHeight": "1rem", "letterSpacing": "0.18em", "fontWeight": "600" }], "display": ["3.5rem", { "lineHeight": "4.25rem", "letterSpacing": "-0.01em", "fontWeight": "400" }], "headline-lg": ["2.75rem", { "lineHeight": "3.25rem", "letterSpacing": "-0.01em", "fontWeight": "400" }], "body-sm": ["0.8125rem", { "lineHeight": "1.375rem", "letterSpacing": "0.02em", "fontWeight": "400" }], "headline-md": ["2rem", { "lineHeight": "2.5rem", "letterSpacing": "0em", "fontWeight": "500" }], "body-md": ["0.9375rem", { "lineHeight": "1.625rem", "letterSpacing": "0.01em", "fontWeight": "400" }], "display-mobile": ["2.5rem", { "lineHeight": "3rem", "letterSpacing": "0em", "fontWeight": "400" }], "title": ["1.25rem", { "lineHeight": "1.75rem", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-lg": ["1.125rem", { "lineHeight": "1.875rem", "letterSpacing": "0.01em", "fontWeight": "300" }], "headline-sm": ["1.5rem", { "lineHeight": "2rem", "letterSpacing": "0em", "fontWeight": "500" }], "label-md": ["0.875rem", { "lineHeight": "1.25rem", "letterSpacing": "0.03em", "fontWeight": "500" }] } } } }</script></head><body class="bg-canvas-ivory text-charcoal-deep font-body-md text-body-md antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-canvas-ivory/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-sm shrink-0"><img alt="BLOOM Marrakech Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBsdvXmyRNUc6VsVMeSY6wOqT5iZADjXy2pSkwrg_orGRynZTCo-kgC1pU_dk0z67vHI2atJE2FlzQs-9wvIEAH88pimC0LHV_gmG8p8ACi6OVEfAarrdjdlAnidw7RP-a8E0_eRqBMsyFP9H_ZsUiKztcMMDmouhQD4W4SGVyGq2B_NzKB6RqZVSfR_vkiXYlDQBqnwDPoixPxZqnmA2vD8AkxGGZhCXZm-IXETg"/><div class="flex flex-col justify-center border-l border-antique-gold/25 pl-space-xs"><span class="font-title text-title tracking-wider text-charcoal-deep leading-none font-bold">BLOOM</span><span class="font-label-caps text-label-caps text-antique-gold tracking-[0.2em] uppercase mt-0.5">From Flowers to Moments · Marrakech</span></div></div><nav class="hidden xl:flex items-center gap-space-sm" data-active-classes="bg-dusty-rose text-canvas-ivory font-medium rounded-lg"><a class="px-2.5 py-1 text-on-surface-variant hover:text-charcoal-deep font-label-caps text-label-caps tracking-widest uppercase transition-colors" data-path="home" href="#">Home</a><a class="px-2.5 py-1 text-on-surface-variant hover:text-charcoal-deep font-label-caps text-label-caps tracking-widest uppercase transition-colors" data-path="riads" href="#">Riads</a><a class="px-2.5 py-1 text-on-surface-variant hover:text-charcoal-deep font-label-caps text-label-caps tracking-widest uppercase transition-colors" data-path="hotels" href="#">Hotels</a><a aria-current="page" class="px-2.5 py-1 tracking-widest uppercase transition-colors bg-dusty-rose text-canvas-ivory font-medium rounded-lg" data-path="restaurants" href="#">Restaurants</a><a class="px-2.5 py-1 text-on-surface-variant hover:text-charcoal-deep font-label-caps text-label-caps tracking-widest uppercase transition-colors" data-path="bouquet-delivery" href="#">Bouquet Delivery</a><a class="px-2.5 py-1 text-on-surface-variant hover:text-charcoal-deep font-label-caps text-label-caps tracking-widest uppercase transition-colors" data-path="arabic-home" href="#">عربي</a><a class="px-2.5 py-1 text-on-surface-variant hover:text-charcoal-deep font-label-caps text-label-caps tracking-widest uppercase transition-colors" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-space-sm shrink-0"><div class="hidden md:flex items-center bg-powder-pink/50 rounded-full p-1 gap-1"><a class="px-2 py-0.5 rounded-full font-label-caps text-label-caps bg-dusty-rose text-canvas-ivory transition-colors" data-path="home" href="#">EN</a><a class="px-2 py-0.5 rounded-full font-label-caps text-label-caps text-charcoal-deep hover:text-primary transition-colors" data-path="home" href="#">FR</a><a class="px-2 py-0.5 rounded-full font-label-caps text-label-caps text-charcoal-deep hover:text-primary transition-colors" data-path="arabic-home" href="#">AR</a></div><a class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 bg-canvas-ivory rounded-lg text-antique-gold hover:bg-powder-pink/30 font-label-caps text-label-caps tracking-wider transition-colors" href="https://wa.me/212642880848" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[16px]">chat</span><span class="hidden lg:inline">+212 6 42 88 08 48</span></a><a class="p-1 text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center" data-path="admin" href="#" title="Atelier Administration"><span class="material-symbols-outlined text-[20px]">shield_person</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-canvas-ivory min-h-screen"><div class="flex flex-col w-full">
+<!-- Editorial Hero Section -->
+<section class="relative w-full overflow-hidden bg-canvas-ivory pt-space-md pb-space-xl">
+<div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center">
+<!-- Left: Typographic Authority -->
+<div class="lg:col-span-6 flex flex-col items-start z-10">
+<div class="flex items-center gap-3 mb-space-sm">
+<span class="w-8 h-[1px] bg-antique-gold"></span>
+<span class="font-label-caps text-label-caps uppercase tracking-[0.22em] text-antique-gold">ATMOSPHERIC SCÉNOGRAPHIE FOR DINING</span>
+</div>
+<h1 class="font-display text-display text-charcoal-deep mb-space-md tracking-tight leading-none">
+            From ceiling<br/>
+<span class="italic font-normal text-dusty-rose">to table.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-charcoal-deep/80 max-w-xl mb-space-lg leading-relaxed">
+            We transform dining rooms, rooftops, and secret patios into sensory wonders. Every petal, branch, and candle is curated to complement gastronomy, lighting, and acoustic intimacy.
+          </p>
+<div class="flex flex-wrap items-center gap-space-sm">
+<a class="inline-flex items-center justify-center px-8 py-3.5 bg-dusty-rose text-canvas-ivory font-label-caps text-label-caps tracking-widest uppercase rounded-lg hover:bg-primary transition-all duration-300 shadow-sm" href="#estimator">
+              Craft Your Space
+            </a>
+<a class="inline-flex items-center gap-2 px-6 py-3.5 bg-surface-container-high/60 text-charcoal-deep font-label-caps text-label-caps tracking-wider uppercase rounded-lg hover:bg-powder-pink/60 transition-colors" href="https://wa.me/212642880848" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px] text-antique-gold">chat</span>
+<span>Speak with Lead Scénographe</span>
+</a>
+</div>
+<!-- Micro Metas -->
+<div class="grid grid-cols-3 gap-6 pt-space-lg mt-space-md border-t border-antique-gold/20 w-full max-w-lg">
+<div>
+<p class="font-title text-title text-charcoal-deep font-semibold">48h</p>
+<p class="font-body-sm text-body-sm text-charcoal-deep/60">Turnaround Scenography</p>
+</div>
+<div>
+<p class="font-title text-title text-charcoal-deep font-semibold">100%</p>
+<p class="font-body-sm text-body-sm text-charcoal-deep/60">Marrakech Flora &amp; Imports</p>
+</div>
+<div>
+<p class="font-title text-title text-charcoal-deep font-semibold">Acoustic</p>
+<p class="font-body-sm text-body-sm text-charcoal-deep/60">Sound-Softening Foliage</p>
+</div>
+</div>
+</div>
+<!-- Right: Asymmetric Layered Imagery -->
+<div class="lg:col-span-6 relative mt-space-md lg:mt-0">
+<div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden shadow-xl bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" data-alt="Editorial photograph of an exquisite Marrakech restaurant ceiling with vast clouds of burgundy dried amaranth, cascading olive boughs, and fragile trailing jasmine framing wrought-iron Moroccan lanterns. Candlelit dining tables beneath with crystal glassware in rich warm light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3dBmKU7lS1gP4Xx702T_jC3MBXqI98jvOjQMdZ-gpa4rNtzenxQWCEP0a0QDOyt7Z-DikAhIRvf_ZKw1QjeFyASI3rsGb-xXPq4VRq68jC0RKesfGo4LfmnvT6W-qfFUG7LTe-ytwYNJvmm8jqjO8SV2uIgwbetfQkOJ1RZY821xExDG7DcoMqR3IA8X7RiBF71vYWXerEAi7EtoTCM9di-j4zvfNJj4Na8Vo6g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-charcoal-deep/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6 flex justify-between items-end text-canvas-ivory">
+<div>
+<p class="font-label-caps text-label-caps tracking-widest text-antique-gold uppercase">La Mamounia Partner Installation</p>
+<p class="font-title text-title text-canvas-ivory">L'Hivernage Dining Salon</p>
+</div>
+<span class="material-symbols-outlined text-antique-gold text-[28px]">spa</span>
+</div>
+</div>
+<!-- Floated Architectural Card -->
+<div class="hidden sm:block absolute -bottom-8 -left-8 bg-canvas-ivory p-6 rounded-lg shadow-xl border border-antique-gold/20 max-w-xs backdrop-blur-sm bg-canvas-ivory/95">
+<div class="flex items-center gap-3 mb-2">
+<span class="w-2.5 h-2.5 rounded-full bg-dusty-rose"></span>
+<p class="font-label-caps text-label-caps tracking-widest text-charcoal-deep uppercase">Sensory Note</p>
+</div>
+<p class="font-body-sm text-body-sm text-charcoal-deep/80 italic">
+              "Foliage chosen specifically to avoid overpowering aromatic spices, delicate wines, and culinary nuances."
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Curated Philosophy Ticker / Accent Ribbon -->
+<section class="w-full bg-charcoal-deep text-canvas-ivory py-4 border-y border-antique-gold/30 overflow-hidden">
+<div class="max-w-[1360px] mx-auto px-margin flex items-center justify-between text-antique-gold font-label-caps text-label-caps tracking-[0.25em] uppercase">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-[14px]">autorenew</span> ACOUSTIC DAMPENING BOTANICALS</span>
+<span class="hidden md:inline text-canvas-ivory/40">✦</span>
+<span class="hidden sm:flex items-center gap-2"><span class="material-symbols-outlined text-[14px]">local_florist</span> ZERO-ODOR DINING-SAFE BLOOMS</span>
+<span class="hidden md:inline text-canvas-ivory/40">✦</span>
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-[14px]">nightlight</span> NIGHT-BLOOMING MARRAKECH JASMINE</span>
+</div>
+</section>
+<!-- Section: The Four Design Chapters -->
+<section class="w-full py-space-xl bg-canvas-ivory">
+<div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<!-- Section Header -->
+<div class="flex flex-col items-center text-center mb-space-xl">
+<span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.25em] mb-2">FOUR ARCHITECTURAL VOLUMES</span>
+<h2 class="font-headline-lg text-headline-lg text-charcoal-deep">The Scénographie Chapters</h2>
+<div class="w-12 h-[1px] bg-dusty-rose mt-4 mb-4"></div>
+<p class="font-body-md text-body-md text-charcoal-deep/70 max-w-xl">
+          Hospitality scenography requires a multi-tiered spatial strategy. We orchestrate botanical balance across four vertical vantage points.
+        </p>
+</div>
+<!-- 4 Chapters Asymmetrical Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop">
+<!-- Chapter 01: The Ceiling -->
+<div class="lg:col-span-7 flex flex-col group">
+<div class="relative w-full aspect-[16/10] rounded-xl overflow-hidden bg-surface-container mb-space-sm shadow-md">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Opulent hanging botanical sculpture across high arched ceiling of an upscale Marrakech dining pavilion. Hanging olive tree boughs, preserved burgundy amaranth trails, fragile jasmine and soft amber glowing Edison bulbs illuminating polished tadelakt plaster." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCTOMhAtYcmkQl37tkBJDaQf4P-34fKTt9RUCkEUTQOVYdNMh9aWlyiLRJ1kY7cCuC2B9qf1D3Dfb0iLEoX_ItCTGEm-mVopceSUZIZ1kXUNbyENYUJthYHtfBiyMQtFJlF3-ZlFVPJAT4jdNMFk5E1RCI2BkGmH7qOptMXQlt0G0lPDcJAtNZKXyPSf8oYEPaKLE3KoyBO74xmM-ePMxRnNH_1A_OSvVA7jjI3Q"/>
+<div class="absolute top-4 left-4 bg-charcoal-deep/80 backdrop-blur-md px-3 py-1 rounded text-canvas-ivory font-label-caps text-label-caps tracking-widest uppercase">
+              CHAPTER 01
+            </div>
+</div>
+<div class="flex items-baseline justify-between border-b border-antique-gold/20 pb-2 mb-2">
+<h3 class="font-headline-md text-headline-md text-charcoal-deep">The Ceiling</h3>
+<span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-widest">Canopy Inversion</span>
+</div>
+<p class="font-body-md text-body-md text-charcoal-deep/80 leading-relaxed mb-3">
+            Suspended installations that envelop guests in scent and warmth without obstructing lines of sight. We engineer custom load-tested aerial clouds of preserved eucalyptus, olive foliage, and woven palms that absorb ambient echo and lower high ceilings to an intimate glow.
+          </p>
+<ul class="flex flex-wrap gap-2 text-charcoal-deep/60 font-body-sm text-body-sm">
+<li class="bg-powder-pink/40 px-3 py-1 rounded">Suspended Amaranth</li>
+<li class="bg-powder-pink/40 px-3 py-1 rounded">Acoustic Buffering</li>
+<li class="bg-powder-pink/40 px-3 py-1 rounded">Chandelier Intertwining</li>
+</ul>
+</div>
+<!-- Chapter 02: The Structure -->
+<div class="lg:col-span-5 flex flex-col group lg:mt-12">
+<div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden bg-surface-container mb-space-sm shadow-md">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Architectural wrought iron and antique brass botanical screens with climbing white bougainvillea and tall clay pots of date palms defining dining alcoves inside an opulent Moroccan restaurant courtyard." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjU84nx0BoPdWwjgi6_LgDB3oQNBcLirm2yieW8IIbjpnPtPcYGrHyDMBQ55sf9rdEnqfI8K4rTwvB1lQ9QfxtbYVegPjXE4Wj1VXU24fi4FXjU74oMOzXcZhsVIUCirtK95r_fB5FrC50GdGunGcjEtnKWTtsboX7hXA0q8m2B0bMM-tdXBUL6xj0580Ry3wUQLZtRfwH7sgH1tDf9wJ0naCfzJGeT4I3IlMQ4Q"/>
+<div class="absolute top-4 left-4 bg-charcoal-deep/80 backdrop-blur-md px-3 py-1 rounded text-canvas-ivory font-label-caps text-label-caps tracking-widest uppercase">
+              CHAPTER 02
+            </div>
+</div>
+<div class="flex items-baseline justify-between border-b border-antique-gold/20 pb-2 mb-2">
+<h3 class="font-headline-md text-headline-md text-charcoal-deep">The Structure</h3>
+<span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-widest">Spatial Architecture</span>
+</div>
+<p class="font-body-md text-body-md text-charcoal-deep/80 leading-relaxed mb-3">
+            Living botanical dividers, archways, and sculpted corners bringing the lushness of Majorelle indoors. Natural organic zoning that grants privacy to VIP banquettes while preserving the restaurant's visual flow.
+          </p>
+<ul class="flex flex-wrap gap-2 text-charcoal-deep/60 font-body-sm text-body-sm">
+<li class="bg-powder-pink/40 px-3 py-1 rounded">Handmade Brass Trellises</li>
+<li class="bg-powder-pink/40 px-3 py-1 rounded">Majorelle Flora</li>
+<li class="bg-powder-pink/40 px-3 py-1 rounded">Private Cabana Partitioning</li>
+</ul>
+</div>
+<!-- Chapter 03: The Table -->
+<div class="lg:col-span-5 flex flex-col group">
+<div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden bg-surface-container mb-space-sm shadow-md">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Top-tier luxury restaurant tabletop set with low-profile garden roses in dusty rose hues, sliced fresh pomegranates, fluted antique brass candlesticks, and bespoke textured terracotta bud vases with linen napkins." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfQD3FSC4OS8Fdy1q_7tuOKLtv2MGQTd16jeJ5JNDoRJgAS_EfOPQM6y7Ud8IBXwgSTkI6CKmNfOPnSAWb7OSVZyLw6ypCENhjKIqLhhN-kzGRLDtLyCBT9V8CTipeXpvre5zk2nje9XdQtlw1XokiaI4zFgbVu3EIIzvK_iYT8I1VcYhQCRdqPoWybT_f-CDWuhmkJhdk-YdsBVimQfDrGCwN43NY32AGRDw1Iw"/>
+<div class="absolute top-4 left-4 bg-charcoal-deep/80 backdrop-blur-md px-3 py-1 rounded text-canvas-ivory font-label-caps text-label-caps tracking-widest uppercase">
+              CHAPTER 03
+            </div>
+</div>
+<div class="flex items-baseline justify-between border-b border-antique-gold/20 pb-2 mb-2">
+<h3 class="font-headline-md text-headline-md text-charcoal-deep">The Table</h3>
+<span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-widest">Intimate Focal</span>
+</div>
+<p class="font-body-md text-body-md text-charcoal-deep/80 leading-relaxed mb-3">
+            Unobtrusive, conversational centrepieces that allow effortless eye contact while radiating discreet luxury. We craft bespoke runners of garden roses, fresh pomegranates, and locally thrown ceramic bud vases tuned to candlelight height.
+          </p>
+<ul class="flex flex-wrap gap-2 text-charcoal-deep/60 font-body-sm text-body-sm">
+<li class="bg-powder-pink/40 px-3 py-1 rounded">Sightline Compliant</li>
+<li class="bg-powder-pink/40 px-3 py-1 rounded">Bespoke Moroccan Ceramics</li>
+<li class="bg-powder-pink/40 px-3 py-1 rounded">Fresh Fig &amp; Rose Runners</li>
+</ul>
+</div>
+<!-- Chapter 04: The Detail -->
+<div class="lg:col-span-7 flex flex-col group lg:-mt-8">
+<div class="relative w-full aspect-[16/10] rounded-xl overflow-hidden bg-surface-container mb-space-sm shadow-md">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Macro detail shot of an artisanal Moroccan dining table: a hand-hemmed ivory linen napkin tied with twine holding fresh sprigs of wild rosemary and purple lavender, edible botanical flower floating in a crystal coupe cocktail nearby, warm golden light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcDutxvqTRPAgMfOskUxnq1aYxblT275qBlUWOGoonQEpQhkgUobUioMSwp5b-jYljgzxk3osbm35HTJUndT0AkLopudf-Tz6DiodR2zM6beaTr7nIz89EmX7H456cj0XDpHeKaEEwTuoFCj2R8MlxD0F90kzab9FpeEpcIEVIUr5RAjlVXLsVNyyootx880gjTVsV7yMCD4QQEzcbb9nebnMBFsxfzcGB18-Z_w"/>
+<div class="absolute top-4 left-4 bg-charcoal-deep/80 backdrop-blur-md px-3 py-1 rounded text-canvas-ivory font-label-caps text-label-caps tracking-widest uppercase">
+              CHAPTER 04
+            </div>
+</div>
+<div class="flex items-baseline justify-between border-b border-antique-gold/20 pb-2 mb-2">
+<h3 class="font-headline-md text-headline-md text-charcoal-deep">The Detail</h3>
+<span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-widest">Micro Moments</span>
+</div>
+<p class="font-body-md text-body-md text-charcoal-deep/80 leading-relaxed mb-3">
+            The subtle micro-moments: scented napkin ties, bespoke bar florals, and candlelit powder room arrangements. From edible cocktail garnish blossoms sourced organically in the Ourika Valley to single-stem menu accents that welcome diners to their seat.
+          </p>
+<ul class="flex flex-wrap gap-2 text-charcoal-deep/60 font-body-sm text-body-sm">
+<li class="bg-powder-pink/40 px-3 py-1 rounded">Edible Ourika Garnish Florals</li>
+<li class="bg-powder-pink/40 px-3 py-1 rounded">Rosemary &amp; Lavender Napkins</li>
+<li class="bg-powder-pink/40 px-3 py-1 rounded">Restroom Botanical Staging</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Estimator & Proposal Builder Section -->
+<section class="w-full bg-surface-container-high py-space-xl relative overflow-hidden" id="estimator">
+<!-- Subtle Background Aura -->
+<div class="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-powder-pink/40 blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-antique-gold/10 blur-3xl pointer-events-none"></div>
+<div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-start">
+<!-- Left: Contextual Pitch & Direct WhatsApp -->
+<div class="lg:col-span-5 flex flex-col justify-between h-full">
+<div>
+<span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.22em] mb-2 block">ATELIER DIRECT LIAISON</span>
+<h2 class="font-headline-lg text-headline-lg text-charcoal-deep mb-4">Plan Your Seasonal Residency</h2>
+<p class="font-body-md text-body-md text-charcoal-deep/80 mb-space-md">
+              Whether curating an ephemeral dinner for 20 international patrons or commissioning a quarterly botanical renovation for a 150-cover Medina rooftop, our master florists handle full creative direction, nightly misting, and weekly refreshing.
+            </p>
+<div class="bg-canvas-ivory p-6 rounded-xl border border-antique-gold/25 shadow-sm mb-space-md">
+<div class="flex items-center gap-3 mb-3">
+<span class="material-symbols-outlined text-dusty-rose text-[22px]">workspace_premium</span>
+<span class="font-title text-title text-charcoal-deep">Hospitality Contract Perks</span>
+</div>
+<ul class="space-y-2 font-body-sm text-body-sm text-charcoal-deep/75">
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-antique-gold"></span>
+                  Bi-weekly complete refresh with seasonal Moroccan cultivars
+                </li>
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-antique-gold"></span>
+                  Nightly emergency florist dispatch for VIP buyout events
+                </li>
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-antique-gold"></span>
+                  Complimentary edible floral pairing consulting with Executive Chef
+                </li>
+</ul>
+</div>
+</div>
+<!-- Instant WhatsApp Button Box -->
+<div class="p-6 bg-charcoal-deep rounded-xl text-canvas-ivory shadow-lg flex flex-col gap-3">
+<span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-widest">Urgent Booking or Walkthrough</span>
+<p class="font-body-sm text-body-sm text-canvas-ivory/80">
+              Need on-site assessment at your venue in Guéliz, Hivernage, or the Medina today?
+            </p>
+<a class="w-full inline-flex items-center justify-center gap-3 py-3 px-4 bg-antique-gold hover:bg-antique-gold/90 text-charcoal-deep font-semibold font-label-caps text-label-caps uppercase tracking-wider rounded-lg transition-colors" href="https://wa.me/212642880848" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+              Chat directly with our Scénographe (+212 6 42 88 08 48)
+            </a>
+</div>
+</div>
+<!-- Right: Interactive Scenography Estimator Form -->
+<div class="lg:col-span-7 bg-canvas-ivory p-8 md:p-10 rounded-xl shadow-lg border border-antique-gold/25">
+<form class="flex flex-col gap-6" id="restaurant-quote-form" onsubmit="event.preventDefault(); handleQuoteSubmit();">
+<div class="flex items-center justify-between border-b border-antique-gold/20 pb-4">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-charcoal-deep">Proposal Builder</h3>
+<p class="font-body-sm text-body-sm text-charcoal-deep/60">Configure your venue footprint for an instant atelier estimate.</p>
+</div>
+<span class="material-symbols-outlined text-dusty-rose text-[28px]">yard</span>
+</div>
+<!-- 1. Select Venue Typology -->
+<div>
+<label class="font-label-caps text-label-caps uppercase tracking-wider text-charcoal-deep block mb-3">
+                1. Select Venue Atmosphere &amp; Typology
+              </label>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+<label class="cursor-pointer">
+<input checked="" class="peer sr-only" name="venue_type" onchange="updateLiveEstimate()" type="radio" value="Rooftop Lounge"/>
+<div class="p-3.5 text-center rounded-lg border border-antique-gold/30 bg-canvas-ivory peer-checked:bg-powder-pink/50 peer-checked:border-dusty-rose peer-checked:text-dusty-rose transition-all">
+<span class="material-symbols-outlined text-[20px] block mb-1">roofing</span>
+<span class="font-label-caps text-label-caps text-[10px] tracking-wide block">Rooftop Lounge</span>
+</div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="venue_type" onchange="updateLiveEstimate()" type="radio" value="Fine Dining Salon"/>
+<div class="p-3.5 text-center rounded-lg border border-antique-gold/30 bg-canvas-ivory peer-checked:bg-powder-pink/50 peer-checked:border-dusty-rose peer-checked:text-dusty-rose transition-all">
+<span class="material-symbols-outlined text-[20px] block mb-1">restaurant</span>
+<span class="font-label-caps text-label-caps text-[10px] tracking-wide block">Fine Dining</span>
+</div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="venue_type" onchange="updateLiveEstimate()" type="radio" value="Garden Patio"/>
+<div class="p-3.5 text-center rounded-lg border border-antique-gold/30 bg-canvas-ivory peer-checked:bg-powder-pink/50 peer-checked:border-dusty-rose peer-checked:text-dusty-rose transition-all">
+<span class="material-symbols-outlined text-[20px] block mb-1">deck</span>
+<span class="font-label-caps text-label-caps text-[10px] tracking-wide block">Garden Patio</span>
+</div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="venue_type" onchange="updateLiveEstimate()" type="radio" value="Private Club"/>
+<div class="p-3.5 text-center rounded-lg border border-antique-gold/30 bg-canvas-ivory peer-checked:bg-powder-pink/50 peer-checked:border-dusty-rose peer-checked:text-dusty-rose transition-all">
+<span class="material-symbols-outlined text-[20px] block mb-1">nightlife</span>
+<span class="font-label-caps text-label-caps text-[10px] tracking-wide block">Private Club</span>
+</div>
+</label>
+</div>
+</div>
+<!-- 2. Guest Covers / Spatial Scale -->
+<div>
+<div class="flex justify-between items-center mb-2">
+<label class="font-label-caps text-label-caps uppercase tracking-wider text-charcoal-deep">
+                  2. Dining Capacity (Covers / Tables)
+                </label>
+<span class="font-title text-title text-dusty-rose font-bold" id="capacity-display">50 Covers (12 Tables)</span>
+</div>
+<input class="w-full accent-dusty-rose cursor-pointer" id="capacity-slider" max="250" min="10" oninput="updateCapacityDisplay(this.value)" step="10" type="range" value="50"/>
+<div class="flex justify-between text-[11px] font-label-caps text-charcoal-deep/50 mt-1 uppercase">
+<span>Intimate Boutique (10-30)</span>
+<span>Medium Bistro (50-100)</span>
+<span>Palace Pavilion (150+)</span>
+</div>
+</div>
+<!-- 3. Chapters Desired Checklist -->
+<div>
+<label class="font-label-caps text-label-caps uppercase tracking-wider text-charcoal-deep block mb-2">
+                3. Design Chapters Requested
+              </label>
+<div class="grid grid-cols-2 gap-2 text-charcoal-deep">
+<label class="flex items-center gap-2.5 p-2 rounded bg-surface-container/60 cursor-pointer">
+<input checked="" class="accent-dusty-rose w-4 h-4 rounded" name="chapters" onchange="updateLiveEstimate()" type="checkbox" value="ceiling"/>
+<span class="font-body-sm text-body-sm font-medium">01 / Ceiling Installation</span>
+</label>
+<label class="flex items-center gap-2.5 p-2 rounded bg-surface-container/60 cursor-pointer">
+<input checked="" class="accent-dusty-rose w-4 h-4 rounded" name="chapters" onchange="updateLiveEstimate()" type="checkbox" value="structure"/>
+<span class="font-body-sm text-body-sm font-medium">02 / Architectural Arches</span>
+</label>
+<label class="flex items-center gap-2.5 p-2 rounded bg-surface-container/60 cursor-pointer">
+<input checked="" class="accent-dusty-rose w-4 h-4 rounded" name="chapters" onchange="updateLiveEstimate()" type="checkbox" value="table"/>
+<span class="font-body-sm text-body-sm font-medium">03 / Centrepieces &amp; Runners</span>
+</label>
+<label class="flex items-center gap-2.5 p-2 rounded bg-surface-container/60 cursor-pointer">
+<input class="accent-dusty-rose w-4 h-4 rounded" name="chapters" onchange="updateLiveEstimate()" type="checkbox" value="details"/>
+<span class="font-body-sm text-body-sm font-medium">04 / Cocktail &amp; Linen Details</span>
+</label>
+</div>
+</div>
+<!-- 4. Timeline Selection -->
+<div>
+<label class="font-label-caps text-label-caps uppercase tracking-wider text-charcoal-deep block mb-2">
+                4. Installation Timeline
+              </label>
+<select class="w-full bg-surface-container/70 border border-antique-gold/30 rounded-lg p-3 text-body-md text-charcoal-deep focus:outline-none focus:border-dusty-rose" id="timeline-select" onchange="updateLiveEstimate()">
+<option value="seasonal">Quarterly Seasonal Contract (Continuous Rotation)</option>
+<option value="monthly">Monthly Curated Residencies</option>
+<option value="one-time">One-Time Private Dining Buyout / Ephemeral Soirée</option>
+<option value="urgent">Urgent Launch (Under 7 Days)</option>
+</select>
+</div>
+<!-- Live Estimated Investment Bar -->
+<div class="p-4 bg-powder-pink/30 rounded-lg border border-dusty-rose/30 flex items-center justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-wider block">Estimated Scope</span>
+<span class="font-title text-title font-bold text-dusty-rose" id="investment-estimate">18,500 - 28,000 MAD</span>
+</div>
+<div class="text-right">
+<span class="font-label-caps text-label-caps text-charcoal-deep/60 uppercase block">Execution Window</span>
+<span class="font-body-sm text-body-sm font-semibold text-charcoal-deep" id="window-estimate">3-5 Production Days</span>
+</div>
+</div>
+<!-- Venue & Contact Inputs -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="font-label-caps text-label-caps uppercase tracking-wider text-charcoal-deep block mb-1">Restaurant / Venue Name</label>
+<input class="w-full bg-surface-container/50 border border-antique-gold/30 rounded-lg p-2.5 text-body-md text-charcoal-deep focus:outline-none focus:border-dusty-rose" id="venue-name" placeholder="e.g. Dar Moha, Nomad, Private Riad" required="" type="text"/>
+</div>
+<div>
+<label class="font-label-caps text-label-caps uppercase tracking-wider text-charcoal-deep block mb-1">Liaison Contact (WhatsApp / Email)</label>
+<input class="w-full bg-surface-container/50 border border-antique-gold/30 rounded-lg p-2.5 text-body-md text-charcoal-deep focus:outline-none focus:border-dusty-rose" id="venue-contact" placeholder="+212 ... or general@restaurant.ma" required="" type="text"/>
+</div>
+</div>
+<!-- Submission Action -->
+<button class="w-full py-4 bg-dusty-rose hover:bg-primary text-canvas-ivory font-label-caps text-label-caps uppercase tracking-[0.2em] rounded-lg shadow-md transition-all duration-300 flex items-center justify-center gap-2 group" type="submit">
+<span>Request a Quote &amp; Tasting Walkthrough</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<p class="font-body-sm text-body-sm text-charcoal-deep/60 text-center text-[12px]">
+              Direct review by our Marrakech Scénographie Director within 4 business hours.
+            </p>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Editorial Location & Logistics Footer Banner -->
+<section class="w-full bg-canvas-ivory py-space-lg border-t border-antique-gold/20">
+<div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex flex-col md:flex-row items-center justify-between gap-6 text-charcoal-deep">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-antique-gold text-[32px]">hotel_class</span>
+<div>
+<p class="font-title text-title">Private Restaurant Tasting Consultations</p>
+<p class="font-body-sm text-body-sm text-charcoal-deep/70">We mock-up physical table floral runners live during your dinner service preparation.</p>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 text-dusty-rose hover:text-antique-gold transition-colors font-label-caps text-label-caps uppercase tracking-widest" href="https://wa.me/212642880848">
+<span>Reserve Mockup Evening</span>
+<span class="material-symbols-outlined text-[16px]">east</span>
+</a>
+</div>
+</section>
+</div>
+<script>
+  function updateCapacityDisplay(val) {
+    var tables = Math.ceil(val / 4.2);
+    document.getElementById('capacity-display').innerText = val + ' Covers (~' + tables + ' Tables)';
+    updateLiveEstimate();
+  }
+
+  function updateLiveEstimate() {
+    var slider = document.getElementById('capacity-slider');
+    if (!slider) return;
+    var covers = parseInt(slider.value, 10);
+    
+    // Chapters checked
+    var checkboxes = document.querySelectorAll('input[name="chapters"]:checked');
+    var chapterCount = checkboxes.length || 1;
+
+    // Timeline factor
+    var timeline = document.getElementById('timeline-select').value;
+    var multiplier = 1.0;
+    var windowDays = "3-5 Production Days";
+
+    if (timeline === "seasonal") {
+      multiplier = 2.4;
+      windowDays = "Year-Round Staging";
+    } else if (timeline === "monthly") {
+      multiplier = 1.6;
+      windowDays = "7-Day Initial Build";
+    } else if (timeline === "urgent") {
+      multiplier = 1.3;
+      windowDays = "48h Rapid Protocol";
+    }
+
+    var base = (covers * 220) + (chapterCount * 3200);
+    var minVal = Math.round((base * multiplier) / 500) * 500;
+    var maxVal = Math.round((minVal * 1.35) / 500) * 500;
+
+    var formatted = minVal.toLocaleString('en-US') + ' - ' + maxVal.toLocaleString('en-US') + ' MAD';
+    document.getElementById('investment-estimate').innerText = formatted;
+    document.getElementById('window-estimate').innerText = windowDays;
+  }
+
+  function handleQuoteSubmit() {
+    var venue = document.getElementById('venue-name').value;
+    var contact = document.getElementById('venue-contact').value;
+    var covers = document.getElementById('capacity-slider').value;
+    var typeEl = document.querySelector('input[name="venue_type"]:checked');
+    var venueType = typeEl ? typeEl.value : 'Restaurant';
+
+    var msg = "Bonjour BLOOM Marrakech Scénographie. I would like to request an atmospheric dining quote for: " + 
+      venue + " (" + venueType + ", approx " + covers + " covers). Contact: " + contact;
+
+    var encoded = encodeURIComponent(msg);
+    window.open("https://wa.me/212642880848?text=" + encoded, "_blank");
+  }
+
+  // Initialize display on load
+  document.addEventListener("DOMContentLoaded", function() {
+    updateLiveEstimate();
+  });
+</script></main><footer class="w-full bg-charcoal-deep text-canvas-ivory"><div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop items-start"><div class="lg:col-span-5 flex flex-col items-start gap-space-sm"><span class="font-headline-lg text-headline-lg text-canvas-ivory tracking-tight">BLOOM</span><span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.25em]">From Flowers to Moments · Marrakech</span><p class="font-body-md text-body-md text-canvas-ivory/70 max-w-md pt-space-xs">Haute floral architecture, botanical installations, and bespoke botanical arrangements for private riads, luxury palaces, destination weddings, and distinguished venues in Marrakech.</p><div class="pt-space-sm flex flex-col gap-2 font-body-sm text-body-sm text-canvas-ivory/80"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-antique-gold text-[18px]">location_on</span><span>Guéliz &amp; Medina Workshops, Marrakech, Morocco</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined text-antique-gold text-[18px]">call</span><span>+212 6 42 88 08 48</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined text-antique-gold text-[18px]">photo_camera</span><span>@bloom.ma.4u</span></div></div></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><span class="font-label-caps text-label-caps text-antique-gold tracking-[0.2em] uppercase font-semibold">Curated Services</span><nav class="flex flex-col gap-2.5 font-body-sm text-body-sm" data-active-classes="text-powder-pink font-semibold"><a class="text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="riads" href="#">Riad Floral Concierge</a><a class="text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="hotels" href="#">Hotel &amp; Palace Residencies</a><a aria-current="page" class="transition-colors text-powder-pink font-semibold" data-path="restaurants" href="#">Restaurant Installations</a><a class="text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="bouquet-delivery" href="#">Private Bouquet Delivery</a><a class="text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="contact" href="#">Custom Wedding Scenography</a><a class="text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="arabic-home" href="#">النسخة العربية (Arabic Edition)</a></nav></div><div class="lg:col-span-4 flex flex-col gap-space-sm"><span class="font-label-caps text-label-caps text-antique-gold tracking-[0.2em] uppercase font-semibold">Private Atelier Inquiries</span><p class="font-body-sm text-body-sm text-canvas-ivory/70">Subscribe to seasonal botanical monographs or request an initial consultation for destination installations.</p><form class="flex flex-col sm:flex-row gap-2 w-full pt-1"><input class="bg-charcoal-deep/90 text-canvas-ivory placeholder-canvas-ivory/40 text-body-sm px-4 py-2.5 rounded-lg border border-antique-gold/30 focus:outline-none focus:border-antique-gold flex-1" placeholder="Your email address" type="email"/><button class="bg-dusty-rose text-canvas-ivory hover:bg-primary font-label-caps text-label-caps uppercase tracking-widest px-5 py-2.5 rounded-lg transition-colors shrink-0" type="button">Inquire</button></form><span class="font-body-sm text-body-sm text-canvas-ivory/50 text-[11px]">Prompt responses via direct atelier liaison and WhatsApp.</span></div></div><div class="mt-space-lg pt-space-md border-t border-antique-gold/20 flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-canvas-ivory/50"><p>© 2025 BLOOM Marrakech. Crafted in Morocco. All rights reserved.</p><div class="flex items-center gap-space-md"><a class="hover:text-antique-gold transition-colors font-label-caps text-label-caps uppercase tracking-wider" data-path="contact" href="#">Bespoke Concierge</a><a class="hover:text-antique-gold transition-colors font-label-caps text-label-caps uppercase tracking-wider" data-path="admin" href="#">Atelier Access</a></div></div></div></footer></body></html>

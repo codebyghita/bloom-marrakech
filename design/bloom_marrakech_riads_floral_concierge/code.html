@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-tertiary-fixed-variant": "#514441", "surface-container-low": "#fdf1ed", "outline": "#877274", "secondary-container": "#ffd79b", "inverse-surface": "#352f2d", "inverse-primary": "#ffb2bd", "primary-fixed": "#ffd9dd", "canvas-ivory": "#FAF7F2", "secondary": "#775928", "surface-bright": "#fff8f6", "error-container": "#ffdad6", "secondary-fixed": "#ffdeae", "on-error": "#ffffff", "on-secondary": "#ffffff", "on-primary-container": "#ffe4e7", "on-background": "#201a18", "on-primary-fixed-variant": "#7d293c", "surface": "#fff8f6", "surface-container": "#f7ebe8", "on-primary": "#ffffff", "surface-tint": "#9b4053", "dusty-rose": "#A94B5E", "powder-pink": "#EBD7D3", "tertiary-fixed-dim": "#d6c2be", "on-tertiary-fixed": "#241917", "inverse-on-surface": "#faeeeb", "surface-container-high": "#f2e6e2", "on-tertiary": "#ffffff", "antique-gold": "#B08D57", "primary-fixed-dim": "#ffb2bd", "background": "#fff8f6", "tertiary-container": "#756663", "on-surface": "#201a18", "on-primary-fixed": "#400014", "charcoal-deep": "#2B2523", "surface-variant": "#ece0dd", "on-secondary-fixed-variant": "#5d4213", "error": "#ba1a1a", "on-secondary-fixed": "#281800", "on-surface-variant": "#544244", "surface-container-lowest": "#ffffff", "tertiary": "#5c4e4b", "tertiary-fixed": "#f2deda", "surface-container-highest": "#ece0dd", "on-error-container": "#93000a", "on-secondary-container": "#7a5c2b", "on-tertiary-container": "#fae6e2", "primary": "#8b3347", "secondary-fixed-dim": "#e8c086", "primary-container": "#a94b5e", "surface-dim": "#e3d8d4", "outline-variant": "#dac0c3" }, borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, spacing: { "space-sm": "0.75rem", "gutter": "1.5rem", "gutter-desktop": "2.5rem", "margin": "1.5rem", "margin-tablet": "3rem", "margin-desktop": "5rem", "space-md": "1.25rem", "space-lg": "2.5rem", "space-xs": "0.375rem", "space-xl": "4.5rem" }, fontFamily: { "headline-lg-mobile": ["Playfair Display"], "label-caps": ["Montserrat"], "display": ["Playfair Display"], "headline-lg": ["Playfair Display"], "body-sm": ["Montserrat"], "headline-md": ["Playfair Display"], "body-md": ["Montserrat"], "display-mobile": ["Playfair Display"], "title": ["Playfair Display"], "body-lg": ["Montserrat"], "headline-sm": ["Playfair Display"], "label-md": ["Montserrat"] }, fontSize: { "headline-lg-mobile": ["2rem", { "lineHeight": "2.5rem", "letterSpacing": "0em", "fontWeight": "400" }], "label-caps": ["0.6875rem", { "lineHeight": "1rem", "letterSpacing": "0.18em", "fontWeight": "600" }], "display": ["3.5rem", { "lineHeight": "4.25rem", "letterSpacing": "-0.01em", "fontWeight": "400" }], "headline-lg": ["2.75rem", { "lineHeight": "3.25rem", "letterSpacing": "-0.01em", "fontWeight": "400" }], "body-sm": ["0.8125rem", { "lineHeight": "1.375rem", "letterSpacing": "0.02em", "fontWeight": "400" }], "headline-md": ["2rem", { "lineHeight": "2.5rem", "letterSpacing": "0em", "fontWeight": "500" }], "body-md": ["0.9375rem", { "lineHeight": "1.625rem", "letterSpacing": "0.01em", "fontWeight": "400" }], "display-mobile": ["2.5rem", { "lineHeight": "3rem", "letterSpacing": "0em", "fontWeight": "400" }], "title": ["1.25rem", { "lineHeight": "1.75rem", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-lg": ["1.125rem", { "lineHeight": "1.875rem", "letterSpacing": "0.01em", "fontWeight": "300" }], "headline-sm": ["1.5rem", { "lineHeight": "2rem", "letterSpacing": "0em", "fontWeight": "500" }], "label-md": ["0.875rem", { "lineHeight": "1.25rem", "letterSpacing": "0.03em", "fontWeight": "500" }] } } } }</script></head><body class="bg-canvas-ivory text-charcoal-deep font-body-md text-body-md antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-canvas-ivory/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-sm shrink-0"><img alt="BLOOM Marrakech Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBsdvXmyRNUc6VsVMeSY6wOqT5iZADjXy2pSkwrg_orGRynZTCo-kgC1pU_dk0z67vHI2atJE2FlzQs-9wvIEAH88pimC0LHV_gmG8p8ACi6OVEfAarrdjdlAnidw7RP-a8E0_eRqBMsyFP9H_ZsUiKztcMMDmouhQD4W4SGVyGq2B_NzKB6RqZVSfR_vkiXYlDQBqnwDPoixPxZqnmA2vD8AkxGGZhCXZm-IXETg"/><div class="flex flex-col justify-center border-l border-antique-gold/25 pl-space-xs"><span class="font-title text-title tracking-wider text-charcoal-deep leading-none font-bold">BLOOM</span><span class="font-label-caps text-label-caps text-antique-gold tracking-[0.2em] uppercase mt-0.5">From Flowers to Moments · Marrakech</span></div></div><nav class="hidden xl:flex items-center gap-space-sm" data-active-classes="bg-dusty-rose text-canvas-ivory font-medium rounded-lg"><a class="px-2.5 py-1 text-on-surface-variant hover:text-charcoal-deep font-label-caps text-label-caps tracking-widest uppercase transition-colors" data-path="home" href="#">Home</a><a aria-current="page" class="px-2.5 py-1 tracking-widest uppercase transition-colors bg-dusty-rose text-canvas-ivory font-medium rounded-lg" data-path="riads" href="#">Riads</a><a class="px-2.5 py-1 text-on-surface-variant hover:text-charcoal-deep font-label-caps text-label-caps tracking-widest uppercase transition-colors" data-path="hotels" href="#">Hotels</a><a class="px-2.5 py-1 text-on-surface-variant hover:text-charcoal-deep font-label-caps text-label-caps tracking-widest uppercase transition-colors" data-path="restaurants" href="#">Restaurants</a><a class="px-2.5 py-1 text-on-surface-variant hover:text-charcoal-deep font-label-caps text-label-caps tracking-widest uppercase transition-colors" data-path="bouquet-delivery" href="#">Bouquet Delivery</a><a class="px-2.5 py-1 text-on-surface-variant hover:text-charcoal-deep font-label-caps text-label-caps tracking-widest uppercase transition-colors" data-path="arabic-home" href="#">عربي</a><a class="px-2.5 py-1 text-on-surface-variant hover:text-charcoal-deep font-label-caps text-label-caps tracking-widest uppercase transition-colors" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-space-sm shrink-0"><div class="hidden md:flex items-center bg-powder-pink/50 rounded-full p-1 gap-1"><a class="px-2 py-0.5 rounded-full font-label-caps text-label-caps bg-dusty-rose text-canvas-ivory transition-colors" data-path="home" href="#">EN</a><a class="px-2 py-0.5 rounded-full font-label-caps text-label-caps text-charcoal-deep hover:text-primary transition-colors" data-path="home" href="#">FR</a><a class="px-2 py-0.5 rounded-full font-label-caps text-label-caps text-charcoal-deep hover:text-primary transition-colors" data-path="arabic-home" href="#">AR</a></div><a class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 bg-canvas-ivory rounded-lg text-antique-gold hover:bg-powder-pink/30 font-label-caps text-label-caps tracking-wider transition-colors" href="https://wa.me/212642880848" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[16px]">chat</span><span class="hidden lg:inline">+212 6 42 88 08 48</span></a><a class="p-1 text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center" data-path="admin" href="#" title="Atelier Administration"><span class="material-symbols-outlined text-[20px]">shield_person</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-canvas-ivory min-h-screen"><div class="flex flex-col w-full">
+<!-- SECTION 1: EDITORIAL INTRO & SENSORY HERO SPLIT -->
+<section class="relative w-full max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center">
+<!-- Left Narrative Column -->
+<div class="lg:col-span-6 flex flex-col z-10">
+<div class="flex items-center gap-space-xs mb-space-sm">
+<span class="w-10 h-px bg-antique-gold/60"></span>
+<span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.25em]">Riad Floral Concierge</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-charcoal-deep tracking-tight mb-space-md leading-tight">
+          Elevating the Medina's Most Enchanting Patios &amp; Suites
+        </h1>
+<p class="font-body-lg text-body-lg text-charcoal-deep/80 mb-space-md font-light leading-relaxed">
+          From fresh rose water petals floating in zellij fountains to dramatic terracotta urn compositions greeting guests upon arrival. We choreograph living botanical architecture tailored specifically to the microclimate and quiet poetry of Marrakech’s historic riads.
+        </p>
+<!-- Sensory Signature Pills -->
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-3.5 py-1.5 bg-surface-container-low text-charcoal-deep font-label-caps text-label-caps tracking-wider rounded-lg shadow-sm">
+            Hand-Carved Urns
+          </span>
+<span class="px-3.5 py-1.5 bg-surface-container-low text-charcoal-deep font-label-caps text-label-caps tracking-wider rounded-lg shadow-sm">
+            Zellij Petal Immersion
+          </span>
+<span class="px-3.5 py-1.5 bg-surface-container-low text-charcoal-deep font-label-caps text-label-caps tracking-wider rounded-lg shadow-sm">
+            Early Dawn Sourcing
+          </span>
+</div>
+</div>
+<!-- Right Visual Composition: Editorial Double Layer with Overlap -->
+<div class="lg:col-span-6 relative mt-space-md lg:mt-0">
+<div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden shadow-xl bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" data-alt="Sun-dappled interior courtyard of a high-end luxury Marrakech riad. In the center, an intricately tiled emerald green and cream zellij fountain overflows with pink Damask rose heads and jasmine petals. Atmospheric golden morning light, warm terracotta arches, shadows of palm fronds on limewashed ivory walls." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSfTnASdW4_zAbJfR0pxheqiliPUXGZNT4hU8ljmvPpNO91_vBTgJm4spJMoFTsKkpMBu3N55QC6VE1QyXBz6PfGyYqeHre4D3SyotIbBh-dk193bSRSL6MJlse9VmWrFG9oODVCRdTrkOCs9Sa8Qiy-QEEnU_U0k7e-URdIxK4WVXlQ2ESCd1N9NnljdIoj425qS-2Ly_c_Tv82Ek1WqN37iBqU9rB3xTYeAglA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-charcoal-deep/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6 text-canvas-ivory">
+<p class="font-label-caps text-label-caps text-powder-pink tracking-widest uppercase mb-1">Medina Heritage</p>
+<p class="font-title text-title italic">L'Art de Vivre au Rythme des Fleurs</p>
+</div>
+</div>
+<!-- Overlapping Mini Art Card -->
+<div class="hidden sm:block absolute -bottom-8 -left-8 w-48 aspect-square rounded-xl overflow-hidden shadow-2xl bg-canvas-ivory p-2">
+<img class="w-full h-full object-cover rounded-lg" data-alt="Macro close-up of delicate fresh Damask rose petals floating on crystal-clear fountain water with reflections of antique brass Moroccan lanterns. Gentle morning sun ripples." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9YR0X028e8_8NCQTM2i7lHLkZh-EXX0pFl5wiaBdF-ocI9Km6iX8NpCmivwqWwYFzY5mX2yH2uGcqCSu6nR3DzlYxIT4hQ5mGl7lOAvdq9sOy_9P0ZWxrMFgf72H_Hd6-F5zakDEfPVtCynnCBDn672AyuLUoX0L8v2gKKR5S9Mhi0iKMRKRRhDkFfdtHRKWw4-HuW65D11A1KvXvSmLuWOLNG-br87K17ThZ8g"/>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: GALLERY OF RIAD ARRANGEMENTS -->
+<section class="w-full bg-surface-container-low py-space-xl">
+<div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm mb-space-lg">
+<div>
+<span class="font-label-caps text-label-caps text-antique-gold tracking-[0.25em] uppercase block mb-1">Permanent Repertory</span>
+<h2 class="font-headline-md text-headline-md text-charcoal-deep">Curated Riad Compositions</h2>
+</div>
+<p class="font-body-sm text-body-sm text-charcoal-deep/70 max-w-sm">
+          Formulated to thrive within shaded medina colonnades, open-sky courtyards, and dry desert evening breezes.
+        </p>
+</div>
+<!-- 3-Column Bespoke Editorial Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="group flex flex-col bg-canvas-ivory rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+<div class="relative aspect-[3/4] w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="The Patio Fountain Ritual arrangement in an authentic Marrakech riad. Hand-hammered brass float bowls brimming with Damask rose heads, fresh orange blossoms, and drops of natural rosewater sitting beside emerald and cobalt zellij tiles." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnZTFnM9BaqbdaCLQXpdlf_Jo6Oa-utI6ShKQ0P9GQl6oYXc8197lBYUkCzKk8Z-YR9KIdlYXbTNM0ke6qzkDrfwM5mJgQ723t7Mg-OvOyfJzs0yedPpGa_s9O5T9ELzRANZezx1HEKnFXgh2JbU4tiO1mD1xAU8r2yJImgX5FjilYIkSKfpIu0JACMnmFGiCufPcOQ79dINurZBkpb5wJa4Jrwscns156Dr198w"/>
+<div class="absolute top-4 left-4 bg-canvas-ivory/90 backdrop-blur-md px-3 py-1 rounded-full shadow-sm">
+<span class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider">Patio Ritual</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1">
+<h3 class="font-title text-title text-charcoal-deep mb-1">The Patio Fountain Ritual</h3>
+<p class="font-body-sm text-body-sm text-charcoal-deep/75 mb-space-sm flex-1">
+              Float bowls of fresh Damask rose heads, hand-harvested orange blossoms, and scented botanicals tailored for geometric water basins.
+            </p>
+<div class="flex items-center justify-between pt-space-xs text-antique-gold">
+<span class="font-label-caps text-label-caps uppercase tracking-widest">Hydraulic &amp; Patio Focus</span>
+<span class="material-symbols-outlined text-[18px]">water_drop</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group flex flex-col bg-canvas-ivory rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+<div class="relative aspect-[3/4] w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="The Suite Bahi floral arrangement in a luxurious master bedroom riad suite. Sculptural dry pampas grass, cream garden peonies, and wild Atlas mountain olive branches arranged in a matte sand-toned ceramic urn resting on a cedarwood side table." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCETcsjgMIRDKlgPkydLFFK4EvMQqv4Ekhswmd5lqQ2TnsYGRpu2xZnyP_n61dTek1HavpKQZW0AGp69QLx6yVFtKORYO0YV5P9_E5RWov32OsvynzpTrl0q4LwnmnU7xoPClCFL_ShKkqXVqDzt84fWLhnLzYISKa2Vxfn9ztZLeoFhSR3Ixbliuffm1-DTWpvr49nHHAdMcp862QgNtG-sWAfLdxDpF9sETCQCg"/>
+<div class="absolute top-4 left-4 bg-canvas-ivory/90 backdrop-blur-md px-3 py-1 rounded-full shadow-sm">
+<span class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider">Suite Interior</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1">
+<h3 class="font-title text-title text-charcoal-deep mb-1">The Suite Bahi</h3>
+<p class="font-body-sm text-body-sm text-charcoal-deep/75 mb-space-sm flex-1">
+              Sculptural dry pampas, cream peonies, and silvery olive branches gathered in handcrafted matte clay vases for master sleeping quarters.
+            </p>
+<div class="flex items-center justify-between pt-space-xs text-antique-gold">
+<span class="font-label-caps text-label-caps uppercase tracking-widest">Scent-Neutral Suites</span>
+<span class="material-symbols-outlined text-[18px]">bed</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group flex flex-col bg-canvas-ivory rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+<div class="relative aspect-[3/4] w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="The Rooftop Sunset Display at a Marrakech riad overlooking the Koutoubia mosque at dusk. Warm oversized terracotta vessels filled with vibrant magenta bougainvillea and tall golden desert grasses against a dusty peach sky." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkqfRacDnyRjUQW5MW61uIs9F_tJnKCpcNwJnKqIwJNsy2lwlmmmUxVpw2_BBasoQdl2jgV3cUsWBirKAHOASv9vhhkwnWP3S9O_NL-HjLZkUowrsREiJJBT6NndCw4SCHoNdbQBloNsup7IPXiHiuE4ouj560x2GhPwQvKObMmJSoGb35p4pM1P-Md4vnMri3GemZfTSF1lMX_T7njd5pP5C__snmkgnq8d2rYg"/>
+<div class="absolute top-4 left-4 bg-canvas-ivory/90 backdrop-blur-md px-3 py-1 rounded-full shadow-sm">
+<span class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider">Terrace &amp; Sun</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1">
+<h3 class="font-title text-title text-charcoal-deep mb-1">The Rooftop Sunset Display</h3>
+<p class="font-body-sm text-body-sm text-charcoal-deep/75 mb-space-sm flex-1">
+              Warm terracotta vessels flourishing with wild bougainvillea and desert grasses engineered to resist the dry heat of rooftop salons.
+            </p>
+<div class="flex items-center justify-between pt-space-xs text-antique-gold">
+<span class="font-label-caps text-label-caps uppercase tracking-widest">Sun &amp; Breeze Hardy</span>
+<span class="material-symbols-outlined text-[18px]">wb_sunny</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: INTERACTIVE RIAD ORDER & BESPOKE BOOKING SUITE -->
+<section class="w-full max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl">
+<!-- Intro Banner -->
+<div class="mb-space-lg text-center max-w-2xl mx-auto">
+<span class="font-label-caps text-label-caps text-antique-gold tracking-[0.25em] uppercase block mb-1">Direct Medina Dispatch</span>
+<h2 class="font-headline-md text-headline-md text-charcoal-deep mb-2">Reserve Your Riad Curation</h2>
+<p class="font-body-md text-body-md text-charcoal-deep/70">
+        Select quantities, architectural tier, and olfactory palette. White-glove artisan placement included across all districts of the ancient Medina.
+      </p>
+</div>
+<!-- 2-Column Responsive Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-start">
+<!-- LEFT COLUMN: Order Configuration Form -->
+<div class="lg:col-span-7 flex flex-col gap-space-md bg-canvas-ivory p-space-md md:p-space-lg rounded-xl shadow-sm">
+<!-- STEP 1: QUANTITY STEPPER -->
+<div>
+<div class="flex items-center justify-between mb-3">
+<label class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider font-semibold">
+              1. Number of Arrangements &amp; Urns
+            </label>
+<span class="font-body-sm text-body-sm text-antique-gold font-medium" id="qty-indicator">2 Arrangements</span>
+</div>
+<div class="grid grid-cols-5 gap-2">
+<button class="qty-btn py-3 rounded-lg text-center font-label-caps text-label-caps tracking-wider transition-all bg-surface-container-low text-charcoal-deep hover:bg-powder-pink/50" data-qty="1" onclick="setQuantity(1)" type="button">
+              1
+            </button>
+<button class="qty-btn py-3 rounded-lg text-center font-label-caps text-label-caps tracking-wider transition-all bg-dusty-rose text-canvas-ivory shadow-sm font-bold" data-qty="2" onclick="setQuantity(2)" type="button">
+              2
+            </button>
+<button class="qty-btn py-3 rounded-lg text-center font-label-caps text-label-caps tracking-wider transition-all bg-surface-container-low text-charcoal-deep hover:bg-powder-pink/50" data-qty="3" onclick="setQuantity(3)" type="button">
+              3
+            </button>
+<button class="qty-btn py-3 rounded-lg text-center font-label-caps text-label-caps tracking-wider transition-all bg-surface-container-low text-charcoal-deep hover:bg-powder-pink/50" data-qty="5" onclick="setQuantity(5)" type="button">
+              5
+            </button>
+<button class="qty-btn py-3 rounded-lg text-center font-label-caps text-label-caps tracking-wider transition-all bg-surface-container-low text-charcoal-deep hover:bg-powder-pink/50" data-qty="10" onclick="setQuantity(10)" type="button">
+              10+
+            </button>
+</div>
+</div>
+<!-- STEP 2: TIER RANGE SELECTION -->
+<div class="pt-2">
+<label class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider font-semibold block mb-3">
+            2. Curation Tier &amp; Scale
+          </label>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+<!-- Tier 1 -->
+<label class="tier-card relative cursor-pointer p-4 rounded-xl transition-all flex flex-col justify-between bg-surface-container-low hover:bg-powder-pink/30">
+<input class="sr-only" name="tier" onchange="updateTier('Classic Riad', 650, false)" type="radio" value="650"/>
+<div>
+<span class="inline-block px-2 py-0.5 mb-2 font-label-caps text-[10px] uppercase rounded-full bg-antique-gold/15 text-secondary tracking-widest font-semibold">Table &amp; Niche</span>
+<p class="font-title text-title text-charcoal-deep mb-1">Classic Riad</p>
+<p class="font-body-sm text-body-sm text-charcoal-deep/70 mb-3 text-[12px]">Refined side table &amp; salon compositions in local terracotta.</p>
+</div>
+<div class="font-headline-sm text-headline-sm text-dusty-rose font-semibold">
+                650 <span class="font-label-caps text-[11px] text-charcoal-deep/60">MAD / ea</span>
+</div>
+</label>
+<!-- Tier 2 (Active by default) -->
+<label class="tier-card active-tier relative cursor-pointer p-4 rounded-xl transition-all flex flex-col justify-between bg-powder-pink/40 shadow-sm">
+<input checked="" class="sr-only" name="tier" onchange="updateTier('Premium Medina', 1200, false)" type="radio" value="1200"/>
+<div>
+<span class="inline-block px-2 py-0.5 mb-2 font-label-caps text-[10px] uppercase rounded-full bg-dusty-rose text-canvas-ivory tracking-widest font-semibold">Patio Focal</span>
+<p class="font-title text-title text-charcoal-deep mb-1">Premium Medina</p>
+<p class="font-body-sm text-body-sm text-charcoal-deep/70 mb-3 text-[12px]">Large patio urns with scented garden roses and sculptural branches.</p>
+</div>
+<div class="font-headline-sm text-headline-sm text-dusty-rose font-semibold">
+                1,200 <span class="font-label-caps text-[11px] text-charcoal-deep/60">MAD / ea</span>
+</div>
+</label>
+<!-- Tier 3 -->
+<label class="tier-card relative cursor-pointer p-4 rounded-xl transition-all flex flex-col justify-between bg-surface-container-low hover:bg-powder-pink/30">
+<input class="sr-only" name="tier" onchange="updateTier('Signature Royal', 2400, true)" type="radio" value="2400"/>
+<div>
+<span class="inline-block px-2 py-0.5 mb-2 font-label-caps text-[10px] uppercase rounded-full bg-antique-gold text-canvas-ivory tracking-widest font-semibold">Fountain Ritual</span>
+<p class="font-title text-title text-charcoal-deep mb-1">Signature Royal</p>
+<p class="font-body-sm text-body-sm text-charcoal-deep/70 mb-3 text-[12px]">Monumental entrance displays plus full basin floating petal art.</p>
+</div>
+<div class="font-headline-sm text-headline-sm text-dusty-rose font-semibold">
+                2,400 <span class="font-label-caps text-[11px] text-charcoal-deep/60">MAD / ea</span>
+</div>
+</label>
+</div>
+</div>
+<!-- STEP 3: AESTHETIC PALETTE PREFERENCE -->
+<div class="pt-2">
+<label class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider font-semibold block mb-3">
+            3. Aesthetic &amp; Floral Character
+          </label>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+<button class="palette-btn px-4 py-3 rounded-lg text-left transition-all bg-powder-pink/50 shadow-sm flex items-center justify-between" onclick="selectPalette(this, 'Moroccan Garden Roses (Rose de Mai)')" type="button">
+<span class="font-body-sm text-body-sm font-medium text-charcoal-deep">Moroccan Garden Roses (Rose de Mai)</span>
+<span class="material-symbols-outlined text-[16px] text-dusty-rose">check_circle</span>
+</button>
+<button class="palette-btn px-4 py-3 rounded-lg text-left transition-all bg-surface-container-low hover:bg-powder-pink/30 flex items-center justify-between" onclick="selectPalette(this, 'Scented Jasmine &amp; Eucalyptus')" type="button">
+<span class="font-body-sm text-body-sm font-medium text-charcoal-deep">Scented Jasmine &amp; Eucalyptus</span>
+<span class="material-symbols-outlined text-[16px] text-charcoal-deep/20">circle</span>
+</button>
+<button class="palette-btn px-4 py-3 rounded-lg text-left transition-all bg-surface-container-low hover:bg-powder-pink/30 flex items-center justify-between" onclick="selectPalette(this, 'Minimalist Olive &amp; Dried Desert Flora')" type="button">
+<span class="font-body-sm text-body-sm font-medium text-charcoal-deep">Minimalist Olive &amp; Dried Desert Flora</span>
+<span class="material-symbols-outlined text-[16px] text-charcoal-deep/20">circle</span>
+</button>
+<button class="palette-btn px-4 py-3 rounded-lg text-left transition-all bg-surface-container-low hover:bg-powder-pink/30 flex items-center justify-between" onclick="selectPalette(this, 'Seasonal Medina Palette (Florist Choice)')" type="button">
+<span class="font-body-sm text-body-sm font-medium text-charcoal-deep">Seasonal Medina Palette (Florist Choice)</span>
+<span class="material-symbols-outlined text-[16px] text-charcoal-deep/20">circle</span>
+</button>
+</div>
+</div>
+<!-- STEP 4: DELIVERY LOGISTICS & RIAD ACCESS -->
+<div class="pt-2 flex flex-col gap-4">
+<label class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider font-semibold block">
+            4. Medina Delivery Location &amp; Schedule
+          </label>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-[10px] text-charcoal-deep/70 uppercase tracking-widest">Delivery Date</span>
+<input class="w-full bg-surface-container-low text-charcoal-deep font-body-sm text-body-sm px-4 py-2.5 rounded-lg focus:outline-none focus:bg-powder-pink/30" type="date" value="2025-05-18"/>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-[10px] text-charcoal-deep/70 uppercase tracking-widest">Time Window</span>
+<select class="w-full bg-surface-container-low text-charcoal-deep font-body-sm text-body-sm px-4 py-2.5 rounded-lg focus:outline-none focus:bg-powder-pink/30" id="time-window" onchange="updateSummary()">
+<option value="Morning 09:00 - 12:00">Morning (09:00 – 12:00)</option>
+<option value="Afternoon 14:00 - 18:00">Afternoon (14:00 – 18:00)</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-[10px] text-charcoal-deep/70 uppercase tracking-widest">Riad / Property Name</span>
+<input class="w-full bg-surface-container-low text-charcoal-deep font-body-sm text-body-sm px-4 py-2.5 rounded-lg focus:outline-none focus:bg-powder-pink/30" placeholder="e.g. Riad Jardin Secret" type="text"/>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-[10px] text-charcoal-deep/70 uppercase tracking-widest">Derb / Medina Access Gate</span>
+<input class="w-full bg-surface-container-low text-charcoal-deep font-body-sm text-body-sm px-4 py-2.5 rounded-lg focus:outline-none focus:bg-powder-pink/30" placeholder="e.g. Derb Dabachi, Bab Doukkala" type="text"/>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: Floating Live Price & Summary Card -->
+<div class="lg:col-span-5 sticky top-28">
+<div class="bg-canvas-ivory rounded-xl p-space-md md:p-space-lg shadow-xl relative overflow-hidden">
+<!-- Subtle Decorative Accent Ribbon -->
+<div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-antique-gold via-dusty-rose to-antique-gold"></div>
+<!-- Card Header -->
+<div class="flex items-center justify-between pb-space-sm mb-space-sm">
+<div>
+<span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.2em] block mb-0.5">Concierge Order</span>
+<h3 class="font-title text-title text-charcoal-deep">Arrangement Summary</h3>
+</div>
+<span class="material-symbols-outlined text-antique-gold text-[28px]">spa</span>
+</div>
+<!-- Itemized Breakdown -->
+<div class="flex flex-col gap-3 py-space-sm font-body-sm text-body-sm text-charcoal-deep/80">
+<div class="flex items-center justify-between">
+<span>Curation Tier</span>
+<span class="font-medium text-charcoal-deep" id="summary-tier-name">Premium Medina</span>
+</div>
+<div class="flex items-center justify-between">
+<span>Selected Quantity</span>
+<span class="font-medium text-charcoal-deep" id="summary-quantity">2 Arrangements</span>
+</div>
+<div class="flex items-center justify-between">
+<span>Selected Palette</span>
+<span class="font-medium text-charcoal-deep text-right truncate max-w-[180px]" id="summary-palette">Moroccan Garden Roses</span>
+</div>
+<div class="flex items-center justify-between text-antique-gold">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+                Medina White-Glove Hand Placement
+              </span>
+<span class="font-medium">Included</span>
+</div>
+<div class="flex items-center justify-between text-antique-gold">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">water_drop</span>
+                Fresh Water Vase Dressing &amp; Prep
+              </span>
+<span class="font-medium">Included</span>
+</div>
+<div class="hidden flex items-center justify-between text-dusty-rose" id="fountain-bonus-row">
+<span class="flex items-center gap-1.5 font-medium">
+<span class="material-symbols-outlined text-[16px]">all_inclusive</span>
+                Zellij Basin Float Petal Service
+              </span>
+<span class="font-medium">Complimentary</span>
+</div>
+</div>
+<!-- Live Price Total -->
+<div class="pt-space-md mt-space-sm flex items-end justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-charcoal-deep/60 uppercase tracking-widest block">Estimated Total</span>
+<span class="font-body-sm text-[11px] text-charcoal-deep/50">TVA &amp; delivery transport included</span>
+</div>
+<div class="text-right">
+<div class="font-headline-md text-headline-md text-dusty-rose font-bold leading-none">
+<span id="total-price">2,400</span> <span class="font-label-caps text-[14px] text-charcoal-deep">MAD</span>
+</div>
+</div>
+</div>
+<!-- Primary & Secondary CTA Buttons -->
+<div class="flex flex-col gap-3 mt-space-md">
+<a class="w-full py-3.5 px-6 bg-dusty-rose hover:bg-primary text-canvas-ivory text-center rounded-lg font-label-caps text-label-caps tracking-widest uppercase shadow-md transition-colors flex items-center justify-center gap-2" data-path="checkout" href="#">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span>Order and pay</span>
+</a>
+<a class="w-full py-2.5 px-4 bg-transparent text-charcoal-deep hover:text-dusty-rose text-center font-label-caps text-label-caps tracking-wider transition-colors flex items-center justify-center gap-2" href="https://wa.me/212642880848" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-antique-gold text-[16px]">chat</span>
+<span>Request a custom quote on WhatsApp</span>
+</a>
+</div>
+<!-- Trust & Service Assurances -->
+<div class="mt-space-md pt-space-sm bg-surface-container-low p-3.5 rounded-lg flex flex-col gap-2">
+<div class="flex items-center gap-2 text-charcoal-deep/75 font-body-sm text-[12px]">
+<span class="material-symbols-outlined text-antique-gold text-[16px]">manage_search</span>
+<span>Fresh morning cut guaranteed from local Ourika Valley growers.</span>
+</div>
+<div class="flex items-center gap-2 text-charcoal-deep/75 font-body-sm text-[12px]">
+<span class="material-symbols-outlined text-antique-gold text-[16px]">door_front</span>
+<span>White-glove placement directly inside your private riad patio or suites.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: MEDINA TESTIMONIAL BANNER (FULL CHARCOAL INVERSION) -->
+<section class="w-full bg-charcoal-deep text-canvas-ivory py-space-xl my-space-lg">
+<div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop text-center flex flex-col items-center">
+<span class="material-symbols-outlined text-antique-gold text-[36px] mb-space-sm">local_florist</span>
+<blockquote class="font-headline-sm text-headline-sm max-w-3xl italic font-normal text-canvas-ivory/95 mb-space-md leading-relaxed">
+        “BLOOM transformed our central fountain basin into an intoxicating cloud of fresh garden roses and orange water before our guests opened their suite doors. It has become an essential Medina signature.”
+      </blockquote>
+<div class="flex flex-col items-center gap-1">
+<span class="font-title text-title text-powder-pink font-semibold">Tarek &amp; Camille Bensouda</span>
+<span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.2em]">Proprietors, Riad Dar Al Nour · Medina Marrakech</span>
+</div>
+</div>
+</section>
+<!-- CLIENT-SIDE MICRO-INTERACTIONS FOR LIVE PRICE CALCULATION -->
+<script>
+    let state = {
+      quantity: 2,
+      tierPrice: 1200,
+      tierName: 'Premium Medina',
+      palette: 'Moroccan Garden Roses',
+      includesFountain: false
+    };
+
+    function setQuantity(qty) {
+      state.quantity = qty;
+      
+      // Update UI Stepper Buttons
+      document.querySelectorAll('.qty-btn').forEach(btn => {
+        if (parseInt(btn.getAttribute('data-qty')) === qty) {
+          btn.className = 'qty-btn py-3 rounded-lg text-center font-label-caps text-label-caps tracking-wider transition-all bg-dusty-rose text-canvas-ivory shadow-sm font-bold';
+        } else {
+          btn.className = 'qty-btn py-3 rounded-lg text-center font-label-caps text-label-caps tracking-wider transition-all bg-surface-container-low text-charcoal-deep hover:bg-powder-pink/50';
+        }
+      });
+
+      document.getElementById('qty-indicator').textContent = qty + (qty > 1 ? ' Arrangements' : ' Arrangement');
+      updateSummary();
+    }
+
+    function updateTier(name, price, isRoyal) {
+      state.tierName = name;
+      state.tierPrice = price;
+      state.includesFountain = isRoyal;
+
+      // Update Card Visual States
+      document.querySelectorAll('.tier-card').forEach(card => {
+        const input = card.querySelector('input');
+        if (input.checked) {
+          card.classList.add('bg-powder-pink/40', 'shadow-sm');
+          card.classList.remove('bg-surface-container-low');
+        } else {
+          card.classList.remove('bg-powder-pink/40', 'shadow-sm');
+          card.classList.add('bg-surface-container-low');
+        }
+      });
+
+      updateSummary();
+    }
+
+    function selectPalette(element, paletteName) {
+      state.palette = paletteName;
+
+      document.querySelectorAll('.palette-btn').forEach(btn => {
+        btn.classList.remove('bg-powder-pink/50', 'shadow-sm');
+        btn.classList.add('bg-surface-container-low');
+        const icon = btn.querySelector('.material-symbols-outlined');
+        icon.textContent = 'circle';
+        icon.className = 'material-symbols-outlined text-[16px] text-charcoal-deep/20';
+      });
+
+      element.classList.remove('bg-surface-container-low');
+      element.classList.add('bg-powder-pink/50', 'shadow-sm');
+      const activeIcon = element.querySelector('.material-symbols-outlined');
+      activeIcon.textContent = 'check_circle';
+      activeIcon.className = 'material-symbols-outlined text-[16px] text-dusty-rose';
+
+      updateSummary();
+    }
+
+    function updateSummary() {
+      const total = state.quantity * state.tierPrice;
+      
+      document.getElementById('summary-tier-name').textContent = state.tierName;
+      document.getElementById('summary-quantity').textContent = state.quantity + (state.quantity > 1 ? ' Arrangements' : ' Arrangement');
+      document.getElementById('summary-palette').textContent = state.palette;
+      document.getElementById('total-price').textContent = total.toLocaleString('en-US');
+
+      const fountainRow = document.getElementById('fountain-bonus-row');
+      if (state.includesFountain) {
+        fountainRow.classList.remove('hidden');
+      } else {
+        fountainRow.classList.add('hidden');
+      }
+    }
+  </script>
+</div></main><footer class="w-full bg-charcoal-deep text-canvas-ivory"><div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop items-start"><div class="lg:col-span-5 flex flex-col items-start gap-space-sm"><span class="font-headline-lg text-headline-lg text-canvas-ivory tracking-tight">BLOOM</span><span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.25em]">From Flowers to Moments · Marrakech</span><p class="font-body-md text-body-md text-canvas-ivory/70 max-w-md pt-space-xs">Haute floral architecture, botanical installations, and bespoke botanical arrangements for private riads, luxury palaces, destination weddings, and distinguished venues in Marrakech.</p><div class="pt-space-sm flex flex-col gap-2 font-body-sm text-body-sm text-canvas-ivory/80"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-antique-gold text-[18px]">location_on</span><span>Guéliz &amp; Medina Workshops, Marrakech, Morocco</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined text-antique-gold text-[18px]">call</span><span>+212 6 42 88 08 48</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined text-antique-gold text-[18px]">photo_camera</span><span>@bloom.ma.4u</span></div></div></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><span class="font-label-caps text-label-caps text-antique-gold tracking-[0.2em] uppercase font-semibold">Curated Services</span><nav class="flex flex-col gap-2.5 font-body-sm text-body-sm" data-active-classes="text-powder-pink font-semibold"><a aria-current="page" class="transition-colors text-powder-pink font-semibold" data-path="riads" href="#">Riad Floral Concierge</a><a class="text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="hotels" href="#">Hotel &amp; Palace Residencies</a><a class="text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="restaurants" href="#">Restaurant Installations</a><a class="text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="bouquet-delivery" href="#">Private Bouquet Delivery</a><a class="text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="contact" href="#">Custom Wedding Scenography</a><a class="text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="arabic-home" href="#">النسخة العربية (Arabic Edition)</a></nav></div><div class="lg:col-span-4 flex flex-col gap-space-sm"><span class="font-label-caps text-label-caps text-antique-gold tracking-[0.2em] uppercase font-semibold">Private Atelier Inquiries</span><p class="font-body-sm text-body-sm text-canvas-ivory/70">Subscribe to seasonal botanical monographs or request an initial consultation for destination installations.</p><form class="flex flex-col sm:flex-row gap-2 w-full pt-1"><input class="bg-charcoal-deep/90 text-canvas-ivory placeholder-canvas-ivory/40 text-body-sm px-4 py-2.5 rounded-lg border border-antique-gold/30 focus:outline-none focus:border-antique-gold flex-1" placeholder="Your email address" type="email"/><button class="bg-dusty-rose text-canvas-ivory hover:bg-primary font-label-caps text-label-caps uppercase tracking-widest px-5 py-2.5 rounded-lg transition-colors shrink-0" type="button">Inquire</button></form><span class="font-body-sm text-body-sm text-canvas-ivory/50 text-[11px]">Prompt responses via direct atelier liaison and WhatsApp.</span></div></div><div class="mt-space-lg pt-space-md border-t border-antique-gold/20 flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-canvas-ivory/50"><p>© 2025 BLOOM Marrakech. Crafted in Morocco. All rights reserved.</p><div class="flex items-center gap-space-md"><a class="hover:text-antique-gold transition-colors font-label-caps text-label-caps uppercase tracking-wider" data-path="contact" href="#">Bespoke Concierge</a><a class="hover:text-antique-gold transition-colors font-label-caps text-label-caps uppercase tracking-wider" data-path="admin" href="#">Atelier Access</a></div></div></div></footer></body></html>
