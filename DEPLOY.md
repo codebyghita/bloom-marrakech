@@ -1,62 +1,49 @@
-# Deploy BLOOM Marrakech (0 DH — Cloudflare Pages)
+# Deploy BLOOM Marrakech from GitHub (0 DH — Cloudflare Workers static assets)
 
-The site is a set of plain HTML files. `scripts/export_static.py` renders every
-page in EN / FR / AR, builds the CSS and copies images, fonts and JavaScript
-into `dist/`. Nothing runs on a server, nothing is saved, all orders go to
-WhatsApp.
+Flow: **GitHub repository → Cloudflare Workers Builds → automatic build → live site**.
+Every push to `main` rebuilds and republishes the site. No server, no database,
+no payment — all orders go to WhatsApp.
 
-## 1. Push the code to GitHub (`codebyghita`)
+Cloudflare now sends new Git projects through Workers Builds (the old Pages
+workflow is still available from the small "Continuer vers Pages" link at the
+bottom of the Create screen, but this repo is configured for Workers).
 
-Run these yourself (I never commit or push):
+## 1. Code on GitHub (`codebyghita`)
 
-```powershell
-git add .
-git commit -m "BLOOM website: EN/FR/AR, bouquets, mobile, static export"
-git branch -M main
-git remote add origin https://github.com/codebyghita/bloom-marrakech.git
-git push -u origin main
-```
+Repository: `https://github.com/codebyghita/bloom-marrakech`
 
-Create the empty repository `bloom-marrakech` on GitHub first.
-`dist/` is in `.gitignore`; Cloudflare builds it from the source.
+## 2. Connect the repository in Cloudflare
 
-## 2. Connect Cloudflare Pages to the GitHub repository
-
-In the Cloudflare dashboard (free plan):
-
-1. **Workers & Pages → Create → Pages → Connect to Git**
-2. Pick the `codebyghita/bloom-marrakech` repository.
-3. Build settings:
-   - **Framework preset:** None
+1. Cloudflare dashboard → **Workers & Pages → Create application**
+2. Choose **Continue with GitHub** → pick `codebyghita/bloom-marrakech`
+3. On the **Set up your application** screen:
+   - **Project name:** `bloom-marrakech` (must match `"name"` in
+     `wrangler.jsonc`; this gives
+     `https://bloom-marrakech.<your-subdomain>.workers.dev`)
    - **Build command:**
      ```bash
      python3 -m pip install -r requirements.txt && python3 scripts/export_static.py
      ```
-   - **Build output directory:** `dist`
-   - **Environment variable (optional if the default Python is old):**
-     `PYTHON_VERSION = 3.11`
-4. Save and Deploy.
+   - **Deploy command:** leave the default `npx wrangler deploy`
+   - **Preview command:** leave the default
+   - **Enable Preview builds** / **Protect with Cloudflare Access:** optional
+4. Click **Save and Deploy**.
 
-Cloudflare gives you a free `https://bloom-marrakech.pages.dev` address with
-HTTPS. Every push to `main` redeploys the site automatically.
+How it works: `scripts/export_static.py` builds Tailwind CSS, compiles the FR /
+AR translations, renders the 33 pages (EN / FR / AR) plus `404.html` into
+`dist/`, copies `assets/` to `dist/static/` and checks every link.
+`wrangler.jsonc` tells `wrangler deploy` to upload `dist/` as static assets and
+serve `404.html` for unknown URLs. Static asset requests do not count against
+the Worker request limit, so the free plan stays free.
 
-Build command explained: `requirements.txt` installs Django, django-tailwind-cli
-and polib; `scripts/export_static.py` builds Tailwind CSS, compiles the
-translations, renders the 33 pages + `404.html` into `dist/`, copies
-`assets/` to `dist/static/` and checks every link.
+Each `git push` to `main` redeploys automatically. The first build takes a
+couple of minutes.
 
-## Optional: deploy straight from your PC without the Git build
-
-If you prefer uploading the already-built folder:
+## Local check before pushing (optional)
 
 ```powershell
 venv\Scripts\python.exe scripts\export_static.py
-npx wrangler pages deploy dist --project-name=bloom-marrakech
 ```
-
-The first `wrangler` run opens the browser so you can log in to Cloudflare.
-`wrangler.toml` already points to `dist/` and the project name
-`bloom-marrakech` (rename both if you pick another project name).
 
 ## Before sharing the real link
 
@@ -67,5 +54,5 @@ The first `wrangler` run opens the browser so you can log in to Cloudflare.
 - Have a native Arabic speaker review `locale/ar-*.json`.
 - Fonts still come from Google Fonts (allowed for now); self-host them before
   a big campaign if you want zero third-party requests.
-- Add the real domain in Cloudflare Pages → Custom domains (the DNS is free on
-  Cloudflare; the domain name itself is the only possible cost).
+- Add the real domain in Cloudflare → Worker → Settings → Domains & Routes
+  (free Cloudflare DNS; the domain name itself is the only possible cost).
