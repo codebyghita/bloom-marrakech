@@ -1,17 +1,31 @@
-{% load tailwind_cli %}
+{% load static tailwind_cli i18n %}
+{% get_current_language as LANGUAGE_CODE %}
+{% get_current_language_bidi as LANGUAGE_BIDI %}
 <!DOCTYPE html>
-<html class="scroll-smooth" lang="en">
+<html class="scroll-smooth" lang="{{ LANGUAGE_CODE }}" dir="{% if LANGUAGE_BIDI %}rtl{% else %}ltr{% endif %}">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{% block title %}BLOOM Marrakech{% endblock %}</title>
+  <title>{% block title %}{% trans "BLOOM Marrakech" %}{% endblock %}</title>
+  <link rel="icon" type="image/svg+xml" href="{% static 'images/favicon.svg' %}" />
+  <meta name="theme-color" content="#FAF7F2" />
+  <!-- The site translates itself (EN / FR / AR). Browser auto-translation
+       turns the icon ligature names into words (remove -> SUPPRIMER) and the
+       wordmark into "FLEURIR", which breaks the page. -->
+  <meta name="google" content="notranslate" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Amiri:wght@400;700&family=Cairo:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- Icons: Material Symbols Outlined, self-hosted subset in assets/fonts/.
+       To add an icon, add its name to scripts/fetch_icons.py and run it. -->
   {% tailwind_css %}
 </head>
 <body class="bg-canvas-ivory text-charcoal-deep font-body-md text-body-md antialiased">
-  {% block content %}{% endblock %}
+  {% include "partials/navbar.html" %}
+  <main class="w-full pt-20 bg-canvas-ivory min-h-screen">
+    {% block content %}{% endblock %}
+  </main>
+  {% include "partials/footer.html" %}
+  <script src="{% static 'js/navbar.js' %}" defer></script>
 </body>
 </html>

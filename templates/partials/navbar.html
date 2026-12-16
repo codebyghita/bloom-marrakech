@@ -1,0 +1,55 @@
+{% load i18n %}
+<header class="fixed top-0 start-0 end-0 z-50 bg-canvas-ivory/95 backdrop-blur-md border-b border-antique-gold/15 shadow-[0_1px_12px_rgba(43,37,35,0.05)]">
+  <div class="h-20 w-full max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between gap-gutter">
+    <a class="flex items-center gap-space-sm shrink-0" href="{% url 'home' %}" aria-label="{% trans 'BLOOM Marrakech' %}">
+      {% include "partials/logo.html" %}
+      <span class="border-s border-antique-gold/30 ps-space-sm font-title text-title tracking-[0.22em] text-charcoal-deep leading-none font-semibold uppercase" translate="no">{% trans "BLOOM" %}</span>
+    </a>
+
+    <nav class="hidden xl:flex items-center gap-space-lg">
+      <a {% if request.resolver_match.url_name == 'home' %}aria-current="page" class="py-1 border-b border-antique-gold text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% else %}class="py-1 border-b border-transparent text-on-surface-variant hover:text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% endif %} href="{% url 'home' %}">{% trans "Home" %}</a>
+      <a {% if request.resolver_match.url_name == 'riads' %}aria-current="page" class="py-1 border-b border-antique-gold text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% else %}class="py-1 border-b border-transparent text-on-surface-variant hover:text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% endif %} href="{% url 'riads' %}">{% trans "Riads" %}</a>
+      <a {% if request.resolver_match.url_name == 'hotels' %}aria-current="page" class="py-1 border-b border-antique-gold text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% else %}class="py-1 border-b border-transparent text-on-surface-variant hover:text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% endif %} href="{% url 'hotels' %}">{% trans "Hotels" %}</a>
+      <a {% if request.resolver_match.url_name == 'restaurants' %}aria-current="page" class="py-1 border-b border-antique-gold text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% else %}class="py-1 border-b border-transparent text-on-surface-variant hover:text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% endif %} href="{% url 'restaurants' %}">{% trans "Restaurants" %}</a>
+      <a {% if request.resolver_match.url_name == 'bouquets' or request.resolver_match.url_name == 'bouquet_detail' %}aria-current="page" class="py-1 border-b border-antique-gold text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% else %}class="py-1 border-b border-transparent text-on-surface-variant hover:text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% endif %} href="{% url 'bouquets' %}">{% trans "Bouquets" %}</a>
+      <a class="py-1 border-b border-transparent text-on-surface-variant hover:text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors" href="{% url 'home' %}#contact-concierge">{% trans "Contact" %}</a>
+    </nav>
+
+    <div class="hidden xl:flex items-center gap-space-md shrink-0">
+      <div class="flex items-center gap-space-sm border-e border-antique-gold/25 pe-space-md">
+        {% for lang in LANGUAGE_LINKS %}
+        <a href="{{ lang.url }}" hreflang="{{ lang.code }}" title="{{ lang.name }}" class="inline-flex items-center justify-center px-1 py-3 -mx-1 -my-3 font-label-caps text-label-caps tracking-widest uppercase whitespace-nowrap transition-colors {% if lang.active %}text-dusty-rose{% else %}text-on-surface-variant hover:text-dusty-rose{% endif %}">{{ lang.short }}</a>
+        {% endfor %}
+      </div>
+
+      <a class="inline-flex items-center justify-center px-4 py-2 border border-antique-gold/60 rounded-lg text-antique-gold hover:bg-antique-gold hover:text-canvas-ivory font-label-caps text-label-caps tracking-[0.18em] uppercase whitespace-nowrap transition-colors" href="https://wa.me/{{ WHATSAPP_NUMBER }}" rel="noopener noreferrer" target="_blank">{% trans "WhatsApp" %}</a>
+    </div>
+
+    <button id="mobile-menu-toggle" type="button" class="xl:hidden h-11 w-11 text-charcoal-deep hover:text-dusty-rose transition-colors flex items-center justify-center" aria-expanded="false" aria-controls="mobile-nav-panel" aria-label="{% trans 'Toggle navigation menu' %}">
+      <span id="mobile-menu-icon" class="material-symbols-outlined text-[24px]" translate="no" aria-hidden="true">menu</span>
+    </button>
+  </div>
+
+  <div id="mobile-nav-panel" class="hidden xl:hidden bg-canvas-ivory/95 backdrop-blur-md border-t border-antique-gold/20 shadow-md max-h-[calc(100dvh-5rem)] overflow-y-auto overscroll-contain">
+    <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet py-space-md flex flex-col gap-space-md">
+      <nav class="flex flex-col gap-space-xs">
+        <a {% if request.resolver_match.url_name == 'home' %}aria-current="page" class="py-2.5 border-b border-antique-gold self-start text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% else %}class="py-2.5 text-on-surface-variant hover:text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% endif %} href="{% url 'home' %}">{% trans "Home" %}</a>
+        <a {% if request.resolver_match.url_name == 'riads' %}aria-current="page" class="py-2.5 border-b border-antique-gold self-start text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% else %}class="py-2.5 text-on-surface-variant hover:text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% endif %} href="{% url 'riads' %}">{% trans "Riads" %}</a>
+        <a {% if request.resolver_match.url_name == 'hotels' %}aria-current="page" class="py-2.5 border-b border-antique-gold self-start text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% else %}class="py-2.5 text-on-surface-variant hover:text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% endif %} href="{% url 'hotels' %}">{% trans "Hotels" %}</a>
+        <a {% if request.resolver_match.url_name == 'restaurants' %}aria-current="page" class="py-2.5 border-b border-antique-gold self-start text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% else %}class="py-2.5 text-on-surface-variant hover:text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% endif %} href="{% url 'restaurants' %}">{% trans "Restaurants" %}</a>
+        <a {% if request.resolver_match.url_name == 'bouquets' or request.resolver_match.url_name == 'bouquet_detail' %}aria-current="page" class="py-2.5 border-b border-antique-gold self-start text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% else %}class="py-2.5 text-on-surface-variant hover:text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors"{% endif %} href="{% url 'bouquets' %}">{% trans "Bouquets" %}</a>
+        <a class="py-2.5 text-on-surface-variant hover:text-dusty-rose font-label-caps text-label-caps tracking-[0.2em] uppercase whitespace-nowrap transition-colors" href="{% url 'home' %}#contact-concierge">{% trans "Contact" %}</a>
+      </nav>
+
+      <div class="pt-space-sm border-t border-antique-gold/20 flex items-center justify-between gap-gutter">
+        <div class="flex items-center -ms-2">
+          {% for lang in LANGUAGE_LINKS %}
+          <a href="{{ lang.url }}" hreflang="{{ lang.code }}" title="{{ lang.name }}" class="inline-flex h-11 w-11 items-center justify-center font-label-caps text-label-caps tracking-widest uppercase whitespace-nowrap transition-colors {% if lang.active %}text-dusty-rose{% else %}text-on-surface-variant hover:text-dusty-rose{% endif %}">{{ lang.short }}</a>
+          {% endfor %}
+        </div>
+
+        <a class="inline-flex h-11 items-center justify-center px-5 border border-antique-gold/60 rounded-lg text-antique-gold hover:bg-antique-gold hover:text-canvas-ivory font-label-caps text-label-caps tracking-[0.18em] uppercase whitespace-nowrap transition-colors" href="https://wa.me/{{ WHATSAPP_NUMBER }}" rel="noopener noreferrer" target="_blank">{% trans "WhatsApp" %}</a>
+      </div>
+    </div>
+  </div>
+</header>

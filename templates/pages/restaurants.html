@@ -1,0 +1,187 @@
+{% extends "base.html" %}
+{% load static i18n %}
+
+{% block title %}{% trans "Restaurant Scénographie — BLOOM Marrakech" %}{% endblock %}
+
+{% block content %}
+<!-- 1. HERO -->
+<section class="relative w-full max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop pt-10 pb-space-xl md:pt-14 overflow-hidden">
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center lg:items-start">
+    <div class="lg:col-span-6 flex flex-col z-10">
+      <div class="flex items-center gap-space-xs mb-space-sm">
+        <span class="w-10 h-px bg-antique-gold/60"></span>
+        <span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.25em]">{% trans "Atmospheric Scénographie for Dining" %}</span>
+      </div>
+      <h1 class="font-headline-lg text-headline-lg text-charcoal-deep tracking-tight mb-space-md leading-tight">
+        {% trans "From ceiling to table." %}
+      </h1>
+      <p class="font-body-lg text-body-lg text-charcoal-deep/80 mb-space-md font-light leading-relaxed">
+        {% trans "We transform dining rooms, rooftops, and secret patios into sensory wonders. Every petal, branch, and candle is curated to complement gastronomy, lighting, and acoustic intimacy." %}
+      </p>
+      <div class="flex flex-wrap gap-2 pt-2">
+        <span class="px-3.5 py-1.5 bg-surface-container-low text-charcoal-deep font-label-caps text-label-caps tracking-wider rounded-lg shadow-sm">{% trans "48h Turnaround" %}</span>
+        <span class="px-3.5 py-1.5 bg-surface-container-low text-charcoal-deep font-label-caps text-label-caps tracking-wider rounded-lg shadow-sm">{% trans "100% Marrakech Flora" %}</span>
+        <span class="px-3.5 py-1.5 bg-surface-container-low text-charcoal-deep font-label-caps text-label-caps tracking-wider rounded-lg shadow-sm">{% trans "Dining-Safe Foliage" %}</span>
+      </div>
+    </div>
+
+    <div class="lg:col-span-6 relative mt-space-md lg:mt-0">
+      <div class="relative w-full aspect-[4/3] max-h-[520px] sm:max-h-[560px] lg:aspect-[4/5] lg:max-h-[520px] rounded-xl overflow-hidden shadow-xl bg-surface-container">
+        <img class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" alt="{% trans 'Rose and jasmine canopy with hanging bulbs above restaurant tables' %}" src="{% static 'images/restaurants-hero.jpg' %}" />
+        <div class="absolute inset-0 bg-gradient-to-t from-charcoal-deep/60 via-transparent to-transparent"></div>
+        <div class="absolute bottom-6 start-6 end-6 text-canvas-ivory">
+          <p class="font-label-caps text-label-caps text-powder-pink tracking-widest uppercase mb-1">{% trans "Dining Salon" %}</p>
+          <p class="font-title text-title italic">{% trans "Light, Scent & Canopy" %}</p>
+        </div>
+      </div>
+      <div class="hidden sm:block absolute top-4 end-4 w-28 aspect-square rounded-xl overflow-hidden shadow-2xl bg-canvas-ivory p-2 lg:top-auto lg:-bottom-8 lg:-end-8 lg:w-48">
+        <img class="w-full h-full object-cover rounded-lg" alt="{% trans 'Dahlias and calla lilies in small glass bud vases' %}" src="{% static 'images/restaurants-hero-detail.jpg' %}" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. SENSORY NOTE -->
+<section class="w-full bg-surface-container-low py-space-lg">
+  <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+    <div class="flex flex-col sm:flex-row sm:items-center gap-space-sm md:gap-space-md">
+      <span class="material-symbols-outlined text-antique-gold text-[32px] shrink-0" translate="no" aria-hidden="true">spa</span>
+      <div>
+        <span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.25em] block mb-1">{% trans "Sensory Note" %}</span>
+        <p class="font-body-lg text-body-lg italic text-charcoal-deep/80">
+          {% trans "Foliage chosen specifically to avoid overpowering aromatic spices, delicate wines, and culinary nuances." %}
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. CHAPTERS -->
+<section class="w-full max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl">
+  <div class="max-w-2xl mb-space-lg">
+    <span class="font-label-caps text-label-caps text-antique-gold tracking-[0.25em] uppercase block mb-1">{% trans "Four Architectural Volumes" %}</span>
+    <h2 class="font-headline-md text-headline-md text-charcoal-deep mb-2">{% trans "The Scénographie Chapters" %}</h2>
+    <p class="font-body-md text-body-md text-charcoal-deep/70">
+      {% trans "Hospitality scenography requires a multi-tiered spatial strategy. We orchestrate botanical balance across four vertical vantage points — and you choose which ones your venue needs." %}
+    </p>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+    <!-- Chapter 01 -->
+    <article class="group flex flex-col bg-canvas-ivory rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+      <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="{% trans 'Hanging rose canopy with warm bulbs above the dining room' %}" src="{% static 'images/restaurants-ceiling.jpg' %}" loading="lazy" decoding="async" />
+        <div class="absolute top-4 start-4 bg-canvas-ivory/90 backdrop-blur-md px-3 py-1 rounded-full shadow-sm">
+          <span class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider">{% trans "Chapter 01" %}</span>
+        </div>
+      </div>
+      <div class="p-space-md flex flex-col flex-1">
+        <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+          <h3 class="font-title text-title text-charcoal-deep">{% trans "The Ceiling" %}</h3>
+          <span class="font-label-caps text-[10px] text-antique-gold uppercase tracking-widest">{% trans "Canopy Inversion" %}</span>
+        </div>
+        <p class="font-body-sm text-body-sm text-charcoal-deep/75">
+          {% trans "Suspended installations that envelop guests in scent and warmth without obstructing lines of sight. Load-tested aerial clouds of eucalyptus, olive foliage and woven palms absorb ambient echo and lower high ceilings to an intimate glow." %}
+        </p>
+        <ul class="mt-auto pt-space-sm flex flex-col gap-1.5">
+          <li class="flex items-center gap-2 font-label-caps text-[10px] uppercase tracking-widest text-charcoal-deep/55"><span class="w-1 h-1 rounded-full bg-antique-gold"></span>{% trans "Suspended Amaranth" %}</li>
+          <li class="flex items-center gap-2 font-label-caps text-[10px] uppercase tracking-widest text-charcoal-deep/55"><span class="w-1 h-1 rounded-full bg-antique-gold"></span>{% trans "Acoustic Buffering" %}</li>
+          <li class="flex items-center gap-2 font-label-caps text-[10px] uppercase tracking-widest text-charcoal-deep/55"><span class="w-1 h-1 rounded-full bg-antique-gold"></span>{% trans "Chandelier Intertwining" %}</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Chapter 02 -->
+    <article class="group flex flex-col bg-canvas-ivory rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+      <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="{% trans 'Bougainvillea climbing wooden columns beside restaurant tables' %}" src="{% static 'images/restaurants-structure.jpg' %}" loading="lazy" decoding="async" />
+        <div class="absolute top-4 start-4 bg-canvas-ivory/90 backdrop-blur-md px-3 py-1 rounded-full shadow-sm">
+          <span class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider">{% trans "Chapter 02" %}</span>
+        </div>
+      </div>
+      <div class="p-space-md flex flex-col flex-1">
+        <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+          <h3 class="font-title text-title text-charcoal-deep">{% trans "The Structure" %}</h3>
+          <span class="font-label-caps text-[10px] text-antique-gold uppercase tracking-widest">{% trans "Spatial Architecture" %}</span>
+        </div>
+        <p class="font-body-sm text-body-sm text-charcoal-deep/75">
+          {% trans "Living botanical dividers, archways and sculpted corners bringing the lushness of Majorelle indoors. Natural organic zoning that grants privacy to VIP banquettes while preserving the restaurant's visual flow." %}
+        </p>
+        <ul class="mt-auto pt-space-sm flex flex-col gap-1.5">
+          <li class="flex items-center gap-2 font-label-caps text-[10px] uppercase tracking-widest text-charcoal-deep/55"><span class="w-1 h-1 rounded-full bg-antique-gold"></span>{% trans "Handmade Brass Trellises" %}</li>
+          <li class="flex items-center gap-2 font-label-caps text-[10px] uppercase tracking-widest text-charcoal-deep/55"><span class="w-1 h-1 rounded-full bg-antique-gold"></span>{% trans "Majorelle Flora" %}</li>
+          <li class="flex items-center gap-2 font-label-caps text-[10px] uppercase tracking-widest text-charcoal-deep/55"><span class="w-1 h-1 rounded-full bg-antique-gold"></span>{% trans "Private Cabana Partitioning" %}</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Chapter 03 -->
+    <article class="group flex flex-col bg-canvas-ivory rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+      <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="{% trans 'Long dining table lined with glass vases of dahlias, roses and candles' %}" src="{% static 'images/restaurants-table.jpg' %}" loading="lazy" decoding="async" />
+        <div class="absolute top-4 start-4 bg-canvas-ivory/90 backdrop-blur-md px-3 py-1 rounded-full shadow-sm">
+          <span class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider">{% trans "Chapter 03" %}</span>
+        </div>
+      </div>
+      <div class="p-space-md flex flex-col flex-1">
+        <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+          <h3 class="font-title text-title text-charcoal-deep">{% trans "The Table" %}</h3>
+          <span class="font-label-caps text-[10px] text-antique-gold uppercase tracking-widest">{% trans "Intimate Focal" %}</span>
+        </div>
+        <p class="font-body-sm text-body-sm text-charcoal-deep/75">
+          {% trans "Unobtrusive, conversational centrepieces that allow effortless eye contact while radiating discreet luxury. Bespoke runners of garden roses, fresh pomegranates and locally thrown ceramic bud vases tuned to candlelight height." %}
+        </p>
+        <ul class="mt-auto pt-space-sm flex flex-col gap-1.5">
+          <li class="flex items-center gap-2 font-label-caps text-[10px] uppercase tracking-widest text-charcoal-deep/55"><span class="w-1 h-1 rounded-full bg-antique-gold"></span>{% trans "Sightline Compliant" %}</li>
+          <li class="flex items-center gap-2 font-label-caps text-[10px] uppercase tracking-widest text-charcoal-deep/55"><span class="w-1 h-1 rounded-full bg-antique-gold"></span>{% trans "Bespoke Moroccan Ceramics" %}</li>
+          <li class="flex items-center gap-2 font-label-caps text-[10px] uppercase tracking-widest text-charcoal-deep/55"><span class="w-1 h-1 rounded-full bg-antique-gold"></span>{% trans "Fresh Fig & Rose Runners" %}</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Chapter 04 -->
+    <article class="group flex flex-col bg-canvas-ivory rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+      <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="{% trans 'Close-up of dahlias, calla lilies and candles in small glass vases' %}" src="{% static 'images/restaurants-detail.jpg' %}" loading="lazy" decoding="async" />
+        <div class="absolute top-4 start-4 bg-canvas-ivory/90 backdrop-blur-md px-3 py-1 rounded-full shadow-sm">
+          <span class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider">{% trans "Chapter 04" %}</span>
+        </div>
+      </div>
+      <div class="p-space-md flex flex-col flex-1">
+        <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+          <h3 class="font-title text-title text-charcoal-deep">{% trans "The Detail" %}</h3>
+          <span class="font-label-caps text-[10px] text-antique-gold uppercase tracking-widest">{% trans "Micro Moments" %}</span>
+        </div>
+        <p class="font-body-sm text-body-sm text-charcoal-deep/75">
+          {% trans "The subtle micro-moments: scented napkin ties, bespoke bar florals and candlelit powder room arrangements. From edible cocktail garnish blossoms to single-stem menu accents that welcome diners to their seat." %}
+        </p>
+        <ul class="mt-auto pt-space-sm flex flex-col gap-1.5">
+          <li class="flex items-center gap-2 font-label-caps text-[10px] uppercase tracking-widest text-charcoal-deep/55"><span class="w-1 h-1 rounded-full bg-antique-gold"></span>{% trans "Edible Ourika Garnish Florals" %}</li>
+          <li class="flex items-center gap-2 font-label-caps text-[10px] uppercase tracking-widest text-charcoal-deep/55"><span class="w-1 h-1 rounded-full bg-antique-gold"></span>{% trans "Rosemary & Lavender Napkins" %}</li>
+          <li class="flex items-center gap-2 font-label-caps text-[10px] uppercase tracking-widest text-charcoal-deep/55"><span class="w-1 h-1 rounded-full bg-antique-gold"></span>{% trans "Restroom Botanical Staging" %}</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 4. REQUEST BUILDER -->
+{% include "partials/request_builder.html" %}
+
+<!-- 5. TASTING -->
+<section class="w-full bg-charcoal-deep text-canvas-ivory py-space-xl">
+  <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+    <div class="max-w-2xl">
+      <span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.25em] block mb-2">{% trans "Private Tastings" %}</span>
+      <h2 class="font-headline-sm text-headline-sm text-canvas-ivory mb-2">{% trans "Private Restaurant Tasting Consultations" %}</h2>
+      <p class="font-body-md text-body-md text-canvas-ivory/70">
+        {% trans "We mock-up physical table floral runners live during your dinner service preparation." %}
+      </p>
+    </div>
+    <a class="inline-flex w-full md:w-auto items-center justify-center gap-3 px-8 py-4 bg-dusty-rose text-canvas-ivory rounded font-label-caps text-label-caps uppercase tracking-widest hover:bg-primary transition-all duration-300 shadow-md hover:shadow-xl shrink-0" href="https://wa.me/{{ WHATSAPP_NUMBER }}" target="_blank" rel="noopener noreferrer">
+      <span>{% trans "Reserve Mockup Evening" %}</span>
+      <span class="material-symbols-outlined text-[18px] rtl:-scale-x-100" translate="no" aria-hidden="true">arrow_forward</span>
+    </a>
+  </div>
+</section>
+{% endblock %}

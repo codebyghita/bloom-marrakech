@@ -1,0 +1,141 @@
+{% extends "base.html" %}
+{% load static i18n %}
+
+{% block title %}{% trans "Riad Floral Concierge — BLOOM Marrakech" %}{% endblock %}
+
+{% block content %}
+<!-- 1. HERO -->
+<section class="relative w-full max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop pt-10 pb-space-xl md:pt-14 overflow-hidden">
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center lg:items-start">
+    <div class="lg:col-span-6 flex flex-col z-10">
+      <div class="flex items-center gap-space-xs mb-space-sm">
+        <span class="w-10 h-px bg-antique-gold/60"></span>
+        <span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.25em]">{% trans "Riad Floral Concierge" %}</span>
+      </div>
+      <h1 class="font-headline-lg text-headline-lg text-charcoal-deep tracking-tight mb-space-md leading-tight">
+        {% trans "Elevating the Medina's Most Enchanting Patios & Suites" %}
+      </h1>
+      <p class="font-body-lg text-body-lg text-charcoal-deep/80 mb-space-md font-light leading-relaxed">
+        {% trans "From fresh rose water petals floating in zellij fountains to dramatic terracotta urn compositions greeting guests upon arrival. We choreograph living botanical architecture tailored to the light, the shade and the quiet poetry of Marrakech's historic riads." %}
+      </p>
+      <div class="flex flex-wrap gap-2 pt-2">
+        <span class="px-3.5 py-1.5 bg-surface-container-low text-charcoal-deep font-label-caps text-label-caps tracking-wider rounded-lg shadow-sm">{% trans "Hand-Carved Urns" %}</span>
+        <span class="px-3.5 py-1.5 bg-surface-container-low text-charcoal-deep font-label-caps text-label-caps tracking-wider rounded-lg shadow-sm">{% trans "Zellij Petal Immersion" %}</span>
+        <span class="px-3.5 py-1.5 bg-surface-container-low text-charcoal-deep font-label-caps text-label-caps tracking-wider rounded-lg shadow-sm">{% trans "Early Dawn Sourcing" %}</span>
+      </div>
+    </div>
+
+    <div class="lg:col-span-6 relative mt-space-md lg:mt-0">
+      <div class="relative w-full aspect-[4/3] lg:aspect-[4/5] lg:max-h-[520px] rounded-xl overflow-hidden shadow-xl bg-surface-container">
+        <picture class="block w-full h-full">
+          <source media="(min-width: 1024px)" srcset="{% static 'images/riads-hero.jpg' %}" />
+          <img class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" alt="{% trans 'Riad courtyard with a zellij fountain overflowing with fresh roses' %}" src="{% static 'images/riads-hero-wide.jpg' %}" />
+        </picture>
+        <div class="absolute inset-0 bg-gradient-to-t from-charcoal-deep/60 via-transparent to-transparent"></div>
+        <div class="absolute bottom-6 start-6 end-6 text-canvas-ivory">
+          <p class="font-label-caps text-label-caps text-powder-pink tracking-widest uppercase mb-1">{% trans "Medina Heritage" %}</p>
+          <p class="font-title text-title italic">{% trans "L'Art de Vivre au Rythme des Fleurs" %}</p>
+        </div>
+      </div>
+      <div class="hidden sm:block absolute top-4 end-4 w-28 aspect-square rounded-xl overflow-hidden shadow-2xl bg-canvas-ivory p-2 lg:top-auto lg:-bottom-8 lg:-end-8 lg:w-48">
+        <img class="w-full h-full object-cover rounded-lg" alt="{% trans 'Fresh rose petals floating on water in a zellij fountain' %}" src="{% static 'images/riads-hero-detail.jpg' %}" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. EXAMPLES -->
+<section class="w-full bg-surface-container-low py-space-xl">
+  <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm mb-space-lg">
+      <div>
+        <span class="font-label-caps text-label-caps text-antique-gold tracking-[0.25em] uppercase block mb-1">{% trans "Permanent Repertory" %}</span>
+        <h2 class="font-headline-md text-headline-md text-charcoal-deep">{% trans "Curated Riad Compositions" %}</h2>
+      </div>
+      <p class="font-body-sm text-body-sm text-charcoal-deep/70 max-w-sm">
+        {% trans "Examples only. Every request is built around the flowers and quantities you choose below." %}
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+      <!-- Example 1 -->
+      <div class="group flex flex-col bg-canvas-ivory rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+        <div class="relative aspect-[3/4] w-full overflow-hidden bg-surface-container">
+          <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="{% trans 'Courtyard pool with loungers, an umbrella and palm trees' %}" src="{% static 'images/riads-example-patio.jpg' %}" loading="lazy" decoding="async" />
+          <div class="absolute top-4 start-4 bg-canvas-ivory/90 backdrop-blur-md px-3 py-1 rounded-full shadow-sm">
+            <span class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider">{% trans "Patio Ritual" %}</span>
+          </div>
+        </div>
+        <div class="p-space-md flex flex-col flex-1">
+          <h3 class="font-title text-title text-charcoal-deep mb-1">{% trans "The Patio Fountain Ritual" %}</h3>
+          <p class="font-body-sm text-body-sm text-charcoal-deep/75 mb-space-sm flex-1">
+            {% trans "Float bowls of fresh Damask rose heads, orange blossoms and scented botanicals for geometric water basins." %}
+          </p>
+          <div class="flex items-center justify-between pt-space-xs text-antique-gold">
+            <span class="font-label-caps text-label-caps uppercase tracking-widest">{% trans "Hydraulic & Patio Focus" %}</span>
+            <span class="material-symbols-outlined text-[18px]" translate="no" aria-hidden="true">water_drop</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Example 2 -->
+      <div class="group flex flex-col bg-canvas-ivory rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+        <div class="relative aspect-[3/4] w-full overflow-hidden bg-surface-container">
+          <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="{% trans 'Red roses and monstera leaves in a glass vase' %}" src="{% static 'images/riads-example-suite.jpg' %}" loading="lazy" decoding="async" />
+          <div class="absolute top-4 start-4 bg-canvas-ivory/90 backdrop-blur-md px-3 py-1 rounded-full shadow-sm">
+            <span class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider">{% trans "Suite Interior" %}</span>
+          </div>
+        </div>
+        <div class="p-space-md flex flex-col flex-1">
+          <h3 class="font-title text-title text-charcoal-deep mb-1">{% trans "The Suite Bahi" %}</h3>
+          <p class="font-body-sm text-body-sm text-charcoal-deep/75 mb-space-sm flex-1">
+            {% trans "Sculptural stems and garden roses gathered in handcrafted vases for master sleeping quarters." %}
+          </p>
+          <div class="flex items-center justify-between pt-space-xs text-antique-gold">
+            <span class="font-label-caps text-label-caps uppercase tracking-widest">{% trans "Scent-Neutral Suites" %}</span>
+            <span class="material-symbols-outlined text-[18px]" translate="no" aria-hidden="true">bed</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Example 3 -->
+      <div class="group flex flex-col bg-canvas-ivory rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+        <div class="relative aspect-[3/4] w-full overflow-hidden bg-surface-container">
+          <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="{% trans 'Terrace lounge with striped sofas, palms and a pool' %}" src="{% static 'images/riads-example-rooftop.jpg' %}" loading="lazy" decoding="async" />
+          <div class="absolute top-4 start-4 bg-canvas-ivory/90 backdrop-blur-md px-3 py-1 rounded-full shadow-sm">
+            <span class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider">{% trans "Terrace & Sun" %}</span>
+          </div>
+        </div>
+        <div class="p-space-md flex flex-col flex-1">
+          <h3 class="font-title text-title text-charcoal-deep mb-1">{% trans "The Rooftop Sunset Display" %}</h3>
+          <p class="font-body-sm text-body-sm text-charcoal-deep/75 mb-space-sm flex-1">
+            {% trans "Warm terracotta vessels with bougainvillea and desert grasses built for rooftop heat and breeze." %}
+          </p>
+          <div class="flex items-center justify-between pt-space-xs text-antique-gold">
+            <span class="font-label-caps text-label-caps uppercase tracking-widest">{% trans "Sun & Breeze Hardy" %}</span>
+            <span class="material-symbols-outlined text-[18px]" translate="no" aria-hidden="true">wb_sunny</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. REQUEST BUILDER -->
+{% include "partials/request_builder.html" %}
+
+<!-- 4. TESTIMONIAL -->
+<section class="w-full bg-charcoal-deep text-canvas-ivory py-space-xl">
+  <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop text-center flex flex-col items-center">
+    <span class="material-symbols-outlined text-antique-gold text-[36px] mb-space-sm" translate="no" aria-hidden="true">local_florist</span>
+    <blockquote class="font-headline-sm text-headline-sm max-w-3xl italic font-normal text-canvas-ivory/95 mb-space-md leading-relaxed">
+      {% trans "BLOOM transformed our central fountain basin into an intoxicating cloud of fresh garden roses and orange water before our guests opened their suite doors. It has become an essential Medina signature." %}
+    </blockquote>
+    <div class="flex flex-col items-center gap-1">
+      <span class="font-title text-title text-powder-pink font-semibold">{% trans "Tarek & Camille Bensouda" %}</span>
+      <span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.2em]">{% trans "Proprietors, Riad Dar Al Nour · Medina Marrakech" %}</span>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,152 @@
+{% load static i18n %}
+<!-- REQUEST BUILDER (shared by riads, restaurants and hotels) -->
+<section id="request" class="w-full max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl scroll-mt-24">
+  <div class="mb-space-lg text-center max-w-2xl mx-auto">
+    <span class="font-label-caps text-label-caps text-antique-gold tracking-[0.25em] uppercase block mb-1">{{ builder.eyebrow }}</span>
+    <h2 class="font-headline-md text-headline-md text-charcoal-deep mb-2">{{ builder.title }}</h2>
+    <p class="font-body-md text-body-md text-charcoal-deep/70">{{ builder.subtitle }}</p>
+  </div>
+
+  <div
+    id="request-builder"
+    data-whatsapp="https://wa.me/{{ WHATSAPP_NUMBER }}"
+    data-venue-word="{{ builder.venue_word }}"
+    data-date-word="{{ builder.date_word }}"
+    data-intro="{{ builder.intro }}"
+    data-label-arrangement="{% trans 'Arrangement' %}"
+    data-label-stems="{% trans 'stems' %}"
+    data-label-total="{% trans 'Total' %}"
+    data-label-florist="{% trans 'Florist choice (seasonal mix)' %}"
+    data-label-empty="{% trans 'Add your venue name, a date and your flowers to see the summary.' %}"
+    data-msg-thanks="{% trans 'Thank you.' %}"
+    class="grid grid-cols-1 min-[900px]:grid-cols-12 gap-gutter-desktop items-start"
+  >
+    <!-- LEFT: form -->
+    <div class="min-[900px]:col-span-7 flex flex-col gap-space-md bg-canvas-ivory p-4 sm:p-space-md md:p-space-lg rounded-xl shadow-sm">
+      <!-- Venue & date -->
+      <div>
+        <span class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider font-semibold block mb-3">
+          {% trans "1. Venue & Date" %}
+        </span>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="flex flex-col gap-1 sm:col-span-2">
+            <label class="font-label-caps text-[10px] text-charcoal-deep/70 uppercase tracking-widest" for="venue-name">{{ builder.venue_label }}</label>
+            <input id="venue-name" class="w-full bg-surface-container-low text-charcoal-deep font-body-sm text-body-sm px-4 py-2.5 rounded-lg focus:outline-none focus:bg-powder-pink/30 transition-colors" placeholder="{{ builder.venue_placeholder }}" type="text" autocomplete="organization" />
+          </div>
+          <div class="flex flex-col gap-1">
+            <label class="font-label-caps text-[10px] text-charcoal-deep/70 uppercase tracking-widest" for="event-date">{{ builder.date_label }}</label>
+            <input id="event-date" class="w-full bg-surface-container-low text-charcoal-deep font-body-sm text-body-sm px-4 py-2.5 rounded-lg focus:outline-none focus:bg-powder-pink/30 transition-colors" type="date" />
+          </div>
+          <div class="flex flex-col gap-1">
+            <label class="font-label-caps text-[10px] text-charcoal-deep/70 uppercase tracking-widest" for="schedule-select">{{ builder.option_label }}</label>
+            <select id="schedule-select" class="w-full bg-surface-container-low text-charcoal-deep font-body-sm text-body-sm px-4 py-2.5 rounded-lg focus:outline-none focus:bg-powder-pink/30 transition-colors">
+              {% for option in builder.options %}
+              <option data-msg="{{ option.label }}" value="{{ option.value }}">{{ option.label }}</option>
+              {% endfor %}
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Arrangements -->
+      <div class="pt-2">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-3 mb-3">
+          <span class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider font-semibold">
+            {% trans "2. Your Arrangements" %}
+          </span>
+          <span class="font-body-sm text-[11px] text-charcoal-deep/50">{% trans "Flowers and stems per arrangement" %}</span>
+        </div>
+
+        <div id="arrangements" class="flex flex-col gap-4"></div>
+
+        <button id="add-arrangement" type="button" class="mt-4 inline-flex items-center gap-2 py-2.5 font-label-caps text-label-caps uppercase tracking-widest text-dusty-rose hover:text-primary transition-colors">
+          <span class="material-symbols-outlined text-[18px]" translate="no" aria-hidden="true">add</span>
+          {% trans "Add another arrangement" %}
+        </button>
+      </div>
+    </div>
+
+    <!-- RIGHT: summary -->
+    <div class="min-[900px]:col-span-5 w-full min-[900px]:sticky min-[900px]:top-28">
+      <div class="bg-canvas-ivory rounded-xl shadow-xl overflow-hidden">
+        <div class="h-1.5 bg-gradient-to-r from-antique-gold via-dusty-rose to-antique-gold"></div>
+        <div class="p-space-md md:p-space-lg">
+          <div class="flex items-center justify-between pb-space-sm mb-space-sm border-b border-antique-gold/20">
+            <div>
+              <span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.2em] block mb-0.5">{% trans "Concierge Request" %}</span>
+              <h3 class="font-title text-title text-charcoal-deep">{% trans "Your Request" %}</h3>
+            </div>
+            <span class="material-symbols-outlined text-antique-gold text-[28px]" translate="no" aria-hidden="true">spa</span>
+          </div>
+
+          <div id="summary-body" class="flex flex-col gap-1 min-h-[80px]"></div>
+
+          <a id="send-request" href="https://wa.me/{{ WHATSAPP_NUMBER }}" target="_blank" rel="noopener noreferrer" class="mt-space-md w-full py-3.5 px-6 bg-dusty-rose hover:bg-primary text-canvas-ivory rounded-lg font-label-caps text-label-caps tracking-widest uppercase shadow-md transition-colors flex items-center justify-center gap-2">
+            <span class="material-symbols-outlined text-[18px]" translate="no" aria-hidden="true">chat</span>
+            <span>{% trans "Send on WhatsApp" %}</span>
+          </a>
+
+          <p id="form-hint" class="hidden mt-2 font-body-sm text-[12px] text-dusty-rose">{% trans "Please add the venue name and a date." %}</p>
+
+          <div class="mt-space-md pt-space-sm bg-surface-container-low p-3.5 rounded-lg flex flex-col gap-2">
+            <div class="flex items-center gap-2 text-charcoal-deep/75 font-body-sm text-[12px]">
+              <span class="material-symbols-outlined text-antique-gold text-[16px]" translate="no" aria-hidden="true">manage_search</span>
+              <span>{% trans "Fresh morning cut guaranteed from local Ourika Valley growers." %}</span>
+            </div>
+            <div class="flex items-center gap-2 text-charcoal-deep/75 font-body-sm text-[12px]">
+              <span class="material-symbols-outlined text-antique-gold text-[16px]" translate="no" aria-hidden="true">door_front</span>
+              <span>{% trans "White-glove placement inside your venue." %}</span>
+            </div>
+            <div class="flex items-center gap-2 text-charcoal-deep/75 font-body-sm text-[12px]">
+              <span class="material-symbols-outlined text-antique-gold text-[16px]" translate="no" aria-hidden="true">schedule</span>
+              <span>{% trans "Reply within 15 minutes during atelier hours." %}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Arrangement template (cloned by JS) -->
+  <template id="arrangement-template">
+    <div class="arrangement-card rounded-xl bg-surface-container-low/60 p-3.5 sm:p-5">
+      <div class="flex items-center justify-between mb-3">
+        <span class="arrangement-title font-label-caps text-label-caps uppercase tracking-widest text-antique-gold font-semibold">{% trans "Arrangement" %}</span>
+        <button type="button" class="remove-arrangement inline-flex h-9 w-9 items-center justify-center -my-2 -me-2 rounded-full text-charcoal-deep/40 hover:text-dusty-rose hover:bg-powder-pink/40 transition-colors" aria-label="{% trans 'Remove this arrangement' %}">
+          <span class="material-symbols-outlined text-[20px]" translate="no" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div class="flex flex-wrap gap-2 mb-2" role="group" aria-label="{% trans 'Where in the venue' %}">
+        {% for area in builder.areas %}
+        <button type="button" class="area-chip rounded-full border px-3.5 py-2 font-label-caps text-[10px] uppercase tracking-wider transition-colors" data-area="{{ area }}" aria-pressed="false">{{ area }}</button>
+        {% endfor %}
+      </div>
+
+      <div class="flowers-wrap transition-opacity">
+        {% for key, label in flowers %}
+        <div class="flower-row flex items-center justify-between gap-2 py-1.5 border-b border-antique-gold/10">
+          <span class="min-w-0 break-words font-body-sm text-body-sm text-charcoal-deep/85">{{ label }}</span>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button type="button" class="step-btn flex h-9 w-9 items-center justify-center rounded-full border border-antique-gold/40 text-antique-gold hover:bg-antique-gold hover:text-canvas-ivory transition-colors" data-step="-1" aria-label="{% trans 'One less' %}"><span class="material-symbols-outlined text-[18px]" translate="no" aria-hidden="true">remove</span></button>
+            <input type="text" inputmode="numeric" value="0" class="qty-input h-9 w-9 bg-transparent text-center font-body-sm text-body-sm text-charcoal-deep focus:outline-none" data-flower="{{ key }}" data-flower-label="{{ label }}" aria-label="{{ label }}" />
+            <button type="button" class="step-btn flex h-9 w-9 items-center justify-center rounded-full border border-antique-gold/40 text-antique-gold hover:bg-antique-gold hover:text-canvas-ivory transition-colors" data-step="1" aria-label="{% trans 'One more' %}"><span class="material-symbols-outlined text-[18px]" translate="no" aria-hidden="true">add</span></button>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+
+      <label class="mt-3 flex items-center gap-2.5 cursor-pointer py-2.5">
+        <input type="checkbox" class="florist-choice h-5 w-5 shrink-0 accent-dusty-rose" />
+        <span class="font-body-sm text-body-sm text-charcoal-deep/70">{% trans "Let the florist choose the seasonal mix" %}</span>
+      </label>
+
+      <div class="other-wrap mt-1 grid grid-cols-[1fr_auto] items-center gap-2 transition-opacity">
+        <input type="text" class="other-name w-full bg-canvas-ivory text-charcoal-deep font-body-sm text-body-sm px-3 py-2.5 rounded-lg focus:outline-none focus:bg-powder-pink/30 transition-colors" placeholder="{% trans 'Other flower' %}" aria-label="{% trans 'Other flower' %}" />
+        <input type="text" inputmode="numeric" value="0" class="other-qty h-11 w-16 bg-canvas-ivory text-charcoal-deep font-body-sm text-body-sm px-2 rounded-lg text-center focus:outline-none focus:bg-powder-pink/30 transition-colors" aria-label="{% trans 'Other flower stems' %}" />
+      </div>
+    </div>
+  </template>
+</section>
+
+<script src="{% static 'js/request-builder.js' %}?v=2"></script>

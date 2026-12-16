@@ -1,0 +1,1954 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: BLOOM\n"
+"Language: French\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: templates/pages/bouquet_detail.html
+msgid "1. Delivery"
+msgstr "1. Livraison"
+
+#: templates/partials/request_builder.html
+msgid "1. Venue & Date"
+msgstr "1. Lieu et date"
+
+#: templates/pages/restaurants.html
+msgid "100%% Marrakech Flora"
+msgstr "Fleurs 100 %% Marrakech"
+
+#: templates/pages/bouquet_detail.html
+msgid "2. The Card"
+msgstr "2. La carte"
+
+#: templates/partials/request_builder.html
+msgid "2. Your Arrangements"
+msgstr "2. Vos compositions"
+
+#: templates/pages/hotels.html
+msgid "24/7 Dispatch"
+msgstr "Livraison 24h/24"
+
+#: templates/pages/hotels.html
+msgid "24/7 Priority Dispatch"
+msgstr "Livraison prioritaire 24h/24"
+
+#: templates/pages/bouquet_detail.html
+msgid "3. Confirmation"
+msgstr "3. Confirmation"
+
+#: templates/pages/restaurants.html
+msgid "48h Turnaround"
+msgstr "Délai de 48 h"
+
+#: templates/partials/footer.html
+msgid "@bloom.ma.4u"
+msgstr "@bloom.ma.4u"
+
+#: pages/views.py
+msgid ""
+"A bridal bouquet of cream garden roses, baby ranunculus and olive leaves, "
+"bound with hand-dyed silk."
+msgstr ""
+"Un bouquet de mariée en roses de jardin crème, renoncules et feuilles "
+"d'olivier, lié d'une soie teinte à la main."
+
+#: templates/pages/bouquets.html
+msgid "A card, written by us"
+msgstr "Une carte, écrite par nous"
+
+#: pages/views.py
+msgid ""
+"A cascading composition of white roses and amaranthus in a hand-hammered "
+"antique brass urn, made for an entrance hall."
+msgstr ""
+"Une composition en cascade de roses blanches et d'amarante dans une urne en "
+"laiton antique martelée à la main, pensée pour un hall d'entrée."
+
+#: templates/pages/bouquet_detail.html
+msgid ""
+"A hand-written card travels with every bouquet. Choose its design and write "
+"your message."
+msgstr ""
+"Une carte manuscrite accompagne chaque bouquet. Choisissez son design et "
+"écrivez votre message."
+
+#: templates/pages/restaurants.html
+msgid "Acoustic Buffering"
+msgstr "Tampon acoustique"
+
+#: templates/partials/request_builder.html
+msgid "Add another arrangement"
+msgstr "Ajouter une autre composition"
+
+#: templates/partials/request_builder.html
+msgid "Add your venue name, a date and your flowers to see the summary."
+msgstr ""
+"Ajoutez le nom de votre lieu, une date et vos fleurs pour voir le "
+"récapitulatif."
+
+#: templates/pages/bouquet_detail.html
+msgid "Address"
+msgstr "Adresse"
+
+#: pages/views.py
+msgid "Afternoon (14:00 – 18:00)"
+msgstr "Après-midi (14h00 – 18h00)"
+
+#: pages/views.py
+msgid "Agdal"
+msgstr "Agdal"
+
+#: templates/pages/bouquet_detail.html
+msgid "All bouquets"
+msgstr "Tous les bouquets"
+
+#: templates/pages/hotels.html
+msgid "Architectural Floristry for Marrakech's Premier Hospitality"
+msgstr "Floristerie architecturale pour l'hôtellerie d'exception à Marrakech"
+
+#: templates/pages/home.html
+msgid "Architecture"
+msgstr "Architecture"
+
+#: templates/partials/request_builder.html
+msgid "Arrangement"
+msgstr "Composition"
+
+#: templates/pages/home.html
+msgid "Artisanal Discipline"
+msgstr "Discipline artisanale"
+
+#: templates/pages/home.html
+msgid "Artisanal Morning Assembly"
+msgstr "Assemblage artisanal du matin"
+
+#: templates/partials/footer.html
+msgid "Atelier Access"
+msgstr "Accès atelier"
+
+#: pages/views.py
+msgid "Atelier Direct Liaison"
+msgstr "Liaison directe avec l'atelier"
+
+#: templates/pages/home.html
+msgid "Atelier Dossier"
+msgstr "Dossier atelier"
+
+#: templates/pages/home.html
+msgid "Atelier Highlight"
+msgstr "Signature de l'atelier"
+
+#: templates/pages/home.html
+msgid "Atlas Harvested"
+msgstr "Récolté dans l'Atlas"
+
+#: templates/pages/restaurants.html
+msgid "Atmospheric Scénographie for Dining"
+msgstr "Scénographie atmosphérique pour la table"
+
+#: templates/pages/hotels.html
+msgid "Atrium & Entry"
+msgstr "Atrium et entrée"
+
+#: templates/partials/footer.html templates/partials/navbar.html
+msgid "BLOOM"
+msgstr "BLOOM"
+
+#: templates/base.html templates/partials/navbar.html
+msgid "BLOOM Marrakech"
+msgstr "BLOOM Marrakech"
+
+#: templates/partials/logo.html
+msgid "BLOOM Marrakech Logo"
+msgstr "Logo BLOOM Marrakech"
+
+#: templates/pages/home.html
+msgid "BLOOM Marrakech — Haute Floristerie & Scénographie"
+msgstr "BLOOM Marrakech — Haute floristerie et scénographie"
+
+#: templates/partials/footer.html
+msgid "BLOOM Marrakech. Crafted in Morocco. All rights reserved."
+msgstr "BLOOM Marrakech. Façonné au Maroc. Tous droits réservés."
+
+#: templates/pages/riads.html
+msgid ""
+"BLOOM transformed our central fountain basin into an intoxicating cloud of "
+"fresh garden roses and orange water before our guests opened their suite "
+"doors. It has become an essential Medina signature."
+msgstr ""
+"BLOOM a transformé le bassin de notre fontaine centrale en un nuage enivrant"
+" de roses de jardin fraîches et d'eau de fleur d'oranger avant l'ouverture "
+"des portes de nos suites. C'est devenu une signature essentielle de la "
+"médina."
+
+#: templates/pages/bouquet_detail.html
+msgid "Back to the collection"
+msgstr "Retour à la collection"
+
+#: templates/pages/home.html
+msgid "Bamboo pillars wrapped in pink bougainvillea inside a restaurant"
+msgstr ""
+"Piliers de bambou habillés de bougainvilliers roses dans un restaurant"
+
+#: templates/pages/bouquet_detail.html
+msgid "Bank transfer or cash on delivery"
+msgstr "Virement bancaire ou paiement à la livraison"
+
+#: templates/partials/footer.html
+msgid "Bespoke Concierge"
+msgstr "Conciergerie sur mesure"
+
+#: templates/pages/restaurants.html
+msgid "Bespoke Moroccan Ceramics"
+msgstr "Céramiques marocaines sur mesure"
+
+#: templates/pages/home.html
+msgid ""
+"Bespoke floral architecture, scented creations, and daily botanical "
+"curations for Marrakech's finest Riads, luxury palaces, and unforgettable "
+"private celebrations."
+msgstr ""
+"Architecture florale sur mesure, créations parfumées et compositions "
+"botaniques quotidiennes pour les plus beaux riads, palais de luxe et "
+"célébrations privées inoubliables de Marrakech."
+
+#: templates/pages/home.html
+msgid "Botanical Palette"
+msgstr "Palette botanique"
+
+#: pages/views.py
+msgid "Bougainvillea"
+msgstr "Bougainvillier"
+
+#: templates/pages/home.html
+msgid "Bougainvillea Arch"
+msgstr "Arche de bougainvilliers"
+
+#: templates/pages/restaurants.html
+msgid "Bougainvillea climbing wooden columns beside restaurant tables"
+msgstr ""
+"Bougainvilliers grimpant sur des colonnes en bois près des tables du "
+"restaurant"
+
+#: templates/pages/bouquet_detail.html
+msgid "Bouquet"
+msgstr "Bouquet"
+
+#: templates/partials/navbar.html
+msgid "Bouquets"
+msgstr "Bouquets"
+
+#: templates/pages/bouquets.html
+msgid "Bouquets — BLOOM Marrakech"
+msgstr "Bouquets — BLOOM Marrakech"
+
+#: templates/pages/bouquets.html
+msgid "Bouquets, Made This Morning"
+msgstr "Bouquets, faits ce matin"
+
+#: pages/views.py
+msgid "Bridal Cream"
+msgstr "Crème Nuptiale"
+
+#: templates/pages/home.html
+msgid "Candlelit Marrakech restaurant with floral ceiling installation"
+msgstr ""
+"Restaurant marrakchi aux bougies avec une installation florale au plafond"
+
+#: templates/pages/home.html
+msgid "Candlelit Riad Dinner Tables"
+msgstr "Tables de dîner aux bougies dans un riad"
+
+#: templates/pages/restaurants.html
+msgid "Canopy Inversion"
+msgstr "Inversion de canopée"
+
+#: templates/pages/bouquet_detail.html
+msgid "Card"
+msgstr "Carte"
+
+#: templates/pages/hotels.html
+msgid ""
+"Catering to high-volume luxury properties, storied palaces and discerning "
+"boutique hotels across the Hivernage, Palmeraie and Medina. We engineer "
+"structural botanical theatre designed to withstand Marrakech heat while "
+"maintaining impeccable five-star prestige."
+msgstr ""
+"Au service des établissements de luxe à forte fréquentation, des palais "
+"chargés d'histoire et des hôtels boutique exigeants de l'Hivernage, de la "
+"Palmeraie et de la médina. Nous concevons un théâtre botanique structurel "
+"pensé pour résister à la chaleur de Marrakech tout en préservant un prestige"
+" cinq étoiles irréprochable."
+
+#: pages/views.py
+msgid "Ceiling"
+msgstr "Plafond"
+
+#: templates/pages/restaurants.html
+msgid "Chandelier Intertwining"
+msgstr "Entrelacement de lustres"
+
+#: templates/pages/restaurants.html
+msgid "Chapter 01"
+msgstr "Chapitre 01"
+
+#: templates/pages/restaurants.html
+msgid "Chapter 02"
+msgstr "Chapitre 02"
+
+#: templates/pages/restaurants.html
+msgid "Chapter 03"
+msgstr "Chapitre 03"
+
+#: templates/pages/restaurants.html
+msgid "Chapter 04"
+msgstr "Chapitre 04"
+
+#: templates/pages/home.html
+#, python-format
+msgid "Chat on WhatsApp (%(number)s)"
+msgstr "Discuter sur WhatsApp (%(number)s)"
+
+#: templates/pages/bouquets.html
+msgid "Choose Your Bouquet"
+msgstr "Choisissez votre bouquet"
+
+#: templates/pages/home.html
+msgid ""
+"Choose from our Classic, Premium, or Signature collections tailored directly"
+" to your riad's courtyard light, villa palette, or dining occasion."
+msgstr ""
+"Choisissez parmi nos collections Classique, Premium ou Signature, adaptées à"
+" la lumière de la cour de votre riad, à la palette de votre villa ou à votre"
+" occasion de réception."
+
+#: templates/pages/bouquets.html
+msgid "Choose the card design and write your message at the next step."
+msgstr ""
+"Choisissez le design de la carte et écrivez votre message à l'étape "
+"suivante."
+
+#: pages/views.py
+msgid ""
+"Choose the chapters you want to dress, the flowers and the stems for each "
+"one. We confirm the quote on WhatsApp — nothing is charged here."
+msgstr ""
+"Choisissez les chapitres à habiller, les fleurs et les tiges pour chacun. "
+"Nous confirmons le devis sur WhatsApp — rien n'est débité ici."
+
+#: pages/views.py
+msgid ""
+"Choose the zones you want dressed, the flowers and the stems for each one, "
+"and how often you want them refreshed. We confirm the quote on WhatsApp — "
+"nothing is charged here."
+msgstr ""
+"Choisissez les zones à habiller, les fleurs et les tiges pour chacune, et la"
+" fréquence de renouvellement. Nous confirmons le devis sur WhatsApp — rien "
+"n'est débité ici."
+
+#: pages/views.py
+msgid ""
+"Choose your flowers, the quantity of each stem and the date you would like "
+"them. We confirm the quote on WhatsApp — nothing is charged here."
+msgstr ""
+"Choisissez vos fleurs, la quantité de chaque tige et la date souhaitée. Nous"
+" confirmons le devis sur WhatsApp — rien n'est débité ici."
+
+#: templates/pages/bouquet_detail.html
+msgid "Choose your zone"
+msgstr "Choisissez votre zone"
+
+#: templates/pages/home.html
+msgid "Climate-Controlled Courier"
+msgstr "Coursier à température contrôlée"
+
+#: templates/pages/restaurants.html
+msgid "Close-up of dahlias, calla lilies and candles in small glass vases"
+msgstr ""
+"Gros plan sur des dahlias, des arums et des bougies dans de petits vases en "
+"verre"
+
+#: templates/pages/hotels.html
+msgid "Composure in Every Season"
+msgstr "Sang-froid en toute saison"
+
+#: templates/partials/request_builder.html
+msgid "Concierge Request"
+msgstr "Demande de conciergerie"
+
+#: pages/views.py
+msgid "Configure Your Hotel Residency"
+msgstr "Composez votre résidence hôtelière"
+
+#: templates/pages/home.html
+msgid "Consultation via WhatsApp"
+msgstr "Consultation via WhatsApp"
+
+#: templates/partials/navbar.html
+msgid "Contact"
+msgstr "Contact"
+
+#: templates/pages/hotels.html
+msgid "Continuous Perfection"
+msgstr "Perfection continue"
+
+#: templates/pages/home.html
+msgid "Contract Engagements"
+msgstr "Engagements contractuels"
+
+#: pages/views.py
+msgid "Coral Atelier"
+msgstr "Atelier Corail"
+
+#: templates/pages/home.html
+msgid "Coral rose bouquet wrapped in pale pink paper with gypsophila"
+msgstr "Bouquet de roses corail enveloppé de papier rose pâle avec du gypso"
+
+#: pages/views.py
+msgid "Coral roses, gypsophila, silk ribbon"
+msgstr "Roses corail, gypso, ruban de soie"
+
+#: templates/pages/home.html
+msgid ""
+"Courtyard fountains layered with fresh petals and sculpted patio vessels for"
+" private guest sanctuaries."
+msgstr ""
+"Fontaines de cour habillées de pétales frais et de vases de patio sculptés "
+"pour les sanctuaires privés de nos hôtes."
+
+#: templates/pages/riads.html
+msgid "Courtyard pool with loungers, an umbrella and palm trees"
+msgstr "Piscine de cour avec transats, un parasol et des palmiers"
+
+#: pages/views.py
+msgid "Cream roses, ranunculus, olive branches"
+msgstr "Roses crème, renoncules, branches d'olivier"
+
+#: templates/pages/riads.html
+msgid "Curated Riad Compositions"
+msgstr "Compositions de riad sélectionnées"
+
+#: templates/partials/footer.html
+msgid "Curated Services"
+msgstr "Services sélectionnés"
+
+#: templates/pages/home.html
+msgid "Curation & Palette Selection"
+msgstr "Sélection de la composition et de la palette"
+
+#: templates/partials/footer.html
+msgid "Custom Wedding Scenography"
+msgstr "Scénographie de mariage sur mesure"
+
+#: templates/pages/bouquet_detail.html
+msgid "Cut and assembled the morning of delivery."
+msgstr "Coupé et assemblé le matin de la livraison."
+
+#: templates/pages/bouquets.html
+msgid "Cut the same morning"
+msgstr "Coupé le matin même"
+
+#: templates/pages/restaurants.html
+msgid "Dahlias and calla lilies in small glass bud vases"
+msgstr "Dahlias et arums dans de petits vases en verre"
+
+#: templates/pages/hotels.html
+msgid "Daily Maintenance Included"
+msgstr "Entretien quotidien inclus"
+
+#: templates/pages/home.html
+msgid "Daily early-morning atelier cuts from Ourika Valley growers."
+msgstr ""
+"Cueillettes quotidiennes à l'aube chez les producteurs de la vallée de "
+"l'Ourika."
+
+#: pages/views.py templates/pages/bouquet_detail.html
+msgid "Date"
+msgstr "Date"
+
+#: templates/pages/hotels.html
+msgid ""
+"Delicate bedside posies, fragrant Essaouira tuberose, gardenia heads in low "
+"ceramic bowls and amenity-paired vignettes for presidential arrivals and "
+"honeymooning guests."
+msgstr ""
+"Petits bouquets de chevet délicats, tubéreuses parfumées d'Essaouira, "
+"gardénias dans de basses coupes en céramique et saynètes assorties aux "
+"attentions pour les arrivées présidentielles et les hôtes en lune de miel."
+
+#: templates/pages/bouquet_detail.html
+msgid "Delivery"
+msgstr "Livraison"
+
+#: pages/views.py templates/pages/bouquet_detail.html
+msgid "Delivery Date"
+msgstr "Date de livraison"
+
+#: templates/pages/bouquet_detail.html
+msgid "Delivery Zone"
+msgstr "Zone de livraison"
+
+#: templates/pages/home.html
+msgid "Destination / Venue"
+msgstr "Destination / Lieu"
+
+#: pages/views.py
+msgid "Detail"
+msgstr "Détail"
+
+#: templates/pages/restaurants.html
+msgid "Dining Salon"
+msgstr "Salon de réception"
+
+#: templates/pages/restaurants.html
+msgid "Dining-Safe Foliage"
+msgstr "Feuillage compatible avec la table"
+
+#: templates/pages/home.html
+msgid "Direct Atelier Liaison"
+msgstr "Liaison directe avec l'atelier"
+
+#: pages/views.py
+msgid "Direct Medina Dispatch"
+msgstr "Dépêche directe depuis la médina"
+
+#: templates/pages/home.html
+msgid "Discover"
+msgstr "Découvrir"
+
+#: pages/views.py
+msgid "Dried"
+msgstr "Séché"
+
+#: pages/views.py
+msgid ""
+"Dried pampas, olive branches and preserved roses, arranged to last for "
+"months without water."
+msgstr ""
+"Pampas séché, branches d'olivier et roses préservées, arrangés pour durer "
+"des mois sans eau."
+
+#: templates/pages/home.html
+msgid "Dusk patio with pergola, warm string lights and coral cushions"
+msgstr ""
+"Patio au crépuscule avec pergola, guirlandes chaleureuses et coussins corail"
+
+#: templates/pages/hotels.html
+msgid ""
+"Each installation is bespoke to the property's architectural orientation, "
+"ambient airflow and guest footfall geometry."
+msgstr ""
+"Chaque installation est conçue sur mesure selon l'orientation architecturale"
+" du lieu, la circulation de l'air et la géométrie des flux de clients."
+
+#: templates/pages/riads.html
+msgid "Early Dawn Sourcing"
+msgstr "Sourcing à l'aube"
+
+#: templates/pages/restaurants.html
+msgid "Edible Ourika Garnish Florals"
+msgstr "Fleurs comestibles de l'Ourika"
+
+#: templates/pages/riads.html
+msgid "Elevating the Medina's Most Enchanting Patios & Suites"
+msgstr "Sublimer les patios et les suites les plus enchanteurs de la médina"
+
+#: templates/pages/home.html
+msgid "English, Français, العربية"
+msgstr "English, Français, العربية"
+
+#: templates/pages/home.html
+msgid ""
+"Every stem guaranteed pristine for 5+ days or replaced without dispute."
+msgstr ""
+"Chaque tige est garantie impeccable 5 jours ou plus, ou remplacée sans "
+"discussion."
+
+#: templates/pages/riads.html
+msgid ""
+"Examples only. Every request is built around the flowers and quantities you "
+"choose below."
+msgstr ""
+"Exemples uniquement. Chaque demande est construite autour des fleurs et des "
+"quantités que vous choisissez ci-dessous."
+
+#: templates/pages/home.html
+msgid "Explore Hotels"
+msgstr "Explorer les hôtels"
+
+#: templates/pages/home.html
+msgid "Explore Restaurants"
+msgstr "Explorer les restaurants"
+
+#: templates/pages/home.html
+msgid "Explore Riads"
+msgstr "Explorer les riads"
+
+#: templates/404.html
+msgid "Explore the bouquets"
+msgstr "Découvrir les bouquets"
+
+#: templates/pages/riads.html
+msgid ""
+"Float bowls of fresh Damask rose heads, orange blossoms and scented "
+"botanicals for geometric water basins."
+msgstr ""
+"Faites flotter des coupes de roses de Damas fraîches, de fleurs d'oranger et"
+" de botaniques parfumées dans les bassins géométriques."
+
+#: templates/pages/bouquet_detail.html
+msgid "Floral wreath"
+msgstr "Couronne florale"
+
+#: templates/partials/request_builder.html
+msgid "Florist choice (seasonal mix)"
+msgstr "Choix du fleuriste (mélange de saison)"
+
+#: templates/partials/request_builder.html
+msgid "Flowers and stems per arrangement"
+msgstr "Fleurs et tiges par composition"
+
+#: templates/pages/home.html
+msgid "Flowers for"
+msgstr "Fleurs pour"
+
+#: templates/pages/restaurants.html
+msgid ""
+"Foliage chosen specifically to avoid overpowering aromatic spices, delicate "
+"wines, and culinary nuances."
+msgstr ""
+"Feuillage choisi spécifiquement pour ne pas masquer les épices aromatiques, "
+"les vins délicats et les nuances culinaires."
+
+#: templates/pages/home.html
+msgid "Follow the Atelier"
+msgstr "Suivre l'atelier"
+
+#: pages/views.py
+msgid "Fountain"
+msgstr "Fontaine"
+
+#: templates/pages/restaurants.html
+msgid "Four Architectural Volumes"
+msgstr "Quatre volumes architecturaux"
+
+#: templates/pages/home.html
+msgid "Four Curated Worlds"
+msgstr "Quatre univers sélectionnés"
+
+#: templates/pages/home.html
+msgid "Fragrance Signature"
+msgstr "Signature olfactive"
+
+#: templates/pages/home.html
+msgid ""
+"Fresh 6:00 AM harvests of Atlas roses, eucalyptus, and delicate stems "
+"assembled by master florists at our Guéliz workshop."
+msgstr ""
+"Cueillettes fraîches à 6h00 de roses de l'Atlas, d'eucalyptus et de tiges "
+"délicates, assemblées par nos maîtres fleuristes à l'atelier de Guéliz."
+
+#: templates/pages/restaurants.html
+msgid "Fresh Fig & Rose Runners"
+msgstr "Chemins de table figues fraîches et roses"
+
+#: templates/partials/request_builder.html
+msgid "Fresh morning cut guaranteed from local Ourika Valley growers."
+msgstr ""
+"Coupe fraîche du matin garantie chez les producteurs locaux de la vallée de "
+"l'Ourika."
+
+#: templates/pages/riads.html
+msgid "Fresh rose petals floating on water in a zellij fountain"
+msgstr "Pétales de rose frais flottant sur l'eau d'une fontaine en zellige"
+
+#: templates/pages/bouquets.html
+msgid "Fresh stems from Ourika Valley growers, assembled before delivery."
+msgstr ""
+"Tiges fraîches des producteurs de la vallée de l'Ourika, assemblées avant la"
+" livraison."
+
+#: templates/pages/hotels.html
+msgid "Fresh stems, placed before service."
+msgstr "Tiges fraîches, mises en place avant le service."
+
+#: templates/pages/home.html
+msgid "Freshness Commitment"
+msgstr "Engagement de fraîcheur"
+
+#: templates/partials/footer.html
+msgid "From Flowers to Moments · Marrakech"
+msgstr "Des fleurs aux instants · Marrakech"
+
+#: templates/pages/restaurants.html
+msgid "From ceiling to table."
+msgstr "Du plafond à la table."
+
+#: templates/pages/riads.html
+msgid ""
+"From fresh rose water petals floating in zellij fountains to dramatic "
+"terracotta urn compositions greeting guests upon arrival. We choreograph "
+"living botanical architecture tailored to the light, the shade and the quiet"
+" poetry of Marrakech's historic riads."
+msgstr ""
+"Des pétales de rose flottant sur l'eau des fontaines en zellige aux "
+"compositions spectaculaires en urnes de terre cuite qui accueillent les "
+"invités dès leur arrivée. Nous orchestrons une architecture botanique "
+"vivante, pensée pour la lumière, l'ombre et la poésie silencieuse des riads "
+"historiques de Marrakech."
+
+#: templates/pages/bouquet_detail.html
+msgid "Full Name"
+msgstr "Nom complet"
+
+#: pages/views.py
+msgid "Garden Roses"
+msgstr "Roses de jardin"
+
+#: templates/pages/home.html
+msgid "Garden daybed with striped cushions beside a pool"
+msgstr "Lit de jardin à coussins rayés au bord d'une piscine"
+
+#: templates/pages/home.html
+msgid "Gastronomic Mood"
+msgstr "Ambiance gastronomique"
+
+#: templates/pages/bouquet_detail.html
+msgid "Gold monogram"
+msgstr "Monogramme doré"
+
+#: pages/views.py templates/pages/hotels.html
+msgid "Grand Lobby"
+msgstr "Grand hall"
+
+#: templates/pages/hotels.html
+msgid "Grand Lobby Monumental"
+msgstr "Grand hall monumental"
+
+#: templates/pages/home.html
+msgid "Grand Scale"
+msgstr "Grande échelle"
+
+#: templates/pages/hotels.html
+msgid ""
+"Grand palace lobby with a monumental white floral centerpiece on a marble "
+"table"
+msgstr ""
+"Hall d'un grand palais avec une composition florale blanche monumentale sur "
+"une table en marbre"
+
+#: pages/views.py
+msgid "Gueliz"
+msgstr "Guéliz"
+
+#: templates/partials/footer.html
+msgid "Guéliz & Medina Workshops, Marrakech, Morocco"
+msgstr "Ateliers de Guéliz et de la médina, Marrakech, Maroc"
+
+#: templates/pages/home.html
+msgid "Hand Delivered"
+msgstr "Livré à la main"
+
+#: templates/pages/bouquets.html
+msgid "Hand delivered"
+msgstr "Livré à la main"
+
+#: templates/pages/bouquet_detail.html
+msgid "Hand delivered in Marrakech"
+msgstr "Livré à la main à Marrakech"
+
+#: templates/pages/riads.html
+msgid "Hand-Carved Urns"
+msgstr "Urnes sculptées à la main"
+
+#: pages/views.py
+msgid "Hand-tied"
+msgstr "Composé à la main"
+
+#: pages/views.py
+msgid ""
+"Hand-tied coral roses under a veil of gypsophila, wrapped in pale pink paper"
+" and finished with a silk ribbon."
+msgstr ""
+"Roses corail composées à la main sous un voile de gypso, enveloppées de "
+"papier rose pâle et nouées d'un ruban de soie."
+
+#: templates/pages/home.html
+msgid ""
+"Hand-tied signature bouquets, calligraphy notes and same-day hand delivery."
+msgstr ""
+"Bouquets signature composés à la main, cartes calligraphiées et livraison à "
+"la main le jour même."
+
+#: templates/pages/bouquet_detail.html
+msgid "Hand-written card included, no extra charge."
+msgstr "Carte manuscrite incluse, sans supplément."
+
+#: templates/pages/restaurants.html
+msgid "Handmade Brass Trellises"
+msgstr "Treillages en laiton faits main"
+
+#: templates/pages/home.html
+msgid ""
+"Hanging pergolas, evening candlescapes and heat-resilient dining "
+"installations."
+msgstr ""
+"Pergolas suspendues, paysages de bougies le soir et installations de table "
+"résistantes à la chaleur."
+
+#: templates/pages/restaurants.html
+msgid "Hanging rose canopy with warm bulbs above the dining room"
+msgstr ""
+"Canopée de roses suspendue avec des ampoules chaudes au-dessus de la salle à"
+" manger"
+
+#: templates/pages/home.html
+msgid "Haute Collections"
+msgstr "Collections d'exception"
+
+#: templates/pages/home.html
+msgid "Haute Floristerie & Scénographie · Marrakech"
+msgstr "Haute Floristerie et Scénographie · Marrakech"
+
+#: templates/partials/footer.html
+msgid ""
+"Haute floral architecture, botanical installations, and bespoke botanical "
+"arrangements for private riads, luxury palaces, destination weddings, and "
+"distinguished venues in Marrakech."
+msgstr ""
+"Architecture florale d'exception, installations botaniques et compositions "
+"sur mesure pour les riads privés, les palais de luxe, les mariages de "
+"destination et les lieux de prestige à Marrakech."
+
+#: pages/views.py
+msgid "Hello BLOOM, I would like a floral request for my hotel."
+msgstr "Bonjour BLOOM, je souhaite une demande florale pour mon hôtel."
+
+#: pages/views.py
+msgid "Hello BLOOM, I would like a floral request for my restaurant."
+msgstr "Bonjour BLOOM, je souhaite une demande florale pour mon restaurant."
+
+#: pages/views.py
+msgid "Hello BLOOM, I would like a floral request for my riad."
+msgstr "Bonjour BLOOM, je souhaite une demande florale pour mon riad."
+
+#: templates/pages/bouquet_detail.html
+msgid "Hello BLOOM, I would like to reserve a bouquet."
+msgstr "Bonjour BLOOM, je souhaite réserver un bouquet."
+
+#: pages/views.py
+msgid "Hivernage"
+msgstr "Hivernage"
+
+#: templates/partials/navbar.html
+msgid "Home"
+msgstr "Accueil"
+
+#: templates/pages/home.html
+msgid "Hospitality"
+msgstr "Hôtellerie"
+
+#: pages/views.py
+msgid "Hospitality Concierge"
+msgstr "Conciergerie hôtelière"
+
+#: templates/pages/hotels.html
+msgid "Hospitality Design Disciplines"
+msgstr "Disciplines du design hôtelier"
+
+#: templates/pages/hotels.html
+msgid "Hospitality Desk"
+msgstr "Service hôtelier"
+
+#: templates/pages/restaurants.html
+msgid ""
+"Hospitality scenography requires a multi-tiered spatial strategy. We "
+"orchestrate botanical balance across four vertical vantage points — and you "
+"choose which ones your venue needs."
+msgstr ""
+"La scénographie hôtelière demande une stratégie spatiale à plusieurs "
+"niveaux. Nous orchestrons l'équilibre botanique sur quatre points de vue "
+"verticaux — et vous choisissez ceux dont votre lieu a besoin."
+
+#: pages/views.py
+msgid "Hotel"
+msgstr "Hôtel"
+
+#: templates/partials/footer.html
+msgid "Hotel & Palace Residencies"
+msgstr "Résidences d'hôtels et de palais"
+
+#: templates/pages/hotels.html
+msgid "Hotel & Palace Residencies — BLOOM Marrakech"
+msgstr "Résidences d'hôtels et de palais — BLOOM Marrakech"
+
+#: pages/views.py
+msgid "Hotel / Palace Name"
+msgstr "Nom de l'hôtel / du palais"
+
+#: templates/pages/home.html templates/partials/navbar.html
+msgid "Hotels"
+msgstr "Hôtels"
+
+#: pages/views.py
+msgid "Hydrangea"
+msgstr "Hortensia"
+
+#: templates/pages/riads.html
+msgid "Hydraulic & Patio Focus"
+msgstr "Jeu d'eau et patio"
+
+#: templates/pages/bouquet_detail.html
+msgid "If the message did not open, use the button above."
+msgstr "Si le message ne s'est pas ouvert, utilisez le bouton ci-dessus."
+
+#: pages/views.py
+msgid "In a vase"
+msgstr "En vase"
+
+#: templates/pages/bouquet_detail.html
+msgid "Included in the price"
+msgstr "Inclus dans le prix"
+
+#: templates/pages/home.html
+msgid "Individuals"
+msgstr "Particuliers"
+
+#: templates/partials/footer.html
+msgid "Inquire"
+msgstr "Nous écrire"
+
+#: pages/views.py
+msgid "Installation Date"
+msgstr "Date d'installation"
+
+#: templates/pages/home.html
+msgid "Instant Concierge Inquiry"
+msgstr "Demande de conciergerie immédiate"
+
+#: templates/pages/restaurants.html
+msgid "Intimate Focal"
+msgstr "Foyer intime"
+
+#: templates/pages/hotels.html
+msgid ""
+"Invoice billing available for registered hotels. NDA and VIP confidentiality"
+" guaranteed."
+msgstr ""
+"Facturation possible pour les hôtels enregistrés. NDA et confidentialité VIP"
+" garantis."
+
+#: pages/views.py
+msgid "Ivory Garden"
+msgstr "Jardin d'Ivoire"
+
+#: pages/views.py
+msgid "Jasmine"
+msgstr "Jasmin"
+
+#: templates/pages/riads.html
+msgid "L'Art de Vivre au Rythme des Fleurs"
+msgstr "L'Art de Vivre au Rythme des Fleurs"
+
+#: templates/partials/request_builder.html
+msgid "Let the florist choose the seasonal mix"
+msgstr "Laisser le fleuriste choisir le mélange de saison"
+
+#: templates/pages/home.html
+msgid "Let's talk about"
+msgstr "Parlons de"
+
+#: templates/pages/restaurants.html
+msgid "Light, Scent & Canopy"
+msgstr "Lumière, parfum et canopée"
+
+#: templates/pages/restaurants.html
+msgid ""
+"Living botanical dividers, archways and sculpted corners bringing the "
+"lushness of Majorelle indoors. Natural organic zoning that grants privacy to"
+" VIP banquettes while preserving the restaurant's visual flow."
+msgstr ""
+"Séparations botaniques vivantes, arches et recoins sculptés qui font entrer "
+"la luxuriance de Majorelle à l'intérieur. Un cloisonnement organique naturel"
+" qui offre de l'intimité aux banquettes VIP tout en préservant la fluidité "
+"visuelle du restaurant."
+
+#: templates/pages/home.html
+msgid "Long candlelit table with glass vases and a lit bar behind"
+msgstr ""
+"Longue table aux bougies avec des vases en verre et un bar éclairé en "
+"arrière-plan"
+
+#: templates/pages/restaurants.html
+msgid "Long dining table lined with glass vases of dahlias, roses and candles"
+msgstr ""
+"Longue table de réception bordée de vases en verre de dahlias, de roses et "
+"de bougies"
+
+#: templates/pages/bouquet_detail.html
+msgid "Made the same morning"
+msgstr "Composé le matin même"
+
+#: templates/pages/restaurants.html
+msgid "Majorelle Flora"
+msgstr "Flore Majorelle"
+
+#: templates/pages/home.html
+msgid "Marrakech Moments"
+msgstr "Instants Marrakech"
+
+#: templates/pages/hotels.html
+msgid "Master Contracts & VIP Arrivals"
+msgstr "Contrats majeurs et arrivées VIP"
+
+#: pages/views.py
+msgid "Medina"
+msgstr "Médina"
+
+#: templates/pages/home.html
+msgid "Medina Express"
+msgstr "Médina Express"
+
+#: templates/pages/riads.html
+msgid "Medina Heritage"
+msgstr "Patrimoine de la médina"
+
+#: templates/pages/bouquet_detail.html
+msgid "Message"
+msgstr "Message"
+
+#: templates/pages/restaurants.html
+msgid "Micro Moments"
+msgstr "Micro-instants"
+
+#: templates/pages/hotels.html
+msgid "Monday Installs"
+msgstr "Installations du lundi"
+
+#: pages/views.py
+msgid "Monthly"
+msgstr "Mensuel"
+
+#: pages/views.py
+msgid "Morning (09:00 – 12:00)"
+msgstr "Matin (09h00 – 12h00)"
+
+#: templates/pages/home.html
+msgid "Moroccan Garden Rose"
+msgstr "Rose de jardin marocaine"
+
+#: templates/pages/bouquet_detail.html
+msgid "Name"
+msgstr "Nom"
+
+#: templates/pages/home.html
+msgid "Night Jasmine"
+msgstr "Jasmin de nuit"
+
+#: templates/pages/bouquet_detail.html
+msgid ""
+"No account, no cart. We confirm everything on WhatsApp and arrange payment "
+"with you."
+msgstr ""
+"Sans compte, sans panier. Nous confirmons tout sur WhatsApp et convenons du "
+"paiement avec vous."
+
+#: templates/pages/home.html
+msgid "Nocturne Gastronomy"
+msgstr "Gastronomie nocturne"
+
+#: pages/views.py
+msgid "Olive & Eucalyptus"
+msgstr "Olivier et eucalyptus"
+
+#: templates/pages/bouquet_detail.html
+msgid "One bouquet, delivered to your door"
+msgstr "Un bouquet, livré chez vous"
+
+#: templates/partials/request_builder.html
+msgid "One less"
+msgstr "Un de moins"
+
+#: templates/partials/request_builder.html
+msgid "One more"
+msgstr "Un de plus"
+
+#: pages/views.py
+msgid "One-off installation"
+msgstr "Installation unique"
+
+#: templates/pages/bouquet_detail.html
+msgid "Open WhatsApp again"
+msgstr "Rouvrir WhatsApp"
+
+#: pages/views.py
+msgid "Orange Blossom"
+msgstr "Fleur d'oranger"
+
+#: templates/pages/home.html
+msgid "Orange blossom, damascena rose & Atlas cedarwood."
+msgstr "Fleur d'oranger, rose de Damas et cèdre de l'Atlas."
+
+#: pages/views.py
+msgid "Orchids"
+msgstr "Orchidées"
+
+#: templates/pages/home.html
+msgid "Order Bouquets"
+msgstr "Commander des bouquets"
+
+#: templates/pages/home.html
+msgid "Order now"
+msgstr "Commander"
+
+#: pages/views.py
+msgid "Other area (we confirm)"
+msgstr "Autre zone (nous confirmons)"
+
+#: templates/partials/request_builder.html
+msgid "Other flower"
+msgstr "Autre fleur"
+
+#: templates/partials/request_builder.html
+msgid "Other flower stems"
+msgstr "Tiges d'autres fleurs"
+
+#: templates/pages/home.html
+msgid "Our Atelier Process"
+msgstr "Notre processus d'atelier"
+
+#: pages/views.py
+msgid ""
+"Our house signature: a deep crimson dome of garden roses, two cymbidium "
+"orchids and a moss cushion, set in a tall glass vase."
+msgstr ""
+"Notre signature maison : un dôme cramoisi de roses de jardin, deux orchidées"
+" cymbidium et un coussin de mousse, dans un grand vase en verre."
+
+#: templates/pages/hotels.html
+msgid "Outdoor & Pergolas"
+msgstr "Extérieur et pergolas"
+
+#: templates/404.html
+msgid "Page Not Found"
+msgstr "Page introuvable"
+
+#: templates/pages/hotels.html
+msgid "Palace & Boutique Hotel Services"
+msgstr "Services pour palais et hôtels boutique"
+
+#: templates/pages/home.html
+msgid "Palace Living"
+msgstr "Art de vivre palatial"
+
+#: templates/pages/home.html
+msgid "Palace Partners"
+msgstr "Partenaires palais"
+
+#: templates/pages/home.html
+msgid ""
+"Palace lobby installations, suite floral choreography and seamless weekly "
+"rotations."
+msgstr ""
+"Installations dans les halls de palais, chorégraphie florale des suites et "
+"renouvellements hebdomadaires sans faille."
+
+#: pages/views.py
+msgid "Palmeraie"
+msgstr "Palmeraie"
+
+#: pages/views.py templates/pages/home.html
+msgid "Pampas & Olive"
+msgstr "Pampas et Olivier"
+
+#: pages/views.py
+msgid "Pampas, olive branches, preserved roses"
+msgstr "Pampas, branches d'olivier, roses préservées"
+
+#: pages/views.py
+msgid "Patio"
+msgstr "Patio"
+
+#: templates/pages/home.html
+msgid "Patio Pergola & Evening Lights"
+msgstr "Pergola de patio et lumières du soir"
+
+#: templates/pages/riads.html
+msgid "Patio Ritual"
+msgstr "Rituel du patio"
+
+#: templates/pages/bouquet_detail.html
+msgid "Pay by bank transfer (we send the RIB) or cash on delivery."
+msgstr ""
+"Paiement par virement bancaire (nous envoyons le RIB) ou à la livraison."
+
+#: templates/pages/bouquet_detail.html
+msgid "Pay by transfer or on delivery"
+msgstr "Payer par virement ou à la livraison"
+
+#: templates/pages/bouquet_detail.html
+msgid "Payment"
+msgstr "Paiement"
+
+#: templates/pages/bouquet_detail.html
+msgid "Payment by bank transfer or cash on delivery, arranged on WhatsApp."
+msgstr ""
+"Paiement par virement bancaire ou à la livraison, convenu sur WhatsApp."
+
+#: pages/views.py
+msgid ""
+"Peach and cream roses with ranunculus and soft eucalyptus, wrapped in "
+"textured ivory paper and tied by hand."
+msgstr ""
+"Roses pêche et crème avec renoncules et eucalyptus doux, enveloppées de "
+"papier ivoire texturé et nouées à la main."
+
+#: pages/views.py
+msgid "Peach roses, ranunculus, eucalyptus"
+msgstr "Roses pêche, renoncules, eucalyptus"
+
+#: pages/views.py
+msgid "Peonies"
+msgstr "Pivoines"
+
+#: templates/pages/riads.html
+msgid "Permanent Repertory"
+msgstr "Répertoire permanent"
+
+#: templates/pages/bouquet_detail.html
+msgid "Phone"
+msgstr "Téléphone"
+
+#: templates/pages/bouquet_detail.html
+msgid "Plain ivory"
+msgstr "Ivoire uni"
+
+#: pages/views.py
+msgid "Plan Your Seasonal Residency"
+msgstr "Planifiez votre résidence saisonnière"
+
+#: templates/pages/home.html
+msgid ""
+"Planning an intimate dinner in the Medina, a villa wedding in the Palmeraie,"
+" or seeking a dedicated daily floral concierge for your property?"
+msgstr ""
+"Vous préparez un dîner intime dans la médina, un mariage en villa à la "
+"Palmeraie, ou vous cherchez une conciergerie florale quotidienne dédiée à "
+"votre établissement ?"
+
+#: templates/partials/request_builder.html
+msgid "Please add the venue name and a date."
+msgstr "Veuillez ajouter le nom du lieu et une date."
+
+#: pages/views.py templates/pages/hotels.html
+msgid "Poolside & Terraces"
+msgstr "Piscine et terrasses"
+
+#: templates/pages/home.html
+msgid "Poolside Garden Daybed"
+msgstr "Lit de jardin au bord de la piscine"
+
+#: templates/pages/home.html
+msgid "Poolside Lounge"
+msgstr "Salon au bord de la piscine"
+
+#: templates/pages/home.html
+msgid "Poolside lounge with striped sofas and palm trees"
+msgstr "Salon au bord de la piscine avec des canapés rayés et des palmiers"
+
+#: templates/pages/hotels.html
+msgid "Poolside terrace with bougainvillea, palm trees and brass urns"
+msgstr ""
+"Terrasse au bord de la piscine avec bougainvilliers, palmiers et urnes en "
+"laiton"
+
+#: templates/pages/bouquet_detail.html
+msgid "Price"
+msgstr "Prix"
+
+#: templates/pages/bouquets.html
+msgid ""
+"Prices include the bouquet and a hand-written card. Delivery is added at the"
+" next step, by zone."
+msgstr ""
+"Les prix comprennent le bouquet et une carte manuscrite. La livraison est "
+"ajoutée à l'étape suivante, selon la zone."
+
+#: templates/pages/hotels.html
+msgid "Priority response for VIP arrivals."
+msgstr "Réponse prioritaire pour les arrivées VIP."
+
+#: templates/partials/footer.html
+msgid "Private Atelier Inquiries"
+msgstr "Demandes privées à l'atelier"
+
+#: templates/pages/bouquets.html templates/partials/footer.html
+msgid "Private Bouquet Delivery"
+msgstr "Livraison de bouquet privée"
+
+#: templates/pages/restaurants.html
+msgid "Private Cabana Partitioning"
+msgstr "Séparation de cabanas privées"
+
+#: templates/pages/home.html
+msgid "Private Gifting"
+msgstr "Cadeaux privés"
+
+#: templates/pages/restaurants.html
+msgid "Private Restaurant Tasting Consultations"
+msgstr "Consultations privées de dégustation au restaurant"
+
+#: templates/pages/home.html
+msgid "Private Riad / Villa / Palace"
+msgstr "Riad / villa / palais privé"
+
+#: templates/pages/restaurants.html
+msgid "Private Tastings"
+msgstr "Dégustations privées"
+
+#: templates/partials/footer.html
+msgid "Prompt responses via direct atelier liaison and WhatsApp."
+msgstr "Réponses rapides par liaison directe avec l'atelier et WhatsApp."
+
+#: templates/pages/riads.html
+msgid "Proprietors, Riad Dar Al Nour · Medina Marrakech"
+msgstr "Propriétaires, Riad Dar Al Nour · Médina, Marrakech"
+
+#: templates/pages/home.html
+msgid ""
+"Punctual delivery to your riad patio, private villa in the Palmeraie, "
+"restaurant, or suite anywhere in Marrakech with vessel staging."
+msgstr ""
+"Livraison ponctuelle dans le patio de votre riad, votre villa privée à la "
+"Palmeraie, votre restaurant ou votre suite, partout à Marrakech, avec mise "
+"en place des contenants."
+
+#: templates/pages/hotels.html
+msgid "Recut, rehydrate, refresh the bloom."
+msgstr "Recouper, réhydrater, raviver la fleur."
+
+#: templates/pages/riads.html
+msgid "Red roses and monstera leaves in a glass vase"
+msgstr "Roses rouges et feuilles de monstera dans un vase en verre"
+
+#: templates/pages/home.html
+msgid "Red roses framed by monstera leaves in a clear glass vase"
+msgstr ""
+"Roses rouges encadrées de feuilles de monstera dans un vase en verre "
+"transparent"
+
+#: pages/views.py
+msgid "Red roses, cymbidium orchids, moss"
+msgstr "Roses rouges, orchidées cymbidium, mousse"
+
+#: templates/partials/request_builder.html
+msgid "Remove this arrangement"
+msgstr "Retirer cette composition"
+
+#: templates/partials/request_builder.html
+msgid "Reply within 15 minutes during atelier hours."
+msgstr "Réponse en 15 minutes pendant les heures d'atelier."
+
+#: templates/pages/home.html
+msgid "Requested Date"
+msgstr "Date souhaitée"
+
+#: templates/pages/bouquet_detail.html
+msgid "Reservation"
+msgstr "Réservation"
+
+#: templates/pages/bouquets.html
+msgid "Reserve"
+msgstr "Réserver"
+
+#: templates/pages/restaurants.html
+msgid "Reserve Mockup Evening"
+msgstr "Réserver la soirée maquette"
+
+#: pages/views.py
+msgid "Reserve Your Riad Curation"
+msgstr "Réservez votre composition de riad"
+
+#: templates/pages/bouquet_detail.html
+msgid "Reserve on WhatsApp"
+msgstr "Réserver sur WhatsApp"
+
+#: templates/pages/bouquet_detail.html
+msgid "Reserve this bouquet"
+msgstr "Réserver ce bouquet"
+
+#: templates/pages/home.html
+msgid "Response < 15 mins"
+msgstr "Réponse < 15 min"
+
+#: pages/views.py
+msgid "Restaurant"
+msgstr "Restaurant"
+
+#: pages/views.py
+msgid "Restaurant & Spa"
+msgstr "Restaurant et spa"
+
+#: pages/views.py
+msgid "Restaurant / Venue Name"
+msgstr "Nom du restaurant / du lieu"
+
+#: templates/pages/home.html
+msgid "Restaurant Colonnade"
+msgstr "Colonnade du restaurant"
+
+#: templates/partials/footer.html
+msgid "Restaurant Installations"
+msgstr "Installations de restaurant"
+
+#: templates/pages/restaurants.html
+msgid "Restaurant Scénographie — BLOOM Marrakech"
+msgstr "Scénographie de restaurant — BLOOM Marrakech"
+
+#: templates/pages/home.html templates/partials/navbar.html
+msgid "Restaurants"
+msgstr "Restaurants"
+
+#: templates/pages/restaurants.html
+msgid "Restroom Botanical Staging"
+msgstr "Mise en scène botanique des sanitaires"
+
+#: templates/404.html
+msgid "Return to the home page"
+msgstr "Retourner à l'accueil"
+
+#: pages/views.py
+msgid "Riad"
+msgstr "Riad"
+
+#: templates/pages/home.html
+msgid "Riad Courtyard"
+msgstr "Cour de riad"
+
+#: templates/pages/riads.html templates/partials/footer.html
+msgid "Riad Floral Concierge"
+msgstr "Conciergerie florale de riad"
+
+#: templates/pages/riads.html
+msgid "Riad Floral Concierge — BLOOM Marrakech"
+msgstr "Conciergerie florale de riad — BLOOM Marrakech"
+
+#: pages/views.py
+msgid "Riad Name"
+msgstr "Nom du riad"
+
+#: templates/pages/riads.html
+msgid "Riad courtyard with a zellij fountain overflowing with fresh roses"
+msgstr ""
+"Cour de riad avec une fontaine en zellige débordante de roses fraîches"
+
+#: templates/pages/home.html templates/partials/navbar.html
+msgid "Riads"
+msgstr "Riads"
+
+#: pages/views.py
+msgid "Rooftop"
+msgstr "Toit-terrasse"
+
+#: templates/pages/restaurants.html
+msgid "Rose and jasmine canopy with hanging bulbs above restaurant tables"
+msgstr ""
+"Canopée de roses et de jasmin avec des ampoules suspendues au-dessus des "
+"tables du restaurant"
+
+#: templates/pages/home.html
+msgid "Rose plaster riad interior with carved door, arch niche and lantern"
+msgstr ""
+"Intérieur de riad en plâtre rose avec porte sculptée, niche en arc et "
+"lanterne"
+
+#: templates/pages/restaurants.html
+msgid "Rosemary & Lavender Napkins"
+msgstr "Serviettes romarin et lavande"
+
+#: templates/pages/home.html
+msgid "Roses & Monstera"
+msgstr "Roses et monstera"
+
+#: pages/views.py
+msgid "Royal Urn"
+msgstr "Urne Royale"
+
+#: templates/pages/home.html
+msgid "Same-Day Concierge"
+msgstr "Conciergerie le jour même"
+
+#: templates/pages/home.html
+msgid "Same-Day or Reserved Date"
+msgstr "Le jour même ou à la date choisie"
+
+#: templates/pages/riads.html
+msgid "Scent-Neutral Suites"
+msgstr "Suites sans parfum"
+
+#: templates/pages/riads.html
+msgid ""
+"Sculptural stems and garden roses gathered in handcrafted vases for master "
+"sleeping quarters."
+msgstr ""
+"Tiges sculpturales et roses de jardin réunies dans des vases faits main pour"
+" les chambres principales."
+
+#: templates/pages/hotels.html
+msgid ""
+"Sculptural three-metre arrangements of wild High-Atlas greens, towering "
+"giant white alliums, cascading moth orchids and antique glazed vessels, "
+"built to command palatial rotundas."
+msgstr ""
+"Compositions sculpturales de trois mètres de verdure sauvage du Haut Atlas, "
+"d'immenses alliums blancs, d'orchidées papillon en cascade et de vases "
+"anciens émaillés, conçues pour dominer les rotondes palatiales."
+
+#: templates/pages/home.html
+msgid "Send Pre-Filled WhatsApp Note"
+msgstr "Envoyer un message WhatsApp prérempli"
+
+#: templates/partials/request_builder.html
+msgid "Send on WhatsApp"
+msgstr "Envoyer sur WhatsApp"
+
+#: templates/pages/bouquet_detail.html
+msgid ""
+"Send the message to reserve your bouquet. We reply to confirm the address, "
+"the hour and the payment."
+msgstr ""
+"Envoyez le message pour réserver votre bouquet. Nous répondons pour "
+"confirmer l'adresse, l'heure et le paiement."
+
+#: templates/pages/restaurants.html
+msgid "Sensory Note"
+msgstr "Note sensorielle"
+
+#: pages/views.py
+msgid "Service Frequency"
+msgstr "Fréquence du service"
+
+#: templates/pages/hotels.html
+msgid "Service Protocol"
+msgstr "Protocole de service"
+
+#: templates/pages/restaurants.html
+msgid "Sightline Compliant"
+msgstr "Respect des lignes de vue"
+
+#: templates/pages/home.html
+msgid "Signature Vase"
+msgstr "Vase signature"
+
+#: templates/pages/home.html
+msgid "Signature red rose bouquet with orchids and moss in a tall glass vase"
+msgstr ""
+"Bouquet signature de roses rouges avec orchidées et mousse dans un grand "
+"vase en verre"
+
+#: templates/pages/bouquets.html
+msgid ""
+"Six compositions cut at dawn in the Ourika Valley and finished by hand in "
+"our Gueliz atelier. One bouquet per order, delivered anywhere in Marrakech "
+"and reserved on WhatsApp."
+msgstr ""
+"Six compositions coupées à l'aube dans la vallée de l'Ourika et terminées à "
+"la main dans notre atelier de Guéliz. Un bouquet par commande, livré partout"
+" à Marrakech et réservé sur WhatsApp."
+
+#: templates/pages/restaurants.html
+msgid "Spatial Architecture"
+msgstr "Architecture spatiale"
+
+#: templates/pages/hotels.html
+msgid "Spatial Concepts for Distinct Environments"
+msgstr "Concepts spatiaux pour des environnements distincts"
+
+#: templates/pages/hotels.html
+msgid "Speak to the Desk"
+msgstr "Parler au service"
+
+#: pages/views.py
+msgid "Start"
+msgstr "Début"
+
+#: pages/views.py
+msgid "Start Date"
+msgstr "Date de début"
+
+#: templates/pages/home.html
+msgid "Stem Conditioning Included"
+msgstr "Conditionnement des tiges inclus"
+
+#: templates/pages/bouquet_detail.html
+msgid "Street, building, floor"
+msgstr "Rue, immeuble, étage"
+
+#: pages/views.py
+msgid "Structure"
+msgstr "Structure"
+
+#: templates/partials/footer.html
+msgid ""
+"Subscribe to seasonal botanical monographs or request an initial "
+"consultation for destination installations."
+msgstr ""
+"Abonnez-vous aux monographies botaniques de saison ou demandez une première "
+"consultation pour des installations de destination."
+
+#: pages/views.py
+msgid "Suite"
+msgstr "Suite"
+
+#: templates/pages/riads.html
+msgid "Suite Interior"
+msgstr "Intérieur de suite"
+
+#: templates/pages/hotels.html
+msgid "Suites & Salons"
+msgstr "Suites et salons"
+
+#: templates/pages/riads.html
+msgid "Sun & Breeze Hardy"
+msgstr "Résistant au soleil et au vent"
+
+#: templates/pages/hotels.html
+msgid "Sun-hardy planting, shade and water: composed for the terrace hour."
+msgstr ""
+"Plantations résistantes au soleil, ombre et eau : composées pour l'heure de "
+"la terrasse."
+
+#: templates/pages/hotels.html
+msgid ""
+"Sun-resilient desert flora, flowering succulents, drought-tolerant "
+"bougainvillea and weather-treated brass urns that hold their colour through "
+"intense desert UV."
+msgstr ""
+"Flore désertique résistante au soleil, succulentes fleuries, bougainvilliers"
+" tolérants à la sécheresse et urnes en laiton traitées pour garder leur "
+"couleur sous un UV désertique intense."
+
+#: templates/pages/home.html
+msgid "Sunset Botanical"
+msgstr "Botanique du coucher de soleil"
+
+#: templates/pages/restaurants.html
+msgid "Suspended Amaranth"
+msgstr "Amarante suspendue"
+
+#: templates/pages/restaurants.html
+msgid ""
+"Suspended installations that envelop guests in scent and warmth without "
+"obstructing lines of sight. Load-tested aerial clouds of eucalyptus, olive "
+"foliage and woven palms absorb ambient echo and lower high ceilings to an "
+"intimate glow."
+msgstr ""
+"Des installations suspendues qui enveloppent les invités de parfum et de "
+"chaleur sans gêner les lignes de vue. Des nuages aériens testés en charge, "
+"d'eucalyptus, de feuillage d'olivier et de palmiers tressés, absorbent "
+"l'écho ambiant et abaissent les hauts plafonds vers une lueur intime."
+
+#: pages/views.py
+msgid "Table"
+msgstr "Table"
+
+#: templates/pages/home.html
+msgid "Table & Canopy Design"
+msgstr "Design de table et de canopée"
+
+#: templates/pages/home.html
+msgid ""
+"Tailored botanical disciplines calibrated for historic architectures, grand "
+"lobbies, gastronomic evenings, and intimate gifted surprises."
+msgstr ""
+"Des disciplines botaniques sur mesure, calibrées pour les architectures "
+"historiques, les grands halls, les soirées gastronomiques et les attentions "
+"intimes."
+
+#: templates/pages/riads.html
+msgid "Tarek & Camille Bensouda"
+msgstr "Tarek & Camille Bensouda"
+
+#: pages/views.py
+msgid "Targa"
+msgstr "Targa"
+
+#: templates/pages/riads.html
+msgid "Terrace & Sun"
+msgstr "Terrasse et soleil"
+
+#: templates/pages/riads.html
+msgid "Terrace lounge with striped sofas, palms and a pool"
+msgstr "Salon de terrasse avec canapés rayés, palmiers et piscine"
+
+#: templates/pages/bouquet_detail.html
+msgid "Thank you!"
+msgstr "Merci !"
+
+#: templates/partials/request_builder.html
+msgid "Thank you."
+msgstr "Merci."
+
+#: templates/pages/restaurants.html
+msgid "The Ceiling"
+msgstr "Le plafond"
+
+#: templates/pages/bouquets.html
+msgid "The Collection"
+msgstr "La collection"
+
+#: templates/pages/restaurants.html
+msgid "The Detail"
+msgstr "Le détail"
+
+#: templates/pages/riads.html
+msgid "The Patio Fountain Ritual"
+msgstr "Le rituel de la fontaine du patio"
+
+#: templates/pages/riads.html
+msgid "The Rooftop Sunset Display"
+msgstr "L'installation du coucher de soleil sur le toit"
+
+#: templates/pages/restaurants.html
+msgid "The Scénographie Chapters"
+msgstr "Les chapitres de la scénographie"
+
+#: pages/views.py
+msgid "The Signature Rose"
+msgstr "La Rose Signature"
+
+#: templates/pages/home.html
+msgid "The Signature Rose Bouquet"
+msgstr "Le bouquet Rose Signature"
+
+#: templates/pages/restaurants.html
+msgid "The Structure"
+msgstr "La structure"
+
+#: templates/pages/riads.html
+msgid "The Suite Bahi"
+msgstr "La suite Bahi"
+
+#: templates/pages/restaurants.html
+msgid "The Table"
+msgstr "La table"
+
+#: templates/pages/restaurants.html
+msgid ""
+"The subtle micro-moments: scented napkin ties, bespoke bar florals and "
+"candlelit powder room arrangements. From edible cocktail garnish blossoms to"
+" single-stem menu accents that welcome diners to their seat."
+msgstr ""
+"Les micro-instants subtils : attaches de serviettes parfumées, compositions "
+"florales sur mesure au bar et arrangements aux bougies dans les cabinets de "
+"toilette. Des fleurs comestibles pour les cocktails aux accents d'une seule "
+"tige sur le menu qui accueillent les convives à leur place."
+
+#: templates/404.html
+msgid "This page has moved or never existed."
+msgstr "Cette page a été déplacée ou n'a jamais existé."
+
+#: templates/pages/home.html
+msgid ""
+"Three refined stages that preserve morning dew, botanical vitality, and "
+"flawless aesthetic alignment with your space."
+msgstr ""
+"Trois étapes raffinées qui préservent la rosée du matin, la vitalité "
+"botanique et une harmonie esthétique parfaite avec votre espace."
+
+#: templates/pages/hotels.html
+msgid "Thursday Revitalise"
+msgstr "Ravivement du jeudi"
+
+#: pages/views.py
+msgid "Time Window"
+msgstr "Créneau horaire"
+
+#: templates/partials/navbar.html
+msgid "Toggle navigation menu"
+msgstr "Ouvrir le menu de navigation"
+
+#: templates/pages/bouquet_detail.html templates/partials/request_builder.html
+msgid "Total"
+msgstr "Total"
+
+#: pages/views.py
+msgid "Twice a month"
+msgstr "Deux fois par mois"
+
+#: templates/pages/restaurants.html
+msgid ""
+"Unobtrusive, conversational centrepieces that allow effortless eye contact "
+"while radiating discreet luxury. Bespoke runners of garden roses, fresh "
+"pomegranates and locally thrown ceramic bud vases tuned to candlelight "
+"height."
+msgstr ""
+"Des centres de table discrets et propices à la conversation, qui laissent le"
+" regard libre tout en diffusant un luxe discret. Des chemins de table sur "
+"mesure de roses de jardin, de grenades fraîches et de petits vases en "
+"céramique tournés localement, ajustés à la hauteur des bougies."
+
+#: pages/views.py
+msgid "VIP Suite"
+msgstr "Suite VIP"
+
+#: templates/pages/hotels.html
+msgid "VIP Suite Welcome"
+msgstr "Accueil en suite VIP"
+
+#: templates/pages/hotels.html
+msgid "Vetted by 14 Palaces"
+msgstr "Approuvé par 14 palais"
+
+#: templates/pages/home.html
+msgid "View Quality Standards"
+msgstr "Voir nos standards de qualité"
+
+#: templates/pages/home.html
+msgid "Visual Monograph"
+msgstr "Monographie visuelle"
+
+#: templates/pages/riads.html
+msgid ""
+"Warm terracotta vessels with bougainvillea and desert grasses built for "
+"rooftop heat and breeze."
+msgstr ""
+"Vases en terre cuite chaleureuse avec bougainvilliers et graminées du "
+"désert, conçus pour la chaleur et le vent des toits-terrasses."
+
+#: templates/pages/bouquet_detail.html
+msgid "We confirm your order on WhatsApp within the hour."
+msgstr "Nous confirmons votre commande sur WhatsApp dans l'heure."
+
+#: templates/pages/restaurants.html
+msgid ""
+"We mock-up physical table floral runners live during your dinner service "
+"preparation."
+msgstr ""
+"Nous réalisons une maquette réelle des chemins de table floraux pendant la "
+"préparation de votre service du soir."
+
+#: templates/pages/restaurants.html
+msgid ""
+"We transform dining rooms, rooftops, and secret patios into sensory wonders."
+" Every petal, branch, and candle is curated to complement gastronomy, "
+"lighting, and acoustic intimacy."
+msgstr ""
+"Nous transformons salles à manger, toits-terrasses et patios secrets en "
+"merveilles sensorielles. Chaque pétale, chaque branche et chaque bougie est "
+"choisie pour accompagner la gastronomie, la lumière et l'intimité "
+"acoustique."
+
+#: pages/views.py
+msgid "Weekly"
+msgstr "Hebdomadaire"
+
+#: templates/pages/home.html
+msgid "Weekly Residencies"
+msgstr "Résidences hebdomadaires"
+
+#: templates/pages/hotels.html
+msgid ""
+"Weekly floral contract and daily maintenance: seamless floral management for"
+" grand lobbies, VIP suites, fine-dining salons and garden pavilions — with "
+"mid-week stem recutting, hydration optimisation and petal refreshing."
+msgstr ""
+"Contrat floral hebdomadaire et entretien quotidien : une gestion florale "
+"sans faille pour les grands halls, les suites VIP, les salons gastronomiques"
+" et les pavillons de jardin — avec recoupe des tiges en milieu de semaine, "
+"optimisation de l'hydratation et rafraîchissement des pétales."
+
+#: templates/partials/navbar.html
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#: templates/pages/bouquet_detail.html
+msgid "WhatsApp is open."
+msgstr "WhatsApp est ouvert."
+
+#: templates/partials/request_builder.html
+msgid "Where in the venue"
+msgstr "Où dans le lieu"
+
+#: templates/pages/hotels.html
+msgid "White roses in a brass urn on a carved cedar console in a royal suite"
+msgstr ""
+"Roses blanches dans une urne en laiton sur une console en cèdre sculpté, "
+"dans une suite royale"
+
+#: pages/views.py
+msgid "White roses, amaranthus, antique brass"
+msgstr "Roses blanches, amarante, laiton ancien"
+
+#: templates/pages/home.html
+msgid "White-Glove Hand Delivery"
+msgstr "Livraison à la main, service gants blancs"
+
+#: templates/pages/bouquet_detail.html
+msgid "White-glove placement at the address you give us."
+msgstr "Mise en place soignée à l'adresse que vous nous indiquez."
+
+#: templates/pages/bouquets.html
+msgid "White-glove placement in Gueliz, the Medina, the Palmeraie and beyond."
+msgstr ""
+"Mise en place soignée à Guéliz, dans la médina, à la Palmeraie et au-delà."
+
+#: templates/partials/request_builder.html
+msgid "White-glove placement inside your venue."
+msgstr "Mise en place soignée dans votre lieu."
+
+#: templates/pages/bouquet_detail.html
+msgid "Write the words you want us to letter by hand"
+msgstr "Écrivez les mots que nous calligraphierons à la main"
+
+#: templates/pages/bouquet_detail.html
+msgid "Your Message"
+msgstr "Votre message"
+
+#: templates/pages/bouquet_detail.html
+msgid "Your Order"
+msgstr "Votre commande"
+
+#: templates/partials/request_builder.html
+msgid "Your Request"
+msgstr "Votre demande"
+
+#: templates/partials/footer.html
+msgid "Your email address"
+msgstr "Votre adresse e-mail"
+
+#: templates/pages/riads.html
+msgid "Zellij Petal Immersion"
+msgstr "Immersion de pétales en zellige"
+
+#: pages/views.py
+msgid "e.g. La Famille"
+msgstr "ex. La Famille"
+
+#: pages/views.py
+msgid "e.g. La Mamounia"
+msgstr "ex. La Mamounia"
+
+#: pages/views.py
+msgid "e.g. Riad Jardin Secret"
+msgstr "ex. Riad Jardin Secret"
+
+#: templates/pages/home.html
+msgid "every moment"
+msgstr "chaque instant"
+
+#: templates/partials/request_builder.html
+msgid "stems"
+msgstr "tiges"
+
+#: templates/pages/home.html
+msgid "your flowers"
+msgstr "vos fleurs"
+
+#: templates/partials/footer.html
+msgid "النسخة العربية (Arabic Edition)"
+msgstr "Édition arabe"

@@ -3,3 +3,4 @@ __pycache__/
 db.sqlite3
 .env
 .django_tailwind_cli/
+dist/

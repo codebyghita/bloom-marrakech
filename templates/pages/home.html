@@ -1,7 +1,445 @@
 {% extends "base.html" %}
+{% load static i18n %}
+
+{% block title %}{% trans "BLOOM Marrakech — Haute Floristerie & Scénographie" %}{% endblock %}
 
 {% block content %}
-<main class="min-h-screen bg-canvas-ivory flex items-center justify-center p-space-lg">
-  <h1 class="font-headline-lg text-headline-lg bg-canvas-ivory text-dusty-rose">Hello BLOOM</h1>
-</main>
+<!-- 1. HERO SECTION -->
+<section class="relative w-full overflow-hidden bg-canvas-ivory pt-10 pb-space-xl md:pt-14 md:pb-24">
+  <!-- Subtle Ambient Rose Aura -->
+  <div class="absolute -top-32 -end-24 w-[500px] h-[500px] rounded-full bg-powder-pink/35 blur-3xl pointer-events-none"></div>
+  <div class="absolute top-1/2 -start-36 w-[420px] h-[420px] rounded-full bg-dusty-rose/5 blur-3xl pointer-events-none"></div>
+  <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center lg:items-start">
+      <!-- Left Editorial Copy (6 cols) -->
+      <div class="lg:col-span-6 flex flex-col items-start space-y-6">
+        <div class="inline-flex items-center gap-3">
+          <span class="w-8 h-[1px] bg-antique-gold/60"></span>
+          <span class="font-label-caps text-label-caps uppercase tracking-[0.28em] text-antique-gold font-semibold">
+            {% trans "Haute Floristerie & Scénographie · Marrakech" %}
+          </span>
+          <span class="w-8 h-[1px] bg-antique-gold/60"></span>
+        </div>
+        <h1 class="font-display text-display text-charcoal-deep tracking-tight font-normal leading-[1.08]">
+          {% trans "Flowers for" %} <br class="hidden sm:inline" />
+          <span class="italic font-normal font-title text-dusty-rose">{% trans "every moment" %}</span>
+        </h1>
+        <p class="font-body-lg text-body-lg text-charcoal-deep/80 max-w-xl font-light leading-relaxed">
+          {% blocktrans trimmed %}Bespoke floral architecture, scented creations, and daily botanical curations for Marrakech's finest Riads, luxury palaces, and unforgettable private celebrations.{% endblocktrans %}
+        </p>
+        <!-- Metrics Row -->
+        <div class="grid grid-cols-3 gap-6 pt-2 w-full max-w-md">
+          <div class="flex flex-col">
+            <span class="font-title text-title text-dusty-rose font-bold" dir="ltr">100%</span>
+            <span class="font-label-caps text-label-caps text-charcoal-deep/70 tracking-widest uppercase mt-0.5">{% trans "Atlas Harvested" %}</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-title text-title text-charcoal-deep font-bold" dir="ltr">&lt; 3h</span>
+            <span class="font-label-caps text-label-caps text-charcoal-deep/70 tracking-widest uppercase mt-0.5">{% trans "Medina Express" %}</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-title text-title text-antique-gold font-bold" dir="ltr">45+</span>
+            <span class="font-label-caps text-label-caps text-charcoal-deep/70 tracking-widest uppercase mt-0.5">{% trans "Palace Partners" %}</span>
+          </div>
+        </div>
+        <!-- Dual CTAs -->
+        <div class="flex flex-wrap items-center gap-4 pt-3">
+          <a class="inline-flex items-center justify-center px-8 py-3.5 bg-dusty-rose text-canvas-ivory rounded font-label-caps text-label-caps uppercase tracking-widest transition-all duration-300 hover:bg-primary shadow-sm hover:shadow-md" href="#signature-pillars">
+            {% trans "Order now" %}
+            <span class="material-symbols-outlined text-[16px] ms-2" translate="no" aria-hidden="true">north_east</span>
+          </a>
+          <a class="inline-flex items-center justify-center px-8 py-3.5 bg-transparent text-charcoal-deep rounded font-label-caps text-label-caps uppercase tracking-widest transition-all duration-300 hover:bg-powder-pink/40 shadow-sm" href="#signature-pillars">
+            {% trans "Discover" %}
+          </a>
+        </div>
+        <div class="flex items-center gap-2 pt-2 text-charcoal-deep/60">
+          <span class="material-symbols-outlined text-antique-gold text-[18px]" translate="no" aria-hidden="true">verified</span>
+          <span class="font-body-sm text-body-sm italic">{% trans "Daily early-morning atelier cuts from Ourika Valley growers." %}</span>
+        </div>
+      </div>
+      <!-- Right Editorial Asymmetric Image Cluster (6 cols) -->
+      <div class="lg:col-span-6 relative mt-10 lg:mt-0">
+        <div class="relative w-full aspect-[4/3] max-h-[520px] sm:max-h-[560px] lg:aspect-[4/5] lg:max-h-[720px] rounded-xl overflow-hidden shadow-xl bg-surface-container">
+          <img class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" alt="{% trans 'Signature red rose bouquet with orchids and moss in a tall glass vase' %}" src="{% static 'images/home-hero.jpg' %}" />
+          <div class="absolute inset-0 bg-gradient-to-t from-charcoal-deep/40 via-transparent to-transparent"></div>
+          <div class="absolute bottom-6 start-6 end-6 text-canvas-ivory">
+            <span class="font-label-caps text-label-caps uppercase tracking-[0.2em] text-powder-pink">{% trans "Atelier Highlight" %}</span>
+            <p class="font-title text-title text-canvas-ivory font-medium">{% trans "The Signature Rose Bouquet" %}</p>
+          </div>
+        </div>
+        <!-- Floating Accent Overlapping Card -->
+        <div class="absolute -bottom-8 -start-6 md:-start-10 bg-canvas-ivory/95 backdrop-blur-md p-5 rounded-lg shadow-xl max-w-xs hidden sm:block">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-powder-pink flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-dusty-rose text-[20px]" translate="no" aria-hidden="true">spa</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-label-caps text-label-caps uppercase tracking-wider text-charcoal-deep font-semibold">{% trans "Fragrance Signature" %}</span>
+              <span class="font-body-sm text-body-sm text-charcoal-deep/70">{% trans "Orange blossom, damascena rose & Atlas cedarwood." %}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. FOUR SIGNATURE PILLARS -->
+<section class="w-full py-space-xl bg-surface-bright relative scroll-mt-24" id="signature-pillars">
+  <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+    <!-- Section Header -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+      <div>
+        <span class="font-label-caps text-label-caps uppercase text-antique-gold tracking-[0.25em] font-semibold">{% trans "Haute Collections" %}</span>
+        <h2 class="font-headline-lg text-headline-lg text-charcoal-deep tracking-tight mt-1">{% trans "Four Curated Worlds" %}</h2>
+      </div>
+      <p class="font-body-md text-body-md text-charcoal-deep/70 max-w-md">
+        {% trans "Tailored botanical disciplines calibrated for historic architectures, grand lobbies, gastronomic evenings, and intimate gifted surprises." %}
+      </p>
+    </div>
+    <!-- 4 Bento Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+      <!-- Card 1: Riads -->
+      <div class="group bg-canvas-ivory rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col justify-between">
+        <div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="{% trans 'Rose plaster riad interior with carved door, arch niche and lantern' %}" src="{% static 'images/home-card-riads.jpg' %}" loading="lazy" decoding="async" />
+          <span class="absolute top-3 start-3 bg-canvas-ivory/90 backdrop-blur-sm text-charcoal-deep font-label-caps text-label-caps px-2.5 py-1 rounded tracking-widest uppercase">
+            {% trans "Riad Courtyard" %}
+          </span>
+        </div>
+        <div class="p-6 flex flex-col flex-1 justify-between">
+          <div>
+            <span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.2em]">{% trans "Architecture" %}</span>
+            <h3 class="font-headline-sm text-headline-sm text-charcoal-deep font-semibold mt-1 mb-2">{% trans "Riads" %}</h3>
+            <p class="font-body-sm text-body-sm text-charcoal-deep/75 leading-relaxed">
+              {% trans "Courtyard fountains layered with fresh petals and sculpted patio vessels for private guest sanctuaries." %}
+            </p>
+            <div class="mt-4 pt-3 text-body-sm text-charcoal-deep/60">
+              <span>{% trans "Weekly Residencies" %}</span>
+            </div>
+          </div>
+          <a class="mt-6 inline-flex items-center justify-center w-full py-2.5 bg-powder-pink/60 hover:bg-dusty-rose text-charcoal-deep hover:text-canvas-ivory font-label-caps text-label-caps uppercase tracking-wider rounded transition-colors duration-300" data-path="riads" href="{% url 'riads' %}">
+            {% trans "Explore Riads" %}
+          </a>
+        </div>
+      </div>
+      <!-- Card 2: Hotels -->
+      <div class="group bg-canvas-ivory rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col justify-between">
+        <div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="{% trans 'Poolside lounge with striped sofas and palm trees' %}" src="{% static 'images/home-card-hotels.jpg' %}" loading="lazy" decoding="async" />
+          <span class="absolute top-3 start-3 bg-canvas-ivory/90 backdrop-blur-sm text-charcoal-deep font-label-caps text-label-caps px-2.5 py-1 rounded tracking-widest uppercase">
+            {% trans "Poolside Lounge" %}
+          </span>
+        </div>
+        <div class="p-6 flex flex-col flex-1 justify-between">
+          <div>
+            <span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.2em]">{% trans "Palace Living" %}</span>
+            <h3 class="font-headline-sm text-headline-sm text-charcoal-deep font-semibold mt-1 mb-2">{% trans "Hotels" %}</h3>
+            <p class="font-body-sm text-body-sm text-charcoal-deep/75 leading-relaxed">
+              {% trans "Palace lobby installations, suite floral choreography and seamless weekly rotations." %}
+            </p>
+            <div class="mt-4 pt-3 text-body-sm text-charcoal-deep/60">
+              <span>{% trans "Contract Engagements" %}</span>
+            </div>
+          </div>
+          <a class="mt-6 inline-flex items-center justify-center w-full py-2.5 bg-powder-pink/60 hover:bg-dusty-rose text-charcoal-deep hover:text-canvas-ivory font-label-caps text-label-caps uppercase tracking-wider rounded transition-colors duration-300" data-path="hotels" href="{% url 'hotels' %}">
+            {% trans "Explore Hotels" %}
+          </a>
+        </div>
+      </div>
+      <!-- Card 3: Restaurants -->
+      <div class="group bg-canvas-ivory rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col justify-between">
+        <div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="{% trans 'Candlelit Marrakech restaurant with floral ceiling installation' %}" src="{% static 'images/home-card-restaurants.jpg' %}" loading="lazy" decoding="async" />
+          <span class="absolute top-3 start-3 bg-canvas-ivory/90 backdrop-blur-sm text-charcoal-deep font-label-caps text-label-caps px-2.5 py-1 rounded tracking-widest uppercase">
+            {% trans "Gastronomic Mood" %}
+          </span>
+        </div>
+        <div class="p-6 flex flex-col flex-1 justify-between">
+          <div>
+            <span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.2em]">{% trans "Hospitality" %}</span>
+            <h3 class="font-headline-sm text-headline-sm text-charcoal-deep font-semibold mt-1 mb-2">{% trans "Restaurants" %}</h3>
+            <p class="font-body-sm text-body-sm text-charcoal-deep/75 leading-relaxed">
+              {% trans "Hanging pergolas, evening candlescapes and heat-resilient dining installations." %}
+            </p>
+            <div class="mt-4 pt-3 text-body-sm text-charcoal-deep/60">
+              <span>{% trans "Table & Canopy Design" %}</span>
+            </div>
+          </div>
+          <a class="mt-6 inline-flex items-center justify-center w-full py-2.5 bg-powder-pink/60 hover:bg-dusty-rose text-charcoal-deep hover:text-canvas-ivory font-label-caps text-label-caps uppercase tracking-wider rounded transition-colors duration-300" data-path="restaurants" href="{% url 'restaurants' %}">
+            {% trans "Explore Restaurants" %}
+          </a>
+        </div>
+      </div>
+      <!-- Card 4: Individuals -->
+      <div class="group bg-canvas-ivory rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col justify-between">
+        <div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="{% trans 'Coral rose bouquet wrapped in pale pink paper with gypsophila' %}" src="{% static 'images/home-card-individuals.jpg' %}" loading="lazy" decoding="async" />
+          <span class="absolute top-3 start-3 bg-canvas-ivory/90 backdrop-blur-sm text-charcoal-deep font-label-caps text-label-caps px-2.5 py-1 rounded tracking-widest uppercase">
+            {% trans "Hand Delivered" %}
+          </span>
+        </div>
+        <div class="p-6 flex flex-col flex-1 justify-between">
+          <div>
+            <span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.2em]">{% trans "Private Gifting" %}</span>
+            <h3 class="font-headline-sm text-headline-sm text-charcoal-deep font-semibold mt-1 mb-2">{% trans "Individuals" %}</h3>
+            <p class="font-body-sm text-body-sm text-charcoal-deep/75 leading-relaxed">
+              {% trans "Hand-tied signature bouquets, calligraphy notes and same-day hand delivery." %}
+            </p>
+            <div class="mt-4 pt-3 text-body-sm text-charcoal-deep/60">
+              <span>{% trans "Same-Day Concierge" %}</span>
+            </div>
+          </div>
+          <a class="mt-6 inline-flex items-center justify-center w-full py-2.5 bg-powder-pink/60 hover:bg-dusty-rose text-charcoal-deep hover:text-canvas-ivory font-label-caps text-label-caps uppercase tracking-wider rounded transition-colors duration-300" data-path="bouquet-delivery" href="{% url 'bouquets' %}">
+            {% trans "Order Bouquets" %}
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. HOW IT WORKS (DEEP CHARCOAL SECTION) -->
+<section class="w-full py-space-xl bg-charcoal-deep text-canvas-ivory relative overflow-hidden">
+  <!-- Subtle Background Ornamentation -->
+  <div class="absolute -end-20 -bottom-20 w-96 h-96 rounded-full bg-antique-gold/5 blur-3xl pointer-events-none"></div>
+  <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop relative z-10">
+    <!-- Atelier Process Header -->
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <div class="inline-flex items-center gap-3 justify-center mb-3">
+        <span class="w-6 h-[1px] bg-antique-gold/60"></span>
+        <span class="font-label-caps text-label-caps uppercase tracking-[0.25em] text-antique-gold font-semibold">{% trans "Artisanal Discipline" %}</span>
+        <span class="w-6 h-[1px] bg-antique-gold/60"></span>
+      </div>
+      <h2 class="font-headline-lg text-headline-lg text-canvas-ivory tracking-tight">{% trans "Our Atelier Process" %}</h2>
+      <p class="font-body-md text-body-md text-canvas-ivory/70 mt-3 font-light">
+        {% trans "Three refined stages that preserve morning dew, botanical vitality, and flawless aesthetic alignment with your space." %}
+      </p>
+    </div>
+    <!-- 3-Step Sequence Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-desktop relative">
+      <!-- Step 01 -->
+      <div class="bg-surface-variant/5 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:bg-surface-variant/10 transition-colors duration-300">
+        <div>
+          <div class="flex items-center justify-between mb-8">
+            <span class="font-display text-display-mobile font-light text-antique-gold/40">01</span>
+            <div class="w-10 h-10 rounded-full bg-powder-pink/10 flex items-center justify-center text-antique-gold">
+              <span class="material-symbols-outlined text-[20px]" translate="no" aria-hidden="true">palette</span>
+            </div>
+          </div>
+          <h3 class="font-title text-title text-canvas-ivory font-semibold mb-3">{% trans "Curation & Palette Selection" %}</h3>
+          <p class="font-body-md text-body-md text-canvas-ivory/70 leading-relaxed font-light">
+            {% trans "Choose from our Classic, Premium, or Signature collections tailored directly to your riad's courtyard light, villa palette, or dining occasion." %}
+          </p>
+        </div>
+        <div class="mt-8 pt-4 flex items-center gap-2 text-antique-gold text-label-caps font-label-caps uppercase tracking-widest">
+          <span>{% trans "Consultation via WhatsApp" %}</span>
+          <span class="material-symbols-outlined text-[14px] rtl:-scale-x-100" translate="no" aria-hidden="true">arrow_forward</span>
+        </div>
+      </div>
+      <!-- Step 02 -->
+      <div class="bg-surface-variant/5 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:bg-surface-variant/10 transition-colors duration-300">
+        <div>
+          <div class="flex items-center justify-between mb-8">
+            <span class="font-display text-display-mobile font-light text-antique-gold/40">02</span>
+            <div class="w-10 h-10 rounded-full bg-powder-pink/10 flex items-center justify-center text-antique-gold">
+              <span class="material-symbols-outlined text-[20px]" translate="no" aria-hidden="true">content_cut</span>
+            </div>
+          </div>
+          <h3 class="font-title text-title text-canvas-ivory font-semibold mb-3">{% trans "Artisanal Morning Assembly" %}</h3>
+          <p class="font-body-md text-body-md text-canvas-ivory/70 leading-relaxed font-light">
+            {% trans "Fresh 6:00 AM harvests of Atlas roses, eucalyptus, and delicate stems assembled by master florists at our Guéliz workshop." %}
+          </p>
+        </div>
+        <div class="mt-8 pt-4 flex items-center gap-2 text-antique-gold text-label-caps font-label-caps uppercase tracking-widest">
+          <span>{% trans "Stem Conditioning Included" %}</span>
+          <span class="material-symbols-outlined text-[14px] rtl:-scale-x-100" translate="no" aria-hidden="true">arrow_forward</span>
+        </div>
+      </div>
+      <!-- Step 03 -->
+      <div class="bg-surface-variant/5 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:bg-surface-variant/10 transition-colors duration-300">
+        <div>
+          <div class="flex items-center justify-between mb-8">
+            <span class="font-display text-display-mobile font-light text-antique-gold/40">03</span>
+            <div class="w-10 h-10 rounded-full bg-powder-pink/10 flex items-center justify-center text-antique-gold">
+              <span class="material-symbols-outlined text-[20px]" translate="no" aria-hidden="true">local_shipping</span>
+            </div>
+          </div>
+          <h3 class="font-title text-title text-canvas-ivory font-semibold mb-3">{% trans "White-Glove Hand Delivery" %}</h3>
+          <p class="font-body-md text-body-md text-canvas-ivory/70 leading-relaxed font-light">
+            {% trans "Punctual delivery to your riad patio, private villa in the Palmeraie, restaurant, or suite anywhere in Marrakech with vessel staging." %}
+          </p>
+        </div>
+        <div class="mt-8 pt-4 flex items-center gap-2 text-antique-gold text-label-caps font-label-caps uppercase tracking-widest">
+          <span>{% trans "Climate-Controlled Courier" %}</span>
+          <span class="material-symbols-outlined text-[14px] rtl:-scale-x-100" translate="no" aria-hidden="true">arrow_forward</span>
+        </div>
+      </div>
+    </div>
+    <!-- Atelier Guarantee Banner -->
+    <div class="mt-14 p-6 bg-surface-variant/10 rounded-xl flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-4">
+        <span class="material-symbols-outlined text-dusty-rose text-[28px]" translate="no" aria-hidden="true">eco</span>
+        <div>
+          <h4 class="font-title text-title text-canvas-ivory font-semibold text-[1.05rem]">{% trans "Freshness Commitment" %}</h4>
+          <p class="font-body-sm text-body-sm text-canvas-ivory/60">{% trans "Every stem guaranteed pristine for 5+ days or replaced without dispute." %}</p>
+        </div>
+      </div>
+      <a class="inline-flex items-center gap-1 py-2.5 text-antique-gold hover:text-canvas-ivory font-label-caps text-label-caps uppercase tracking-widest transition-colors shrink-0" href="#contact-concierge">
+        {% trans "View Quality Standards" %} <span class="rtl:inline-block rtl:-scale-x-100">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 4. INSPIRATION PHOTO GALLERY (EDITORIAL MASONRY) -->
+<section class="w-full py-space-xl bg-canvas-ivory">
+  <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+      <div>
+        <span class="font-label-caps text-label-caps uppercase text-antique-gold tracking-[0.25em] font-semibold">{% trans "Visual Monograph" %}</span>
+        <h2 class="font-headline-lg text-headline-lg text-charcoal-deep tracking-tight mt-1">{% trans "Marrakech Moments" %}</h2>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="font-label-caps text-label-caps text-charcoal-deep/50 uppercase tracking-widest">{% trans "Follow the Atelier" %}</span>
+        <a class="inline-flex items-center px-3 py-2.5 bg-surface-container-high rounded text-charcoal-deep font-label-caps text-label-caps hover:bg-dusty-rose hover:text-canvas-ivory transition-colors" href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+          @bloom.ma.4u
+        </a>
+      </div>
+    </div>
+    <!-- Asymmetrical Editorial Gallery Mosaic -->
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-stretch">
+      <!-- Large Column (7 cols) -->
+      <div class="md:col-span-7 flex flex-col gap-gutter">
+        <div class="relative w-full h-[400px] rounded-xl overflow-hidden shadow-md group">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="{% trans 'Dusk patio with pergola, warm string lights and coral cushions' %}" src="{% static 'images/home-gallery-wide.jpg' %}" loading="lazy" decoding="async" />
+          <div class="absolute inset-0 bg-gradient-to-t from-charcoal-deep/70 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+          <div class="absolute bottom-6 start-6 text-canvas-ivory">
+            <span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-widest">{% trans "Grand Scale" %}</span>
+            <p class="font-title text-title font-semibold">{% trans "Patio Pergola & Evening Lights" %}</p>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+          <div class="relative h-[300px] rounded-xl overflow-hidden shadow-md group">
+            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="{% trans 'Red roses framed by monstera leaves in a clear glass vase' %}" src="{% static 'images/home-gallery-detail-1.jpg' %}" loading="lazy" decoding="async" />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal-deep/60 via-transparent to-transparent"></div>
+            <div class="absolute bottom-4 start-4 text-canvas-ivory">
+              <span class="font-label-caps text-label-caps text-powder-pink uppercase tracking-wider">{% trans "Signature Vase" %}</span>
+              <p class="font-title text-title font-medium text-sm">{% trans "Roses & Monstera" %}</p>
+            </div>
+          </div>
+          <div class="relative h-[300px] rounded-xl overflow-hidden shadow-md group">
+            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="{% trans 'Bamboo pillars wrapped in pink bougainvillea inside a restaurant' %}" src="{% static 'images/home-gallery-detail-2.jpg' %}" loading="lazy" decoding="async" />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal-deep/60 via-transparent to-transparent"></div>
+            <div class="absolute bottom-4 start-4 text-canvas-ivory">
+              <span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-wider">{% trans "Restaurant Colonnade" %}</span>
+              <p class="font-title text-title font-medium text-sm">{% trans "Bougainvillea Arch" %}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Right Column (5 cols) -->
+      <div class="md:col-span-5 flex flex-col gap-gutter">
+        <div class="relative h-[330px] rounded-xl overflow-hidden shadow-md group">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="{% trans 'Garden daybed with striped cushions beside a pool' %}" src="{% static 'images/home-gallery-terrace.jpg' %}" loading="lazy" decoding="async" />
+          <div class="absolute inset-0 bg-gradient-to-t from-charcoal-deep/70 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+          <div class="absolute bottom-6 start-6 text-canvas-ivory">
+            <span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-widest">{% trans "Sunset Botanical" %}</span>
+            <p class="font-title text-title font-semibold">{% trans "Poolside Garden Daybed" %}</p>
+          </div>
+        </div>
+        <div class="relative h-[370px] rounded-xl overflow-hidden shadow-md group">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="{% trans 'Long candlelit table with glass vases and a lit bar behind' %}" src="{% static 'images/home-gallery-table.jpg' %}" loading="lazy" decoding="async" />
+          <div class="absolute inset-0 bg-gradient-to-t from-charcoal-deep/70 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+          <div class="absolute bottom-6 start-6 text-canvas-ivory">
+            <span class="font-label-caps text-label-caps text-powder-pink uppercase tracking-widest">{% trans "Nocturne Gastronomy" %}</span>
+            <p class="font-title text-title font-semibold">{% trans "Candlelit Riad Dinner Tables" %}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. FINAL CALL TO ACTION -->
+<section class="w-full py-space-xl bg-powder-pink/30 relative scroll-mt-24" id="contact-concierge">
+  <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+    <div class="bg-charcoal-deep text-canvas-ivory rounded-2xl p-6 sm:p-8 md:p-14 lg:p-20 shadow-2xl relative overflow-hidden">
+      <!-- Delicate Gold Glow inside container -->
+      <div class="absolute top-0 end-0 w-80 h-80 bg-antique-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
+        <!-- Text left (7 cols) -->
+        <div class="lg:col-span-7 flex flex-col space-y-6">
+          <div class="inline-flex items-center gap-3">
+            <span class="w-6 h-[1px] bg-antique-gold"></span>
+            <span class="font-label-caps text-label-caps uppercase tracking-[0.25em] text-antique-gold font-semibold">
+              {% trans "Direct Atelier Liaison" %}
+            </span>
+          </div>
+          <h2 class="font-display text-display-mobile md:text-display text-canvas-ivory tracking-tight font-normal leading-[1.1]">
+            {% trans "Let's talk about" %} <br />
+            <span class="italic font-title text-powder-pink font-light">{% trans "your flowers" %}</span>
+          </h2>
+          <p class="font-body-lg text-body-lg text-canvas-ivory/80 max-w-xl font-light leading-relaxed">
+            {% trans "Planning an intimate dinner in the Medina, a villa wedding in the Palmeraie, or seeking a dedicated daily floral concierge for your property?" %}
+          </p>
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <!-- WhatsApp Direct CTA -->
+            <a class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-dusty-rose text-canvas-ivory rounded font-label-caps text-label-caps uppercase tracking-widest hover:bg-primary transition-all duration-300 shadow-md hover:shadow-xl group" href="https://wa.me/{{ WHATSAPP_NUMBER }}" rel="noopener noreferrer" target="_blank">
+              <span class="material-symbols-outlined text-[20px] group-hover:scale-110 transition-transform" translate="no" aria-hidden="true">chat</span>
+              <span>{% blocktrans with number=WHATSAPP_DISPLAY %}Chat on WhatsApp ({{ number }}){% endblocktrans %}</span>
+            </a>
+            <!-- Secondary Contact Link -->
+            <a class="inline-flex items-center justify-center px-8 py-4 bg-transparent text-canvas-ivory rounded font-label-caps text-label-caps uppercase tracking-widest hover:bg-canvas-ivory/10 transition-colors shadow-sm" data-path="contact" href="#">
+              {% trans "Atelier Dossier" %}
+            </a>
+          </div>
+          <div class="pt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-canvas-ivory/60 font-body-sm text-body-sm">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-antique-gold text-[16px]" translate="no" aria-hidden="true">schedule</span>
+              <span>{% trans "Response < 15 mins" %}</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-antique-gold text-[16px]" translate="no" aria-hidden="true">translate</span>
+              <span>{% trans "English, Français, العربية" %}</span>
+            </div>
+          </div>
+        </div>
+        <!-- Interactive Quick Booking Note right (5 cols) -->
+        <div class="lg:col-span-5 bg-canvas-ivory/5 backdrop-blur-md p-5 sm:p-8 rounded-xl shadow-lg flex flex-col space-y-6">
+          <span class="font-label-caps text-label-caps uppercase tracking-wider text-antique-gold font-semibold">
+            {% trans "Instant Concierge Inquiry" %}
+          </span>
+          <div class="space-y-4">
+            <div>
+              <label class="block font-label-caps text-label-caps uppercase text-canvas-ivory/70 mb-1.5">{% trans "Destination / Venue" %}</label>
+              <div class="w-full bg-canvas-ivory/10 text-canvas-ivory rounded px-4 py-2.5 text-body-sm flex items-center justify-between">
+                <span>{% trans "Private Riad / Villa / Palace" %}</span>
+                <span class="material-symbols-outlined text-antique-gold text-[18px]" translate="no" aria-hidden="true">domain</span>
+              </div>
+            </div>
+            <div>
+              <label class="block font-label-caps text-label-caps uppercase text-canvas-ivory/70 mb-1.5">{% trans "Requested Date" %}</label>
+              <div class="w-full bg-canvas-ivory/10 text-canvas-ivory rounded px-4 py-2.5 text-body-sm flex items-center justify-between">
+                <span>{% trans "Same-Day or Reserved Date" %}</span>
+                <span class="material-symbols-outlined text-antique-gold text-[18px]" translate="no" aria-hidden="true">calendar_today</span>
+              </div>
+            </div>
+            <div>
+              <label class="block font-label-caps text-label-caps uppercase text-canvas-ivory/70 mb-1.5">{% trans "Botanical Palette" %}</label>
+              <div class="flex flex-wrap gap-2 pt-1">
+                <span class="px-2.5 py-1 rounded bg-dusty-rose text-canvas-ivory font-label-caps text-[10px] tracking-wider uppercase">{% trans "Moroccan Garden Rose" %}</span>
+                <span class="px-2.5 py-1 rounded bg-canvas-ivory/10 text-canvas-ivory font-label-caps text-[10px] tracking-wider uppercase">{% trans "Night Jasmine" %}</span>
+                <span class="px-2.5 py-1 rounded bg-canvas-ivory/10 text-canvas-ivory font-label-caps text-[10px] tracking-wider uppercase">{% trans "Pampas & Olive" %}</span>
+              </div>
+            </div>
+          </div>
+          <a class="w-full py-3 bg-canvas-ivory text-charcoal-deep rounded font-label-caps text-label-caps uppercase tracking-widest text-center hover:bg-powder-pink transition-colors font-semibold" href="https://wa.me/{{ WHATSAPP_NUMBER }}?text=Hello%20BLOOM%20Marrakech,%20I%20would%20like%20to%20inquire%20about%20a%20floral%20arrangement." target="_blank" rel="noopener noreferrer">
+            {% trans "Send Pre-Filled WhatsApp Note" %}
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 {% endblock %}

@@ -1,0 +1,56 @@
+{% load i18n %}
+<footer class="w-full bg-charcoal-deep text-canvas-ivory">
+  <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop items-start">
+      <div class="lg:col-span-5 flex flex-col items-start gap-space-sm">
+        <span class="font-headline-lg text-headline-lg text-canvas-ivory tracking-tight" translate="no">{% trans "BLOOM" %}</span>
+        <span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.25em]">{% trans "From Flowers to Moments · Marrakech" %}</span>
+        <p class="font-body-md text-body-md text-canvas-ivory/70 max-w-md pt-space-xs">{% trans "Haute floral architecture, botanical installations, and bespoke botanical arrangements for private riads, luxury palaces, destination weddings, and distinguished venues in Marrakech." %}</p>
+        <div class="pt-space-sm flex flex-col gap-2 font-body-sm text-body-sm text-canvas-ivory/80">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-antique-gold text-[18px]" translate="no" aria-hidden="true">location_on</span>
+            <span>{% trans "Guéliz & Medina Workshops, Marrakech, Morocco" %}</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-antique-gold text-[18px]" translate="no" aria-hidden="true">call</span>
+            <span>{{ WHATSAPP_DISPLAY }}</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-antique-gold text-[18px]" translate="no" aria-hidden="true">photo_camera</span>
+            <span>{% trans "@bloom.ma.4u" %}</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-3 flex flex-col gap-space-sm">
+        <span class="font-label-caps text-label-caps text-antique-gold tracking-[0.2em] uppercase font-semibold">{% trans "Curated Services" %}</span>
+        <nav class="flex flex-col gap-1 md:gap-2.5 font-body-sm text-body-sm" data-active-classes="text-powder-pink font-semibold">
+          <a class="inline-block py-2.5 md:py-0 text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="riads" href="{% url 'riads' %}">{% trans "Riad Floral Concierge" %}</a>
+          <a class="inline-block py-2.5 md:py-0 text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="hotels" href="{% url 'hotels' %}">{% trans "Hotel & Palace Residencies" %}</a>
+          <a class="inline-block py-2.5 md:py-0 text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="restaurants" href="{% url 'restaurants' %}">{% trans "Restaurant Installations" %}</a>
+          <a class="inline-block py-2.5 md:py-0 text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="bouquet-delivery" href="{% url 'bouquets' %}">{% trans "Private Bouquet Delivery" %}</a>
+          <a class="inline-block py-2.5 md:py-0 text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="contact" href="{% url 'home' %}#contact-concierge">{% trans "Custom Wedding Scenography" %}</a>
+          {% language 'ar' %}<a class="inline-block py-2.5 md:py-0 text-canvas-ivory/70 hover:text-canvas-ivory transition-colors" data-path="arabic-home" href="{% url 'home' %}">{% trans "النسخة العربية (Arabic Edition)" %}</a>{% endlanguage %}
+        </nav>
+      </div>
+
+      <div class="lg:col-span-4 flex flex-col gap-space-sm">
+        <span class="font-label-caps text-label-caps text-antique-gold tracking-[0.2em] uppercase font-semibold">{% trans "Private Atelier Inquiries" %}</span>
+        <p class="font-body-sm text-body-sm text-canvas-ivory/70">{% trans "Subscribe to seasonal botanical monographs or request an initial consultation for destination installations." %}</p>
+        <form class="flex flex-col sm:flex-row gap-2 w-full pt-1" onsubmit="return false;">
+          <input class="bg-charcoal-deep/90 text-canvas-ivory placeholder-canvas-ivory/40 text-body-sm px-4 py-2.5 rounded-lg border border-antique-gold/30 focus:outline-none focus:border-antique-gold flex-1" placeholder="{% trans 'Your email address' %}" type="email" />
+          <button class="bg-dusty-rose text-canvas-ivory hover:bg-primary font-label-caps text-label-caps uppercase tracking-widest px-5 py-2.5 rounded-lg transition-colors shrink-0" type="button">{% trans "Inquire" %}</button>
+        </form>
+        <span class="font-body-sm text-body-sm text-canvas-ivory/50 text-[11px]">{% trans "Prompt responses via direct atelier liaison and WhatsApp." %}</span>
+      </div>
+    </div>
+
+    <div class="mt-space-lg pt-space-md border-t border-antique-gold/20 flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-canvas-ivory/50">
+      <p>© {% now "Y" %} {% trans "BLOOM Marrakech. Crafted in Morocco. All rights reserved." %}</p>
+      <div class="flex flex-wrap items-center justify-center gap-x-space-md gap-y-1">
+        <a class="inline-flex items-center py-2.5 md:py-0 hover:text-antique-gold transition-colors font-label-caps text-label-caps uppercase tracking-wider" data-path="contact" href="{% url 'home' %}#contact-concierge">{% trans "Bespoke Concierge" %}</a>
+        <a class="inline-flex items-center py-2.5 md:py-0 hover:text-antique-gold transition-colors font-label-caps text-label-caps uppercase tracking-wider" data-path="admin" href="#">{% trans "Atelier Access" %}</a>
+      </div>
+    </div>
+  </div>
+</footer>

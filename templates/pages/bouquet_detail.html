@@ -1,0 +1,268 @@
+{% extends "base.html" %}
+{% load static i18n %}
+
+{% block title %}{{ bouquet.name }} — BLOOM Marrakech{% endblock %}
+
+{% block content %}
+<!-- 1. THE BOUQUET -->
+<section class="w-full max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop pt-8 pb-space-lg md:pt-10">
+  <a class="inline-flex items-center gap-2 py-2.5 font-label-caps text-label-caps uppercase tracking-widest text-charcoal-deep/60 hover:text-dusty-rose transition-colors" href="{% url 'bouquets' %}">
+    <span class="material-symbols-outlined text-[16px] rotate-180 rtl:rotate-0" translate="no" aria-hidden="true">arrow_forward</span>
+    {% trans "All bouquets" %}
+  </a>
+
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-start mt-space-md">
+    <div class="lg:col-span-5">
+      <div class="relative w-full max-w-[440px] mx-auto aspect-[4/5] rounded-t-[999px] rounded-b-lg overflow-hidden bg-surface-container-low shadow-lg">
+        <img class="w-full h-full object-cover" alt="{{ bouquet.name }}" src="{% static bouquet.image %}" />
+      </div>
+    </div>
+
+    <div class="lg:col-span-7 flex flex-col lg:pt-4">
+      <span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.25em]">{{ bouquet.type }}</span>
+      <h1 class="font-headline-lg text-headline-lg text-charcoal-deep tracking-tight mt-2 leading-tight">{{ bouquet.name }}</h1>
+      <p class="font-title text-title text-dusty-rose mt-2">{{ bouquet.price_display }}</p>
+      <p class="font-body-lg text-body-lg text-charcoal-deep/80 font-light leading-relaxed mt-space-sm max-w-xl">{{ bouquet.description }}</p>
+
+      <p class="font-label-caps text-[10px] uppercase tracking-widest text-charcoal-deep/50 mt-space-md">{{ bouquet.tagline }}</p>
+
+      <div class="mt-space-md flex flex-wrap gap-x-space-lg gap-y-3 pt-space-sm border-t border-antique-gold/20">
+        <div class="flex items-center gap-2 text-charcoal-deep/70 font-body-sm text-[12px]">
+          <span class="material-symbols-outlined text-antique-gold text-[18px]" translate="no" aria-hidden="true">local_florist</span>
+          <span>{% trans "Made the same morning" %}</span>
+        </div>
+        <div class="flex items-center gap-2 text-charcoal-deep/70 font-body-sm text-[12px]">
+          <span class="material-symbols-outlined text-antique-gold text-[18px]" translate="no" aria-hidden="true">local_shipping</span>
+          <span>{% trans "Hand delivered in Marrakech" %}</span>
+        </div>
+        <div class="flex items-center gap-2 text-charcoal-deep/70 font-body-sm text-[12px]">
+          <span class="material-symbols-outlined text-antique-gold text-[18px]" translate="no" aria-hidden="true">verified</span>
+          <span>{% trans "Pay by transfer or on delivery" %}</span>
+        </div>
+      </div>
+
+      <a class="mt-space-lg inline-flex w-full sm:w-fit items-center justify-center gap-2 px-7 py-3.5 bg-dusty-rose hover:bg-primary text-canvas-ivory rounded-lg font-label-caps text-label-caps tracking-widest uppercase shadow-md transition-colors" href="#reserve">
+        {% trans "Reserve this bouquet" %}
+        <span class="material-symbols-outlined text-[16px] rtl:-scale-x-100" translate="no" aria-hidden="true">arrow_forward</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 2. RESERVE + PAY -->
+<section id="reserve" class="w-full max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop pb-space-xl scroll-mt-24">
+  <div class="mb-space-lg text-center max-w-2xl mx-auto">
+    <span class="font-label-caps text-label-caps text-antique-gold tracking-[0.25em] uppercase block mb-1">{% trans "Reservation" %}</span>
+    <h2 class="font-headline-md text-headline-md text-charcoal-deep mb-2">{% trans "One bouquet, delivered to your door" %}</h2>
+    <p class="font-body-md text-body-md text-charcoal-deep/70">{% trans "No account, no cart. We confirm everything on WhatsApp and arrange payment with you." %}</p>
+  </div>
+
+  <div id="order-body" class="grid grid-cols-1 min-[900px]:grid-cols-12 gap-gutter-desktop items-start">
+    <!-- LEFT: form -->
+    <form
+      id="order-form"
+      class="min-[900px]:col-span-7 flex flex-col gap-space-md bg-canvas-ivory p-space-md md:p-space-lg rounded-xl shadow-sm"
+      data-price="{{ bouquet.price }}"
+      data-bouquet-name="{{ bouquet.name }}"
+      data-mad=" MAD"
+      data-whatsapp="https://wa.me/{{ WHATSAPP_NUMBER }}"
+      data-label-delivery="{% trans 'Delivery' %}"
+      data-label-total="{% trans 'Total' %}"
+      data-label-zone-none="{% trans 'Choose your zone' %}"
+      data-label-bouquet="{% trans 'Bouquet' %}"
+      data-label-price="{% trans 'Price' %}"
+      data-label-date="{% trans 'Date' %}"
+      data-label-name="{% trans 'Name' %}"
+      data-label-phone="{% trans 'Phone' %}"
+      data-label-address="{% trans 'Address' %}"
+      data-label-card="{% trans 'Card' %}"
+      data-label-message="{% trans 'Message' %}"
+      data-label-payment="{% trans 'Payment' %}"
+      data-payment-value="{% trans 'Bank transfer or cash on delivery' %}"
+      data-intro="{% trans 'Hello BLOOM, I would like to reserve a bouquet.' %}"
+      data-thanks="{% trans 'Thank you!' %}"
+      data-recap-sep=" · "
+      novalidate
+    >
+      <!-- 1. Delivery -->
+      <div>
+        <span class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider font-semibold block mb-3">
+          {% trans "1. Delivery" %}
+        </span>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="flex flex-col gap-1">
+            <label class="font-label-caps text-[10px] text-charcoal-deep/70 uppercase tracking-widest" for="delivery-date">{% trans "Delivery Date" %}</label>
+            <input id="delivery-date" class="w-full bg-surface-container-low text-charcoal-deep font-body-sm text-body-sm px-4 py-2.5 rounded-lg focus:outline-none focus:bg-powder-pink/30 transition-colors" type="date" required />
+          </div>
+          <div class="flex flex-col gap-1">
+            <label class="font-label-caps text-[10px] text-charcoal-deep/70 uppercase tracking-widest" for="delivery-zone">{% trans "Delivery Zone" %}</label>
+            <select id="delivery-zone" class="w-full bg-surface-container-low text-charcoal-deep font-body-sm text-body-sm px-4 py-2.5 rounded-lg focus:outline-none focus:bg-powder-pink/30 transition-colors" required>
+              <option value="" data-fee="">{% trans "Choose your zone" %}</option>
+              {% for zone in zones %}
+              <option value="{{ zone.value }}" data-fee="{{ zone.fee }}">{{ zone.label }} — {{ zone.fee_display }}</option>
+              {% endfor %}
+            </select>
+          </div>
+          <div class="flex flex-col gap-1">
+            <label class="font-label-caps text-[10px] text-charcoal-deep/70 uppercase tracking-widest" for="full-name">{% trans "Full Name" %}</label>
+            <input id="full-name" class="w-full bg-surface-container-low text-charcoal-deep font-body-sm text-body-sm px-4 py-2.5 rounded-lg focus:outline-none focus:bg-powder-pink/30 transition-colors" type="text" autocomplete="name" required />
+          </div>
+          <div class="flex flex-col gap-1">
+            <label class="font-label-caps text-[10px] text-charcoal-deep/70 uppercase tracking-widest" for="phone">{% trans "Phone" %}</label>
+            <input id="phone" class="w-full bg-surface-container-low text-charcoal-deep font-body-sm text-body-sm px-4 py-2.5 rounded-lg focus:outline-none focus:bg-powder-pink/30 transition-colors" type="tel" autocomplete="tel" placeholder="+212" required />
+          </div>
+          <div class="flex flex-col gap-1 sm:col-span-2">
+            <label class="font-label-caps text-[10px] text-charcoal-deep/70 uppercase tracking-widest" for="address">{% trans "Address" %}</label>
+            <input id="address" class="w-full bg-surface-container-low text-charcoal-deep font-body-sm text-body-sm px-4 py-2.5 rounded-lg focus:outline-none focus:bg-powder-pink/30 transition-colors" type="text" autocomplete="street-address" placeholder="{% trans 'Street, building, floor' %}" required />
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. The card -->
+      <div class="pt-2">
+        <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 mb-1">
+          <span class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider font-semibold">
+            {% trans "2. The Card" %}
+          </span>
+          <span class="font-body-sm text-[11px] text-charcoal-deep/50">{% trans "Included in the price" %}</span>
+        </div>
+        <p class="font-body-sm text-body-sm text-charcoal-deep/60 mb-3">
+          {% trans "A hand-written card travels with every bouquet. Choose its design and write your message." %}
+        </p>
+
+        <div class="grid grid-cols-3 gap-3">
+          <label class="cursor-pointer">
+            <input class="peer sr-only" type="radio" name="card-design" value="floral" checked />
+            <div class="rounded-lg border border-antique-gold/25 p-1 transition-colors peer-checked:border-dusty-rose peer-checked:ring-1 peer-checked:ring-dusty-rose/50 peer-focus-visible:ring-2 peer-focus-visible:ring-dusty-rose">
+              <div class="aspect-[3/2] rounded bg-powder-pink/70 flex items-center justify-center">
+                <span class="material-symbols-outlined text-dusty-rose text-[22px]" translate="no" aria-hidden="true">spa</span>
+              </div>
+              <span class="block text-center font-label-caps text-[9px] uppercase tracking-widest text-charcoal-deep/70 pt-2">{% trans "Floral wreath" %}</span>
+            </div>
+          </label>
+
+          <label class="cursor-pointer">
+            <input class="peer sr-only" type="radio" name="card-design" value="monogram" />
+            <div class="rounded-lg border border-antique-gold/25 p-1 transition-colors peer-checked:border-dusty-rose peer-checked:ring-1 peer-checked:ring-dusty-rose/50 peer-focus-visible:ring-2 peer-focus-visible:ring-dusty-rose">
+              <div class="aspect-[3/2] rounded bg-canvas-ivory border border-antique-gold/40 flex items-center justify-center">
+                <span class="font-title italic text-[14px] text-antique-gold" translate="no">BLOOM</span>
+              </div>
+              <span class="block text-center font-label-caps text-[9px] uppercase tracking-widest text-charcoal-deep/70 pt-2">{% trans "Gold monogram" %}</span>
+            </div>
+          </label>
+
+          <label class="cursor-pointer">
+            <input class="peer sr-only" type="radio" name="card-design" value="plain" />
+            <div class="rounded-lg border border-antique-gold/25 p-1 transition-colors peer-checked:border-dusty-rose peer-checked:ring-1 peer-checked:ring-dusty-rose/50 peer-focus-visible:ring-2 peer-focus-visible:ring-dusty-rose">
+              <div class="aspect-[3/2] rounded bg-surface-container flex items-center justify-center">
+                <span class="block h-px w-8 bg-antique-gold/60"></span>
+              </div>
+              <span class="block text-center font-label-caps text-[9px] uppercase tracking-widest text-charcoal-deep/70 pt-2">{% trans "Plain ivory" %}</span>
+            </div>
+          </label>
+        </div>
+
+        <div class="mt-4 flex flex-col gap-1">
+          <div class="flex items-baseline justify-between">
+            <label class="font-label-caps text-[10px] text-charcoal-deep/70 uppercase tracking-widest" for="card-message">{% trans "Your Message" %}</label>
+            <span id="card-message-count" class="font-body-sm text-[11px] text-charcoal-deep/45">0 / 200</span>
+          </div>
+          <textarea id="card-message" class="w-full bg-surface-container-low text-charcoal-deep font-body-sm text-body-sm px-4 py-3 rounded-lg focus:outline-none focus:bg-powder-pink/30 transition-colors resize-none" rows="3" maxlength="200" placeholder="{% trans 'Write the words you want us to letter by hand' %}"></textarea>
+        </div>
+      </div>
+
+      <!-- 3. Confirmation -->
+      <div class="pt-2">
+        <span class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider font-semibold block mb-3">
+          {% trans "3. Confirmation" %}
+        </span>
+
+        <div class="bg-surface-container-low rounded-lg p-4 flex flex-col gap-2.5">
+          <div class="flex items-center gap-2 text-charcoal-deep/75 font-body-sm text-[12px]">
+            <span class="material-symbols-outlined text-antique-gold text-[16px]" translate="no" aria-hidden="true">chat</span>
+            <span>{% trans "We confirm your order on WhatsApp within the hour." %}</span>
+          </div>
+          <div class="flex items-center gap-2 text-charcoal-deep/75 font-body-sm text-[12px]">
+            <span class="material-symbols-outlined text-antique-gold text-[16px]" translate="no" aria-hidden="true">verified</span>
+            <span>{% trans "Pay by bank transfer (we send the RIB) or cash on delivery." %}</span>
+          </div>
+        </div>
+
+        <a id="wa-reserve" class="mt-space-md w-full py-3.5 px-6 bg-dusty-rose hover:bg-primary text-canvas-ivory rounded-lg font-label-caps text-label-caps tracking-widest uppercase shadow-md transition-colors flex items-center justify-center gap-2" href="https://wa.me/{{ WHATSAPP_NUMBER }}" target="_blank" rel="noopener noreferrer">
+          <span class="material-symbols-outlined text-[18px]" translate="no" aria-hidden="true">chat</span>
+          <span>{% trans "Reserve on WhatsApp" %}</span>
+        </a>
+        <button type="submit" class="sr-only" tabindex="-1" aria-hidden="true">{% trans "Reserve on WhatsApp" %}</button>
+      </div>
+    </form>
+
+    <!-- RIGHT: summary -->
+    <div class="min-[900px]:col-span-5 w-full min-[900px]:sticky min-[900px]:top-28">
+      <div class="bg-canvas-ivory rounded-xl shadow-xl overflow-hidden">
+        <div class="h-1.5 bg-gradient-to-r from-antique-gold via-dusty-rose to-antique-gold"></div>
+        <div class="p-space-md md:p-space-lg">
+          <div class="flex items-center justify-between pb-space-sm mb-space-sm border-b border-antique-gold/20">
+            <div>
+              <span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.2em] block mb-0.5">{% trans "Your Order" %}</span>
+              <h3 class="font-title text-title text-charcoal-deep">{{ bouquet.name }}</h3>
+            </div>
+            <span class="material-symbols-outlined text-antique-gold text-[28px]" translate="no" aria-hidden="true">spa</span>
+          </div>
+
+          <div class="flex items-start justify-between gap-3 py-1.5">
+            <span class="font-body-sm text-body-sm text-charcoal-deep/80">{{ bouquet.name }}</span>
+            <span class="font-body-sm text-body-sm text-charcoal-deep whitespace-nowrap">{{ bouquet.price_display }}</span>
+          </div>
+          <div class="flex items-start justify-between gap-3 py-1.5">
+            <span class="font-body-sm text-body-sm text-charcoal-deep/80">{% trans "Delivery" %}</span>
+            <span id="sum-delivery-value" class="font-body-sm text-body-sm text-charcoal-deep/45 whitespace-nowrap">{% trans "Choose your zone" %}</span>
+          </div>
+
+          <div class="mt-space-sm pt-space-sm border-t border-antique-gold/20 flex items-baseline justify-between gap-3">
+            <span class="font-label-caps text-label-caps uppercase tracking-widest text-charcoal-deep">{% trans "Total" %}</span>
+            <span id="sum-total-value" class="font-title text-title text-charcoal-deep whitespace-nowrap">{{ bouquet.price_display }}</span>
+          </div>
+
+          <p class="mt-2 font-body-sm text-[11px] text-charcoal-deep/50 leading-relaxed">
+            {% trans "Payment by bank transfer or cash on delivery, arranged on WhatsApp." %}
+          </p>
+
+          <div class="mt-space-md pt-space-sm bg-surface-container-low p-3.5 rounded-lg flex flex-col gap-2">
+            <div class="flex items-center gap-2 text-charcoal-deep/75 font-body-sm text-[12px]">
+              <span class="material-symbols-outlined text-antique-gold text-[16px]" translate="no" aria-hidden="true">local_florist</span>
+              <span>{% trans "Cut and assembled the morning of delivery." %}</span>
+            </div>
+            <div class="flex items-center gap-2 text-charcoal-deep/75 font-body-sm text-[12px]">
+              <span class="material-symbols-outlined text-antique-gold text-[16px]" translate="no" aria-hidden="true">local_shipping</span>
+              <span>{% trans "White-glove placement at the address you give us." %}</span>
+            </div>
+            <div class="flex items-center gap-2 text-charcoal-deep/75 font-body-sm text-[12px]">
+              <span class="material-symbols-outlined text-antique-gold text-[16px]" translate="no" aria-hidden="true">spa</span>
+              <span>{% trans "Hand-written card included, no extra charge." %}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirmation (shown by JS after WhatsApp is opened) -->
+  <div id="order-confirmed" class="hidden max-w-xl mx-auto text-center bg-canvas-ivory rounded-xl shadow-xl p-space-md md:p-space-lg">
+    <span class="material-symbols-outlined text-antique-gold text-[40px]" translate="no" aria-hidden="true">chat</span>
+    <h2 class="font-headline-md text-headline-md text-charcoal-deep mt-3">{% trans "WhatsApp is open." %}</h2>
+    <p class="font-body-md text-body-md text-charcoal-deep/70 mt-2">{% trans "Send the message to reserve your bouquet. We reply to confirm the address, the hour and the payment." %}</p>
+    <p id="order-recap" class="font-label-caps text-[11px] uppercase tracking-widest text-antique-gold mt-space-md"></p>
+    <a id="wa-fallback" class="mt-space-md inline-flex items-center justify-center gap-2 px-6 py-3 bg-dusty-rose hover:bg-primary text-canvas-ivory rounded-lg font-label-caps text-label-caps tracking-[0.18em] uppercase transition-colors" href="https://wa.me/{{ WHATSAPP_NUMBER }}" target="_blank" rel="noopener noreferrer">
+      <span class="material-symbols-outlined text-[16px]" translate="no" aria-hidden="true">chat</span>
+      {% trans "Open WhatsApp again" %}
+    </a>
+    <p class="font-body-sm text-[11px] text-charcoal-deep/45 mt-2">{% trans "If the message did not open, use the button above." %}</p>
+    <div class="mt-space-md">
+      <a class="inline-flex items-center justify-center px-6 py-3 border border-antique-gold/60 rounded-lg text-antique-gold hover:bg-antique-gold hover:text-canvas-ivory font-label-caps text-label-caps tracking-[0.18em] uppercase transition-colors" href="{% url 'bouquets' %}">
+        {% trans "Back to the collection" %}
+      </a>
+    </div>
+  </div>
+</section>
+<script src="{% static 'js/bouquet.js' %}?v=3"></script>
+{% endblock %}

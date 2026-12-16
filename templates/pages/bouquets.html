@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+{% load static i18n %}
+
+{% block title %}{% trans "Bouquets — BLOOM Marrakech" %}{% endblock %}
+
+{% block content %}
+<!-- 1. HERO -->
+<section class="relative w-full max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop pt-10 pb-space-lg md:pt-14">
+  <div class="max-w-2xl">
+    <div class="flex items-center gap-space-xs mb-space-sm">
+      <span class="w-10 h-px bg-antique-gold/60"></span>
+      <span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.25em]">{% trans "Private Bouquet Delivery" %}</span>
+    </div>
+    <h1 class="font-headline-lg text-headline-lg text-charcoal-deep tracking-tight mb-space-md leading-tight">
+      {% trans "Bouquets, Made This Morning" %}
+    </h1>
+    <p class="font-body-lg text-body-lg text-charcoal-deep/80 font-light leading-relaxed">
+      {% trans "Six compositions cut at dawn in the Ourika Valley and finished by hand in our Gueliz atelier. One bouquet per order, delivered anywhere in Marrakech and reserved on WhatsApp." %}
+    </p>
+  </div>
+</section>
+
+<!-- 2. COLLECTION -->
+<section class="w-full bg-surface-container-low py-space-xl">
+  <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm mb-space-lg">
+      <div>
+        <span class="font-label-caps text-label-caps text-antique-gold tracking-[0.25em] uppercase block mb-1">{% trans "The Collection" %}</span>
+        <h2 class="font-headline-md text-headline-md text-charcoal-deep">{% trans "Choose Your Bouquet" %}</h2>
+      </div>
+      <p class="font-body-sm text-body-sm text-charcoal-deep/70 max-w-sm">
+        {% trans "Prices include the bouquet and a hand-written card. Delivery is added at the next step, by zone." %}
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-gutter gap-y-space-lg">
+      {% for bouquet in bouquets %}
+      <article class="group flex flex-col">
+        <a class="block overflow-hidden rounded-t-[999px] rounded-b-lg bg-surface-container shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-dusty-rose/50" href="{% url 'bouquet_detail' bouquet.slug %}">
+          <img class="w-full aspect-[4/5] object-cover group-hover:scale-105 transition-transform duration-700" alt="{{ bouquet.name }}" src="{% static bouquet.image %}" loading="lazy" />
+        </a>
+
+        <div class="pt-5 flex flex-col grow">
+          <span class="font-label-caps text-[10px] uppercase tracking-[0.2em] text-antique-gold">{{ bouquet.type }}</span>
+          <h3 class="font-title text-title text-charcoal-deep mt-1">
+            <a class="inline-block py-1.5 -my-1.5 hover:text-dusty-rose transition-colors" href="{% url 'bouquet_detail' bouquet.slug %}">{{ bouquet.name }}</a>
+          </h3>
+          <p class="font-body-sm text-body-sm text-charcoal-deep/65 mt-1">{{ bouquet.tagline }}</p>
+
+          <div class="mt-auto pt-4">
+            <div class="flex items-center justify-between gap-3 pt-3 border-t border-antique-gold/20">
+              <span class="font-title text-title text-charcoal-deep">{{ bouquet.price_display }}</span>
+              <a class="inline-flex items-center gap-1.5 py-2.5 -my-2.5 font-label-caps text-label-caps uppercase tracking-widest text-dusty-rose hover:text-primary transition-colors" href="{% url 'bouquet_detail' bouquet.slug %}">
+                {% trans "Reserve" %}
+                <span class="material-symbols-outlined text-[16px] rtl:-scale-x-100" translate="no" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- 3. WHAT IS INCLUDED -->
+<section class="w-full max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl">
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+    <div class="flex items-start gap-space-sm">
+      <span class="material-symbols-outlined text-antique-gold text-[22px]" translate="no" aria-hidden="true">local_florist</span>
+      <div>
+        <p class="font-label-caps text-label-caps uppercase tracking-widest text-charcoal-deep">{% trans "Cut the same morning" %}</p>
+        <p class="font-body-sm text-body-sm text-charcoal-deep/65 mt-1">{% trans "Fresh stems from Ourika Valley growers, assembled before delivery." %}</p>
+      </div>
+    </div>
+    <div class="flex items-start gap-space-sm">
+      <span class="material-symbols-outlined text-antique-gold text-[22px]" translate="no" aria-hidden="true">local_shipping</span>
+      <div>
+        <p class="font-label-caps text-label-caps uppercase tracking-widest text-charcoal-deep">{% trans "Hand delivered" %}</p>
+        <p class="font-body-sm text-body-sm text-charcoal-deep/65 mt-1">{% trans "White-glove placement in Gueliz, the Medina, the Palmeraie and beyond." %}</p>
+      </div>
+    </div>
+    <div class="flex items-start gap-space-sm">
+      <span class="material-symbols-outlined text-antique-gold text-[22px]" translate="no" aria-hidden="true">spa</span>
+      <div>
+        <p class="font-label-caps text-label-caps uppercase tracking-widest text-charcoal-deep">{% trans "A card, written by us" %}</p>
+        <p class="font-body-sm text-body-sm text-charcoal-deep/65 mt-1">{% trans "Choose the card design and write your message at the next step." %}</p>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

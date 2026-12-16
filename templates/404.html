@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% trans "Page Not Found" %} - BLOOM Marrakech{% endblock %}
+{% block content %}
+<section class="w-full py-space-xl px-margin md:px-margin-desktop bg-canvas-ivory">
+  <div class="max-w-xl mx-auto text-center flex flex-col items-center gap-space-md">
+    <span class="font-display text-display text-dusty-rose leading-none" translate="no">404</span>
+    <h1 class="font-display text-headline-lg-mobile md:text-headline-lg text-charcoal-deep">{% trans "Page Not Found" %}</h1>
+    <p class="font-body-md text-body-md text-on-surface-variant">{% trans "This page has moved or never existed." %}</p>
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2 w-full sm:w-auto">
+      <a class="inline-flex w-full sm:w-auto items-center justify-center px-7 py-3.5 bg-dusty-rose hover:bg-primary text-canvas-ivory rounded-lg font-label-caps text-label-caps tracking-widest uppercase shadow-md transition-colors" href="{% url 'home' %}">{% trans "Return to the home page" %}</a>
+      <a class="inline-flex w-full sm:w-auto items-center justify-center px-7 py-3.5 border border-antique-gold/60 text-antique-gold hover:bg-antique-gold hover:text-canvas-ivory rounded-lg font-label-caps text-label-caps tracking-widest uppercase transition-colors" href="{% url 'bouquets' %}">{% trans "Explore the bouquets" %}</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

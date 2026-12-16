@@ -6,7 +6,8 @@ Two kinds of customers, two different flows:
  
 1. Riads, Hotels, Restaurants (B2B): the customer fills a request form, then BLOOM
    confirms the quote on WhatsApp. NO online payment on these pages.
-2. Individuals: build one bouquet, pay by card on the site, delivery fee by zone.
+2. Individuals: choose one bouquet, reserve it on WhatsApp, pay by bank transfer
+   (RIB sent in WhatsApp) or cash on delivery. Delivery fee by zone.
    No login, no cart (one bouquet per order).
  
 Languages: English, French, Arabic (RTL). Currency: MAD.
@@ -14,7 +15,7 @@ Languages: English, French, Arabic (RTL). Currency: MAD.
 ## Current phase: FRONTEND ONLY
 - Build the pages from the Stitch design. Nothing is saved, there are no business
   models or database tables, no real payment, no login. Use fake data where needed.
-- The backend comes later (saving requests, Django admin, real prices, card payment).
+- The backend comes later (saving requests, Django admin, real prices, payment gateway).
  
 ## Stack
 - Django (server-rendered templates), django-tailwind-cli (Tailwind 4), plain
@@ -36,6 +37,7 @@ design/
  
 Convert the Stitch HTML. Do not redesign it: keep the same layout, spacing, colors
 and copy. If something in the design conflicts with these rules, stop and ask me.
+- The navbar deliberately differs from Stitch (6 links: Home, Riads, Hotels, Restaurants, Bouquets, Contact; no admin or person icons, no tagline). Do not restore the Stitch navbar.
  
 ### Tailwind setup (important)
 - tailwind/source.css is OUR OWN hand-written file. django-tailwind-cli overwrites
@@ -99,12 +101,22 @@ and copy. If something in the design conflicts with these rules, stop and ask me
   the 3-step section). No separate Contact or How it works pages.
 - The footer email form ("Inquire") stays non-functional for now.
  
-### Bouquet page (NOT designed yet: do not build it until design/ contains it)
-- The customer picks flowers and quantities, the total updates live, a delivery
-  fee depends on the zone, and the card payment screen is design-only.
-- No cart, no login, one bouquet per order.
-- The flower list, prices and zone prices are pending from Nouamane.
-  Known so far: delivery in Gueliz = 30 MAD, other areas cost more by location.
+### Bouquet page (individuals) — /bouquets/ and /bouquets/<slug>/
+- It is a COLLECTION of six ready-made bouquets, each with a fixed price in MAD.
+  Not a build-your-own-flower picker. One bouquet per order, chosen from the list.
+- Flow: choose a bouquet → delivery details (date, zone, name, phone, address) →
+  write the card (pick one of 3 card designs + a message, included in the price) →
+  reserve on WhatsApp.
+- No cart, no login. "Cart" never meant a shopping cart here: the "card" is the
+  hand-written greeting card that travels with the bouquet.
+- "Reserve on WhatsApp" builds one message (bouquet, price, delivery, total, date,
+  name, phone, address, card design, message) and opens wa.me. Payment is by bank
+  transfer (the RIB is sent in WhatsApp, never shown on the page) or cash on
+  delivery. Nothing is charged and nothing is saved.
+- Prices and zone fees are PLACEHOLDERS in one place only: `BOUQUETS` and
+  `DELIVERY_ZONES` in pages/views.py. Gueliz = 30 MAD is confirmed; the other
+  zones and all bouquet prices are invented until Nouamane sends the real list.
+- The page was built from existing components (no Stitch design exists for it).
  
 ## Not now (do not build)
 Admin panel and dashboards (later: Django admin), florist portal, CMS or automatic
@@ -118,4 +130,5 @@ to a database, "immobilier" pages, a wedding page.
 - Do not touch settings.py beyond what the task needs.
 - Never run git commit or git push. I do that myself.
 - Do not delete or rewrite files outside the current task.
+- Logo: used only through templates/partials/logo.html. The current image is a placeholder from Stitch. The real logo is pending from Nouamane.
  

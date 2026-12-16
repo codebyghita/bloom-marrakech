@@ -1,0 +1,170 @@
+{% extends "base.html" %}
+{% load static i18n %}
+
+{% block title %}{% trans "Hotel & Palace Residencies — BLOOM Marrakech" %}{% endblock %}
+
+{% block content %}
+<!-- 1. HERO -->
+<section class="relative w-full max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop pt-10 pb-space-xl md:pt-14 overflow-hidden">
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center">
+    <div class="lg:col-span-6 flex flex-col z-10">
+      <div class="flex items-center gap-space-xs mb-space-sm">
+        <span class="w-10 h-px bg-antique-gold/60"></span>
+        <span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.25em]">{% trans "Palace & Boutique Hotel Services" %}</span>
+      </div>
+      <h1 class="font-headline-lg text-headline-lg text-charcoal-deep tracking-tight mb-space-md leading-tight">
+        {% trans "Architectural Floristry for Marrakech's Premier Hospitality" %}
+      </h1>
+      <p class="font-body-lg text-body-lg text-charcoal-deep/80 mb-space-md font-light leading-relaxed">
+        {% trans "Catering to high-volume luxury properties, storied palaces and discerning boutique hotels across the Hivernage, Palmeraie and Medina. We engineer structural botanical theatre designed to withstand Marrakech heat while maintaining impeccable five-star prestige." %}
+      </p>
+      <div class="flex flex-wrap gap-2 pt-2">
+        <span class="px-3.5 py-1.5 bg-surface-container-low text-charcoal-deep font-label-caps text-label-caps tracking-wider rounded-lg shadow-sm">{% trans "Vetted by 14 Palaces" %}</span>
+        <span class="px-3.5 py-1.5 bg-surface-container-low text-charcoal-deep font-label-caps text-label-caps tracking-wider rounded-lg shadow-sm">{% trans "Daily Maintenance Included" %}</span>
+        <span class="px-3.5 py-1.5 bg-surface-container-low text-charcoal-deep font-label-caps text-label-caps tracking-wider rounded-lg shadow-sm">{% trans "24/7 Priority Dispatch" %}</span>
+      </div>
+    </div>
+
+    <div class="lg:col-span-6 relative mt-space-md lg:mt-0">
+      <div class="relative w-full aspect-[3/2] max-h-[520px] rounded-xl overflow-hidden shadow-xl bg-surface-container">
+        <img class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" alt="{% trans 'Grand palace lobby with a monumental white floral centerpiece on a marble table' %}" src="{% static 'images/hotels-hero.jpg' %}" />
+        <div class="absolute inset-0 bg-gradient-to-t from-charcoal-deep/60 via-transparent to-transparent"></div>
+        <div class="absolute bottom-6 start-6 end-6 text-canvas-ivory">
+          <p class="font-label-caps text-label-caps text-powder-pink tracking-widest uppercase mb-1">{% trans "Grand Lobby" %}</p>
+          <p class="font-title text-title italic">{% trans "Composure in Every Season" %}</p>
+        </div>
+      </div>
+      <div class="hidden sm:block absolute top-4 end-4 w-28 aspect-square rounded-xl overflow-hidden shadow-2xl bg-canvas-ivory p-2 lg:top-auto lg:-bottom-8 lg:-end-8 lg:w-48">
+        <img class="w-full h-full object-cover rounded-lg" alt="{% trans 'White roses in a brass urn on a carved cedar console in a royal suite' %}" src="{% static 'images/hotels-hero-detail.jpg' %}" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. SERVICE PROTOCOL -->
+<section class="w-full bg-surface-container-low py-space-xl">
+  <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-start">
+      <div class="lg:col-span-5">
+        <span class="font-label-caps text-label-caps text-antique-gold tracking-[0.25em] uppercase block mb-1">{% trans "Service Protocol" %}</span>
+        <h2 class="font-headline-md text-headline-md text-charcoal-deep">{% trans "Continuous Perfection" %}</h2>
+      </div>
+      <div class="lg:col-span-7">
+        <p class="font-body-md text-body-md text-charcoal-deep/75">
+          {% trans "Weekly floral contract and daily maintenance: seamless floral management for grand lobbies, VIP suites, fine-dining salons and garden pavilions — with mid-week stem recutting, hydration optimisation and petal refreshing." %}
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-space-md">
+          <div class="flex flex-col gap-1 border-t border-antique-gold/30 pt-3">
+            <span class="material-symbols-outlined text-antique-gold text-[20px]" translate="no" aria-hidden="true">calendar_today</span>
+            <span class="font-label-caps text-[10px] text-charcoal-deep uppercase tracking-widest">{% trans "Monday Installs" %}</span>
+            <span class="font-body-sm text-body-sm text-charcoal-deep/60">{% trans "Fresh stems, placed before service." %}</span>
+          </div>
+          <div class="flex flex-col gap-1 border-t border-antique-gold/30 pt-3">
+            <span class="material-symbols-outlined text-antique-gold text-[20px]" translate="no" aria-hidden="true">schedule</span>
+            <span class="font-label-caps text-[10px] text-charcoal-deep uppercase tracking-widest">{% trans "Thursday Revitalise" %}</span>
+            <span class="font-body-sm text-body-sm text-charcoal-deep/60">{% trans "Recut, rehydrate, refresh the bloom." %}</span>
+          </div>
+          <div class="flex flex-col gap-1 border-t border-antique-gold/30 pt-3">
+            <span class="material-symbols-outlined text-antique-gold text-[20px]" translate="no" aria-hidden="true">verified</span>
+            <span class="font-label-caps text-[10px] text-charcoal-deep uppercase tracking-widest">{% trans "24/7 Dispatch" %}</span>
+            <span class="font-body-sm text-body-sm text-charcoal-deep/60">{% trans "Priority response for VIP arrivals." %}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. SPATIAL CONCEPTS -->
+<section class="w-full max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl">
+  <div class="max-w-2xl mb-space-lg">
+    <span class="font-label-caps text-label-caps text-antique-gold tracking-[0.25em] uppercase block mb-1">{% trans "Hospitality Design Disciplines" %}</span>
+    <h2 class="font-headline-md text-headline-md text-charcoal-deep mb-2">{% trans "Spatial Concepts for Distinct Environments" %}</h2>
+    <p class="font-body-md text-body-md text-charcoal-deep/70">
+      {% trans "Each installation is bespoke to the property's architectural orientation, ambient airflow and guest footfall geometry." %}
+    </p>
+  </div>
+
+  <div class="grid grid-cols-1 min-[900px]:grid-cols-12 gap-gutter-desktop items-start">
+    <div class="min-[900px]:col-span-5">
+      <div class="relative w-full aspect-[4/3] rounded-xl overflow-hidden shadow-lg bg-surface-container">
+        <img class="w-full h-full object-cover" alt="{% trans 'Poolside terrace with bougainvillea, palm trees and brass urns' %}" src="{% static 'images/hotels-poolside.jpg' %}" loading="lazy" decoding="async" />
+        <div class="absolute top-4 start-4 bg-canvas-ivory/90 backdrop-blur-md px-3 py-1 rounded-full shadow-sm">
+          <span class="font-label-caps text-label-caps text-charcoal-deep uppercase tracking-wider">{% trans "Poolside & Terraces" %}</span>
+        </div>
+      </div>
+      <p class="mt-3 font-body-sm text-body-sm text-charcoal-deep/55 italic">{% trans "Sun-hardy planting, shade and water: composed for the terrace hour." %}</p>
+    </div>
+
+    <div class="min-[900px]:col-span-7 flex flex-col divide-y divide-antique-gold/20">
+      <div class="flex gap-space-sm pb-space-md">
+        <div class="flex flex-col items-center gap-1 shrink-0 w-10">
+          <span class="font-label-caps text-label-caps text-antique-gold">01</span>
+          <span class="material-symbols-outlined text-antique-gold text-[20px]" translate="no" aria-hidden="true">domain</span>
+        </div>
+        <div>
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+            <h3 class="font-title text-title text-charcoal-deep">{% trans "Grand Lobby Monumental" %}</h3>
+            <span class="font-label-caps text-[10px] text-antique-gold uppercase tracking-widest">{% trans "Atrium & Entry" %}</span>
+          </div>
+          <p class="font-body-sm text-body-sm text-charcoal-deep/75">
+            {% trans "Sculptural three-metre arrangements of wild High-Atlas greens, towering giant white alliums, cascading moth orchids and antique glazed vessels, built to command palatial rotundas." %}
+          </p>
+        </div>
+      </div>
+
+      <div class="flex gap-space-sm py-space-md">
+        <div class="flex flex-col items-center gap-1 shrink-0 w-10">
+          <span class="font-label-caps text-label-caps text-antique-gold">02</span>
+          <span class="material-symbols-outlined text-antique-gold text-[20px]" translate="no" aria-hidden="true">bed</span>
+        </div>
+        <div>
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+            <h3 class="font-title text-title text-charcoal-deep">{% trans "VIP Suite Welcome" %}</h3>
+            <span class="font-label-caps text-[10px] text-antique-gold uppercase tracking-widest">{% trans "Suites & Salons" %}</span>
+          </div>
+          <p class="font-body-sm text-body-sm text-charcoal-deep/75">
+            {% trans "Delicate bedside posies, fragrant Essaouira tuberose, gardenia heads in low ceramic bowls and amenity-paired vignettes for presidential arrivals and honeymooning guests." %}
+          </p>
+        </div>
+      </div>
+
+      <div class="flex gap-space-sm pt-space-md">
+        <div class="flex flex-col items-center gap-1 shrink-0 w-10">
+          <span class="font-label-caps text-label-caps text-antique-gold">03</span>
+          <span class="material-symbols-outlined text-antique-gold text-[20px]" translate="no" aria-hidden="true">wb_sunny</span>
+        </div>
+        <div>
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+            <h3 class="font-title text-title text-charcoal-deep">{% trans "Poolside & Terraces" %}</h3>
+            <span class="font-label-caps text-[10px] text-antique-gold uppercase tracking-widest">{% trans "Outdoor & Pergolas" %}</span>
+          </div>
+          <p class="font-body-sm text-body-sm text-charcoal-deep/75">
+            {% trans "Sun-resilient desert flora, flowering succulents, drought-tolerant bougainvillea and weather-treated brass urns that hold their colour through intense desert UV." %}
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. REQUEST BUILDER -->
+{% include "partials/request_builder.html" %}
+
+<!-- 5. HOSPITALITY DESK -->
+<section class="w-full bg-charcoal-deep text-canvas-ivory py-space-xl">
+  <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+    <div class="max-w-2xl">
+      <span class="font-label-caps text-label-caps text-antique-gold uppercase tracking-[0.25em] block mb-2">{% trans "Hospitality Desk" %}</span>
+      <h2 class="font-headline-sm text-headline-sm text-canvas-ivory mb-2">{% trans "Master Contracts & VIP Arrivals" %}</h2>
+      <p class="font-body-md text-body-md text-canvas-ivory/70">
+        {% trans "Invoice billing available for registered hotels. NDA and VIP confidentiality guaranteed." %}
+      </p>
+    </div>
+    <a class="inline-flex w-full md:w-auto items-center justify-center gap-3 px-8 py-4 bg-dusty-rose text-canvas-ivory rounded font-label-caps text-label-caps uppercase tracking-widest hover:bg-primary transition-all duration-300 shadow-md hover:shadow-xl shrink-0" href="https://wa.me/{{ WHATSAPP_NUMBER }}" target="_blank" rel="noopener noreferrer">
+      <span>{% trans "Speak to the Desk" %}</span>
+      <span class="material-symbols-outlined text-[18px] rtl:-scale-x-100" translate="no" aria-hidden="true">arrow_forward</span>
+    </a>
+  </div>
+</section>
+{% endblock %}
